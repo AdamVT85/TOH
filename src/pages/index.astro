@@ -85,10 +85,6 @@ const departures = Object.entries(departureFlavor)
   .filter(([slug]) => destSlugSet.has(slug))
   .map(([slug, f]) => ({ ...f, href: `/destinations/${slug}` }));
 
-// Newsletter form: hidden until PUBLIC_NEWSLETTER_ACTION is configured so we
-// never show a non-functional form (and stay consistent with /privacy).
-const newsletterAction = import.meta.env.PUBLIC_NEWSLETTER_ACTION || '';
-
 // Latest Dispatches: most recent posts from instagram.com/oldhollywoodtravelguide
 const igPosts = await getInstagramPosts(4);
 const igProfile = 'https://instagram.com/oldhollywoodtravelguide/';
@@ -183,46 +179,109 @@ const cardRotations = ['-rotate-2', 'rotate-3', '-rotate-1', 'rotate-2'];
           <ArticlesCarousel client:visible articles={featuredArticles} />
         </div>
 
-        <!-- Newsletter Ticket (shown once PUBLIC_NEWSLETTER_ACTION is configured) -->
-        {newsletterAction && (
-          <div class="my-24 px-4 md:px-8 relative z-20">
-            <form
-              action={newsletterAction}
-              method="post"
-              class="w-full max-w-4xl mx-auto bg-[#f4e4bc] border-[3px] border-[#1a2b4c] flex flex-col md:flex-row relative shadow-[12px_12px_0px_#1a2b4c] transform rotate-1"
-            >
-              <div class="absolute inset-1 border border-[#1a2b4c] pointer-events-none"></div>
+        <!-- Newsletter Ticket -->
+        <div class="my-24 px-4 md:px-8 relative z-20">
+          <form
+            id="boarding-pass-form"
+            action="/api/subscribe"
+            method="post"
+            class="w-full max-w-4xl mx-auto bg-[#f4e4bc] border-[3px] border-[#1a2b4c] flex flex-col md:flex-row relative shadow-[12px_12px_0px_#1a2b4c] transform rotate-1"
+          >
+            <div class="absolute inset-1 border border-[#1a2b4c] pointer-events-none"></div>
 
-              <div class="flex-1 p-6 md:p-10 border-b-4 md:border-b-0 md:border-r-4 border-dashed border-[#1a2b4c] relative">
-                <div class="flex justify-between items-start mb-6">
-                  <h4 class="font-oswald text-3xl md:text-4xl font-bold text-[#1a2b4c] uppercase tracking-widest">Boarding Pass</h4>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-[#1a2b4c] opacity-50"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>
-                </div>
-                <p class="font-typewriter text-lg md:text-xl text-[#1a2b4c] mb-8 leading-relaxed">
-                  CLASSIC HOLLYWOOD TRAVEL, DELIVERED TO YOUR INBOX. STOP. <br/>
-                  NO SPAM, ONLY GLAMOUR. STOP.
-                </p>
-                <div class="flex flex-col sm:flex-row gap-4">
-                  <div class="flex-1 relative">
-                    <label for="newsletter-email" class="absolute -top-3 left-2 bg-[#f4e4bc] px-1 font-typewriter text-xs text-[#1a2b4c] font-bold">TELEGRAPHIC ADDRESS</label>
-                    <input id="newsletter-email" name="email" type="email" required placeholder="Email Address" class="w-full bg-transparent border-2 border-[#1a2b4c] font-typewriter text-[#1a2b4c] placeholder-[#1a2b4c]/40 focus:outline-none p-3 text-lg" />
-                  </div>
+            <!-- Honeypot field to catch bots without bothering real readers -->
+            <div class="sr-only" aria-hidden="true">
+              <label for="bp-company">Company</label>
+              <input id="bp-company" name="company" type="text" tabindex="-1" autocomplete="off" />
+            </div>
+
+            <div class="flex-1 p-6 md:p-10 border-b-4 md:border-b-0 md:border-r-4 border-dashed border-[#1a2b4c] relative">
+              <div class="flex justify-between items-start mb-6">
+                <h4 class="font-oswald text-3xl md:text-4xl font-bold text-[#1a2b4c] uppercase tracking-widest">Boarding Pass</h4>
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-[#1a2b4c] opacity-50"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>
+              </div>
+              <p class="font-typewriter text-lg md:text-xl text-[#1a2b4c] mb-8 leading-relaxed">
+                CLASSIC HOLLYWOOD TRAVEL, DELIVERED TO YOUR INBOX. STOP. <br/>
+                NO SPAM, ONLY GLAMOUR. STOP.
+              </p>
+              <div class="flex flex-col sm:flex-row gap-4">
+                <div class="flex-1 relative">
+                  <label for="newsletter-email" class="absolute -top-3 left-2 bg-[#f4e4bc] px-1 font-typewriter text-xs text-[#1a2b4c] font-bold">TELEGRAPHIC ADDRESS</label>
+                  <input id="newsletter-email" name="email" type="email" required autocomplete="email" placeholder="Email Address" class="w-full bg-transparent border-2 border-[#1a2b4c] font-typewriter text-[#1a2b4c] placeholder-[#1a2b4c]/40 focus:outline-none p-3 text-lg" />
                 </div>
               </div>
+              <p id="boarding-pass-status" role="status" aria-live="polite" class="hidden mt-4 font-typewriter text-sm font-bold tracking-wide"></p>
+              <p class="mt-3 font-sans text-[11px] text-[#1a2b4c]/70">
+                Unsubscribe any time. See our <a href="/privacy" class="underline hover:text-[#c13a3a] transition-colors">Privacy Policy</a>.
+              </p>
+            </div>
 
-              <button type="submit" class="w-full md:w-64 bg-[#c13a3a] p-6 md:p-8 flex flex-col items-center justify-center cursor-pointer hover:bg-[#a32226] transition-colors relative group border-0">
-                <div class="absolute inset-1 border border-[#fceeb5] pointer-events-none opacity-50"></div>
-                <div class="w-12 h-12 rounded-full border-2 border-[#fceeb5] flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
-                  <div class="w-8 h-8 rounded-full bg-[#fceeb5]"></div>
-                </div>
-                <span class="font-oswald text-2xl md:text-3xl text-[#fceeb5] tracking-widest uppercase text-center leading-none">
-                  Punch<br/>Ticket
-                </span>
-                <span class="font-typewriter text-xs text-[#fceeb5] mt-4 opacity-70">ADMIT ONE</span>
-              </button>
-            </form>
-          </div>
-        )}
+            <button
+              type="submit"
+              id="boarding-pass-submit"
+              class="w-full md:w-64 bg-[#c13a3a] p-6 md:p-8 flex flex-col items-center justify-center cursor-pointer hover:bg-[#a32226] disabled:opacity-70 disabled:cursor-wait transition-colors relative group border-0"
+            >
+              <div class="absolute inset-1 border border-[#fceeb5] pointer-events-none opacity-50"></div>
+              <div class="w-12 h-12 rounded-full border-2 border-[#fceeb5] flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                <div class="w-8 h-8 rounded-full bg-[#fceeb5]"></div>
+              </div>
+              <span id="boarding-pass-btn-label" class="font-oswald text-2xl md:text-3xl text-[#fceeb5] tracking-widest uppercase text-center leading-none">
+                Punch<br/>Ticket
+              </span>
+              <span class="font-typewriter text-xs text-[#fceeb5] mt-4 opacity-70">ADMIT ONE</span>
+            </button>
+          </form>
+        </div>
+
+        <script>
+          const form = document.getElementById('boarding-pass-form') as HTMLFormElement | null;
+          const emailInput = document.getElementById('newsletter-email') as HTMLInputElement | null;
+          const companyInput = document.getElementById('bp-company') as HTMLInputElement | null;
+          const submitBtn = document.getElementById('boarding-pass-submit') as HTMLButtonElement | null;
+          const btnLabel = document.getElementById('boarding-pass-btn-label');
+          const statusEl = document.getElementById('boarding-pass-status');
+
+          if (form && emailInput && submitBtn && btnLabel && statusEl) {
+            form.addEventListener('submit', async (e) => {
+              e.preventDefault();
+              const email = emailInput.value.trim();
+              if (!email) return;
+
+              submitBtn.disabled = true;
+              btnLabel.innerHTML = 'Sending<br/>Wire…';
+              statusEl.className = 'hidden mt-4 font-typewriter text-sm font-bold tracking-wide';
+
+              try {
+                const res = await fetch('/api/subscribe', {
+                  method: 'POST',
+                  headers: { 'Content-Type': 'application/json' },
+                  body: JSON.stringify({
+                    email,
+                    company: companyInput?.value || '',
+                  }),
+                });
+                const data = await res.json().catch(() => ({}));
+
+                if (res.ok && data.ok) {
+                  emailInput.value = '';
+                  btnLabel.innerHTML = 'Ticket<br/>Punched';
+                  statusEl.textContent = "TICKET PUNCHED. YOU'RE ON THE MANIFEST. STOP.";
+                  statusEl.className = 'mt-4 font-typewriter text-sm font-bold tracking-wide text-[#1a2b4c]';
+                } else {
+                  btnLabel.innerHTML = 'Punch<br/>Ticket';
+                  statusEl.textContent = data.error || 'Could not sign you up just now. Please try again.';
+                  statusEl.className = 'mt-4 font-typewriter text-sm font-bold tracking-wide text-[#c13a3a]';
+                }
+              } catch {
+                btnLabel.innerHTML = 'Punch<br/>Ticket';
+                statusEl.textContent = 'Connection failed. Please try again in a moment.';
+                statusEl.className = 'mt-4 font-typewriter text-sm font-bold tracking-wide text-[#c13a3a]';
+              } finally {
+                submitBtn.disabled = false;
+              }
+            });
+          }
+        </script>
 
         <!-- Departures Board -->
         <div class="relative z-20 w-[105%] -ml-[2.5%] my-16">
