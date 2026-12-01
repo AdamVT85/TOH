@@ -1,5 +1,6 @@
 ---
 import BaseLayout from './BaseLayout.astro';
+import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import StarRating from '../components/StarRating.astro';
 import AffiliateDisclosure from '../components/AffiliateDisclosure.astro';
@@ -65,6 +66,8 @@ const bookHref = affiliateActive && props.slug ? goUrl(props.slug, `/venues/${pr
 <BaseLayout title={props.name} description={props.excerpt} image={props.heroImage || undefined} type="article">
   <div class="min-h-screen bg-[#fdfbf2] font-sans">
 
+    <Header variant="dark" />
+
     <!-- 1. Hero Section -->
     <section class="relative h-[60vh] md:h-[75vh] w-full bg-[#1a2b4c]">
       <div class="absolute inset-0">
@@ -82,13 +85,6 @@ const bookHref = affiliateActive && props.slug ? goUrl(props.slug, `/venues/${pr
         {props.heroImageCredit && (
           <span class="absolute bottom-2 right-3 z-40 font-typewriter text-[10px] text-[#fceeb5]/60">Photo: {props.heroImageCredit}</span>
         )}
-      </div>
-
-      <div class="absolute top-6 left-6 z-50">
-        <a href="/" class="flex items-center gap-2 font-oswald uppercase tracking-widest text-white drop-shadow-md hover:text-[#fceeb5] transition-colors" style="text-shadow: 1px 1px 2px rgba(0,0,0,0.8)">
-          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>
-          Return to Lobby
-        </a>
       </div>
 
       <div class="absolute bottom-0 left-0 w-full p-6 md:p-12 lg:p-16 z-10">
@@ -242,9 +238,15 @@ const bookHref = affiliateActive && props.slug ? goUrl(props.slug, `/venues/${pr
             {props.visitInsteadName && (
               <div class="mt-6 pt-6 border-t border-[#1a2b4c]/10">
                 <h3 class="font-oswald text-sm tracking-widest uppercase text-[#c13a3a] mb-2">Visit Instead</h3>
-                <a href={props.visitInsteadSlug ? `/venues/${props.visitInsteadSlug}` : '#'} class="inline-flex items-center gap-2 font-serif text-2xl text-[#1a2b4c] hover:text-[#c13a3a] transition-colors">
-                  {props.visitInsteadName}
-                </a>
+                {props.visitInsteadSlug ? (
+                  <a href={`/venues/${props.visitInsteadSlug}`} class="inline-flex items-center gap-2 font-serif text-2xl text-[#1a2b4c] hover:text-[#c13a3a] transition-colors">
+                    {props.visitInsteadName}
+                  </a>
+                ) : (
+                  <span class="inline-flex items-center gap-2 font-serif text-2xl text-[#1a2b4c]">
+                    {props.visitInsteadName}
+                  </span>
+                )}
                 {props.visitInsteadDescription && <p class="font-sans text-sm text-[#2b3a55] mt-1">{props.visitInsteadDescription}</p>}
               </div>
             )}
@@ -265,9 +267,15 @@ const bookHref = affiliateActive && props.slug ? goUrl(props.slug, `/venues/${pr
                 <div class="flex flex-wrap gap-2">
                   {props.whoCameHere.map((star, idx) => (
                     <>
-                      <a href={star.starGuideSlug ? `/stars/${star.starGuideSlug}` : '#'} class="font-sans text-sm text-[#1a2b4c] hover:text-[#c13a3a] hover:underline decoration-[#d4b872] underline-offset-4 transition-colors">
-                        {star.name}
-                      </a>
+                      {star.starGuideSlug ? (
+                        <a href={`/stars/${star.starGuideSlug}`} class="font-sans text-sm text-[#1a2b4c] underline decoration-[#d4b872] underline-offset-4 hover:text-[#c13a3a] transition-colors">
+                          {star.name}
+                        </a>
+                      ) : (
+                        <span class="font-sans text-sm text-[#1a2b4c]">
+                          {star.name}
+                        </span>
+                      )}
                       {idx < (props.whoCameHere?.length || 0) - 1 && <span class="text-[#d4b872]">&middot;</span>}
                     </>
                   ))}
@@ -281,10 +289,17 @@ const bookHref = affiliateActive && props.slug ? goUrl(props.slug, `/venues/${pr
                 <ul class="space-y-2">
                   {props.asSeenIn.map((film) => (
                     <li>
-                      <a href={film.filmLocationsSlug ? `/film-locations/${film.filmLocationsSlug}` : '#'} class="group flex items-baseline justify-between font-sans text-sm text-[#1a2b4c]">
-                        <span class="group-hover:text-[#c13a3a] transition-colors italic">{film.title}</span>
-                        {film.year && <span class="font-typewriter text-xs text-[#8b5a2b]">{film.year}</span>}
-                      </a>
+                      {film.filmLocationsSlug ? (
+                        <a href={`/film-locations/${film.filmLocationsSlug}`} class="group flex items-baseline justify-between font-sans text-sm text-[#1a2b4c]">
+                          <span class="underline decoration-[#d4b872] underline-offset-4 group-hover:text-[#c13a3a] transition-colors italic">{film.title}</span>
+                          {film.year && <span class="font-typewriter text-xs text-[#8b5a2b]">{film.year}</span>}
+                        </a>
+                      ) : (
+                        <div class="flex items-baseline justify-between font-sans text-sm text-[#1a2b4c]">
+                          <span class="italic">{film.title}</span>
+                          {film.year && <span class="font-typewriter text-xs text-[#8b5a2b]">{film.year}</span>}
+                        </div>
+                      )}
                     </li>
                   ))}
                 </ul>
@@ -399,17 +414,31 @@ const bookHref = affiliateActive && props.slug ? goUrl(props.slug, `/venues/${pr
           </div>
           <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {props.nearbyVenues.map((item) => (
-              <a href={item.venueSlug ? `/venues/${item.venueSlug}` : '#'} class="group flex items-center gap-4 bg-[#2b3a55] p-3 hover:bg-[#3a4a65] transition-colors border border-[#d4b872]/20 hover:border-[#d4b872]/60">
-                {item.image && (
-                  <div class="w-20 h-20 shrink-0 overflow-hidden">
-                    <Img src={item.image} alt={item.name} preset="thumb" class="w-full h-full object-cover grayscale sepia-[0.2] group-hover:grayscale-0 transition-all duration-500" />
+              item.venueSlug ? (
+                <a href={`/venues/${item.venueSlug}`} class="group flex items-center gap-4 bg-[#2b3a55] p-3 hover:bg-[#3a4a65] transition-colors border border-[#d4b872]/20 hover:border-[#d4b872]/60">
+                  {item.image && (
+                    <div class="w-20 h-20 shrink-0 overflow-hidden">
+                      <Img src={item.image} alt={item.name} preset="thumb" class="w-full h-full object-cover grayscale sepia-[0.2] group-hover:grayscale-0 transition-all duration-500" />
+                    </div>
+                  )}
+                  <div>
+                    <span class="font-oswald text-[10px] tracking-widest uppercase text-[#d4b872] block mb-1">{item.venueType}{item.distance ? ` · ${item.distance}` : ''}</span>
+                    <h4 class="font-serif text-xl text-[#fdfbf2] leading-tight group-hover:text-[#fceeb5] transition-colors">{item.name}</h4>
                   </div>
-                )}
-                <div>
-                  <span class="font-oswald text-[10px] tracking-widest uppercase text-[#d4b872] block mb-1">{item.venueType} &middot; {item.distance}</span>
-                  <h4 class="font-serif text-xl text-[#fdfbf2] leading-tight group-hover:text-[#fceeb5] transition-colors">{item.name}</h4>
+                </a>
+              ) : (
+                <div class="flex items-center gap-4 bg-[#2b3a55] p-3 border border-[#d4b872]/20">
+                  {item.image && (
+                    <div class="w-20 h-20 shrink-0 overflow-hidden">
+                      <Img src={item.image} alt={item.name} preset="thumb" class="w-full h-full object-cover grayscale sepia-[0.2]" />
+                    </div>
+                  )}
+                  <div>
+                    <span class="font-oswald text-[10px] tracking-widest uppercase text-[#d4b872] block mb-1">{item.venueType}{item.distance ? ` · ${item.distance}` : ''}</span>
+                    <h4 class="font-serif text-xl text-[#fdfbf2] leading-tight">{item.name}</h4>
+                  </div>
                 </div>
-              </a>
+              )
             ))}
           </div>
         </div>
