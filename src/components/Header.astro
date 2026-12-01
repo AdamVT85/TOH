@@ -3,23 +3,172 @@ interface Props {
   backLink?: string;
   backLabel?: string;
   variant?: 'light' | 'dark';
+  isHome?: boolean;
 }
 
-const { backLink = '/', backLabel = 'Return to Lobby', variant = 'dark' } = Astro.props;
+const {
+  variant = 'dark',
+  isHome = false,
+} = Astro.props;
+
+const pathname = Astro.url.pathname;
+
+const navItems = [
+  { label: 'Destinations', href: '/destinations' },
+  { label: 'Stars', href: '/stars' },
+  { label: 'Dispatches', href: '/articles' },
+  { label: 'Index', href: '/directory' },
+];
+
+function isActive(href: string): boolean {
+  return pathname === href || pathname.startsWith(`${href}/`);
+}
+
+const isDark = variant === 'dark';
 ---
 
-<div class="absolute top-6 left-6 z-50">
-  <a
-    href={backLink}
+<header
+  data-site-nav
+  class:list={[
+    'relative z-50 w-full',
+    isDark
+      ? 'bg-[#151515] text-[#fceeb5] border-b-2 border-[#d4b872]'
+      : 'text-[#1a2b4c] border-b-2 border-[#d4b872]/70 pb-4 mb-2',
+  ]}
+>
+  <div
     class:list={[
-      'flex items-center gap-2 font-oswald uppercase tracking-widest transition-colors',
-      variant === 'dark'
-        ? 'text-white drop-shadow-md hover:text-[#fceeb5]'
-        : 'text-[#c13a3a] hover:text-[#1a2b4c]',
+      'flex items-center justify-between gap-4',
+      isDark ? 'max-w-6xl mx-auto px-4 md:px-8 py-3' : '',
     ]}
-    style={variant === 'dark' ? 'text-shadow: 1px 1px 2px rgba(0,0,0,0.8)' : undefined}
   >
-    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>
-    {backLabel}
-  </a>
-</div>
+    <!-- Brand / Home link -->
+    <a
+      href="/"
+      class:list={[
+        'inline-flex items-baseline gap-2 no-underline group transition-colors shrink-0 whitespace-nowrap',
+        isDark ? 'text-[#fceeb5] hover:text-[#d4b872]' : 'text-[#1a2b4c] hover:text-[#c13a3a]',
+      ]}
+      aria-current={isHome ? 'page' : undefined}
+    >
+      {!isHome && (
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="15"
+          height="15"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2.2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          class:list={[
+            'self-center transition-transform group-hover:-translate-x-0.5',
+            isDark ? 'text-[#d4b872]' : 'text-[#c13a3a]',
+          ]}
+          aria-hidden="true"
+        >
+          <path d="m12 19-7-7 7-7" />
+          <path d="M19 12H5" />
+        </svg>
+      )}
+      <span class="font-anton tracking-[0.14em] uppercase text-base sm:text-lg md:text-xl leading-none">
+        <span class:list={['font-oswald text-[10px] sm:text-xs tracking-[0.28em] mr-1.5 font-normal align-middle', isDark ? 'text-[#d4b872]' : 'text-[#8b5a2b]']}>Travel</span>Old Hollywood
+      </span>
+    </a>
+
+    <!-- Desktop nav -->
+    <nav aria-label="Primary" class="hidden md:flex items-center gap-6 lg:gap-8">
+      {navItems.map((item) => {
+        const active = isActive(item.href);
+        return (
+          <a
+            href={item.href}
+            aria-current={active ? 'page' : undefined}
+            class:list={[
+              'font-oswald text-xs lg:text-sm uppercase tracking-[0.22em] transition-colors no-underline pb-0.5 border-b-2',
+              active
+                ? isDark
+                  ? 'text-[#fceeb5] border-[#c13a3a]'
+                  : 'text-[#c13a3a] border-[#c13a3a]'
+                : isDark
+                  ? 'text-[#d4b872] border-transparent hover:text-[#fceeb5] hover:border-[#d4b872]/60'
+                  : 'text-[#1a2b4c] border-transparent hover:text-[#c13a3a] hover:border-[#d4b872]',
+            ]}
+          >
+            {item.label}
+          </a>
+        );
+      })}
+    </nav>
+
+    <!-- Mobile toggle -->
+    <button
+      type="button"
+      data-nav-toggle
+      aria-expanded="false"
+      aria-label="Toggle navigation menu"
+      class:list={[
+        'md:hidden inline-flex items-center gap-2 font-oswald text-xs uppercase tracking-[0.22em] px-2.5 py-1.5 border cursor-pointer transition-colors',
+        isDark
+          ? 'border-[#d4b872]/70 text-[#fceeb5] hover:bg-[#d4b872] hover:text-[#151515]'
+          : 'border-[#1a2b4c]/60 text-[#1a2b4c] hover:bg-[#1a2b4c] hover:text-[#fceeb5]',
+      ]}
+    >
+      <span>Menu</span>
+      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <line x1="4" x2="20" y1="6" y2="6" />
+        <line x1="4" x2="20" y1="12" y2="12" />
+        <line x1="4" x2="20" y1="18" y2="18" />
+      </svg>
+    </button>
+  </div>
+
+  <!-- Mobile drawer -->
+  <nav
+    data-nav-menu
+    aria-label="Mobile navigation"
+    class:list={[
+      'hidden md:hidden flex-col gap-1',
+      isDark
+        ? 'border-t border-[#d4b872]/30 bg-[#151515] px-4 py-3'
+        : 'border-t border-[#d4b872]/50 mt-3 pt-3',
+    ]}
+  >
+    {navItems.map((item) => {
+      const active = isActive(item.href);
+      return (
+        <a
+          href={item.href}
+          aria-current={active ? 'page' : undefined}
+          class:list={[
+            'block font-oswald text-sm uppercase tracking-[0.22em] py-2 px-2 no-underline transition-colors',
+            active
+              ? isDark
+                ? 'text-[#fceeb5] bg-[#d4b872]/15 border-l-2 border-[#c13a3a] pl-3'
+                : 'text-[#c13a3a] bg-[#f4e4bc]/60 border-l-2 border-[#c13a3a] pl-3'
+              : isDark
+                ? 'text-[#d4b872] hover:text-[#fceeb5] hover:bg-[#d4b872]/10'
+                : 'text-[#1a2b4c] hover:text-[#c13a3a] hover:bg-[#f4e4bc]/40',
+          ]}
+        >
+          {item.label}
+        </a>
+      );
+    })}
+  </nav>
+</header>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-site-nav]').forEach((header) => {
+    const btn = header.querySelector<HTMLButtonElement>('[data-nav-toggle]');
+    const menu = header.querySelector<HTMLElement>('[data-nav-menu]');
+    if (!btn || !menu || btn.dataset.bound) return;
+    btn.dataset.bound = '1';
+    btn.addEventListener('click', () => {
+      const open = menu.classList.toggle('hidden') === false;
+      menu.classList.toggle('flex', open);
+      btn.setAttribute('aria-expanded', String(open));
+    });
+  });
+</script>

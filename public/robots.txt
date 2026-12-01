@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /go/
+Disallow: /keystatic/
+Disallow: /api/
+
+Sitemap: https://traveloldhollywood.com/sitemap-index.xml

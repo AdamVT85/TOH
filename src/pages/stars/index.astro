@@ -1,0 +1,106 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import Img from '../../components/Img.astro';
+import { createReader } from '@keystatic/core/reader';
+import keystaticConfig from '../../../keystatic.config';
+
+const reader = createReader(process.cwd(), keystaticConfig);
+const allStars = await reader.collections.starGuides.all();
+
+const stars = allStars
+  .map(({ slug, entry }) => ({
+    slug,
+    name: entry.name,
+    nickname: entry.nickname,
+    birthYear: entry.birthYear,
+    deathYear: entry.deathYear,
+    portraitImage: entry.portraitImage || undefined,
+    portraitFocus: entry.portraitFocus || 'top',
+    excerpt: entry.excerpt,
+    keyDestinations: (entry.keyDestinations || []).slice(0, 3),
+  }))
+  .sort((a, b) => a.name.localeCompare(b.name));
+---
+
+<BaseLayout
+  title="Travel by Star"
+  description="Follow in the footsteps of Golden Age Hollywood legends — curated travel trails for Audrey Hepburn, Frank Sinatra, Ava Gardner, Marilyn Monroe, and more."
+>
+  <div class="min-h-screen bg-[#fdfbf2] text-[#1a2b4c] p-4 md:p-12 font-sans" style="background-image: url('https://www.transparenttextures.com/patterns/aged-paper.png')">
+    <div class="max-w-6xl mx-auto border-[12px] border-double border-[#1a2b4c] p-6 md:p-16 bg-[#fdfbf2] shadow-2xl relative">
+
+      <Header variant="light" />
+
+      <!-- Playbill Header -->
+      <div class="text-center mb-16 mt-8">
+        <p class="font-oswald uppercase tracking-[0.3em] text-sm md:text-base mb-4 text-[#8b5a2b]">The Cast List</p>
+        <h1 class="font-anton text-5xl md:text-7xl tracking-wide uppercase mb-4 text-[#1a2b4c]">Travel by Star</h1>
+        <div class="flex items-center justify-center gap-4 mb-4">
+          <div class="h-px w-16 bg-[#1a2b4c]"></div>
+          <span class="font-typewriter text-xl text-[#1a2b4c]">Icons of the Golden Age</span>
+          <div class="h-px w-16 bg-[#1a2b4c]"></div>
+        </div>
+        <p class="font-cursive text-3xl text-[#c13a3a] mt-6">Follow in their footsteps around the world</p>
+      </div>
+
+      {stars.length === 0 ? (
+        <p class="text-center font-sans text-[#8b5a2b] italic py-16">No star guides yet. Check back soon.</p>
+      ) : (
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-10">
+          {stars.map((star) => (
+            <a
+              href={`/stars/${star.slug}`}
+              class="group flex flex-col bg-[#fdfbf2] border border-[#d8c5a5] shadow-[6px_6px_0px_rgba(26,43,76,0.15)] hover:shadow-[10px_10px_0px_rgba(26,43,76,0.25)] hover:-translate-y-1 transition-all duration-300"
+            >
+              {star.portraitImage && (
+                <div class="w-full aspect-[4/3] overflow-hidden border-b border-[#d8c5a5] bg-[#1a2b4c]">
+                  <Img
+                    src={star.portraitImage}
+                    alt={star.name}
+                    preset="card"
+                    class="w-full h-full object-cover filter grayscale contrast-125 group-hover:sepia-[.3] group-hover:scale-105 transition-all duration-700"
+                    style={`object-position: ${star.portraitFocus}`}
+                  />
+                </div>
+              )}
+              <div class="p-6 flex flex-col flex-1">
+                {(star.birthYear || star.deathYear) && (
+                  <p class="font-typewriter text-xs text-[#8b5a2b] mb-2 tracking-widest">
+                    {star.birthYear} — {star.deathYear}
+                  </p>
+                )}
+                <h2 class="font-serif text-3xl text-[#1a2b4c] mb-1 leading-tight group-hover:text-[#c13a3a] transition-colors">
+                  {star.name}
+                </h2>
+                {star.nickname && (
+                  <p class="font-sans text-xs text-[#8b5a2b] italic mb-3">"{star.nickname}"</p>
+                )}
+                {star.excerpt && (
+                  <p class="font-sans text-sm text-[#2b3a55] leading-relaxed line-clamp-3 mb-4">
+                    {star.excerpt}
+                  </p>
+                )}
+                {star.keyDestinations.length > 0 && (
+                  <div class="flex flex-wrap gap-1.5 mb-4">
+                    {star.keyDestinations.map((dest) => (
+                      <span class="font-typewriter text-[10px] uppercase tracking-wider bg-[#e8dcb8] text-[#1a2b4c] border border-[#d4b872] px-2 py-0.5">
+                        {dest}
+                      </span>
+                    ))}
+                  </div>
+                )}
+                <p class="mt-auto font-oswald text-xs text-[#c13a3a] uppercase tracking-widest">
+                  Follow the trail →
+                </p>
+              </div>
+            </a>
+          ))}
+        </div>
+      )}
+
+    </div>
+  </div>
+  <Footer />
+</BaseLayout>
