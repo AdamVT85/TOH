@@ -182,11 +182,13 @@ const sections = props.sections || [];
                   </figure>
                 )}
                 {region.places && region.places.length > 0 && (
-                  <div class="grid grid-cols-1 md:grid-cols-2 gap-5 mt-6">
+                  <div class:list={['grid grid-cols-1 md:grid-cols-2 gap-5 mt-6', region.places.some((p) => p.image) && 'grid-flow-row-dense']}>
                     {region.places.map((place) => {
                       const closed = place.status && place.status !== 'Open';
+                      // In a section with photos, a place without one runs full width so it isn't stretched to photo-card height.
+                      const textOnly = !place.image && region.places?.some((p) => p.image);
                       return (
-                        <div class="bg-white border border-[#e8d5b5] p-5 shadow-sm hover:shadow-md transition-shadow">
+                        <div class:list={['bg-white border border-[#e8d5b5] p-5 shadow-sm hover:shadow-md transition-shadow', textOnly && 'md:col-span-2']}>
                           {place.image && (
                             <figure class="-mx-5 -mt-5 mb-4">
                               <Img src={place.image} alt={place.imageAlt || place.name || ''} preset="card" class="w-full aspect-[3/2] object-cover" style={`object-position: ${place.imageFocus || 'center'}`} />

@@ -633,7 +633,7 @@ regions:
           hungry.
 
 
-          [Visit the website](https://www.lacouronne.com.fr)
+          [Visit the website](https://www.lacouronne-rouen.fr)
         detail: Place du Vieux-Marché, Rouen. Menus vary.
         status: Open
   - region: Biarritz
@@ -863,7 +863,7 @@ regions:
           ready to do it all again.
 
 
-          [Visit the website](https://www.waldorfastoria.com)
+          [Visit the website](https://www.waldorfastorianewyork.com)
         detail: Park Avenue, Midtown. Rooms from around £1,130 per night.
         status: Open
       - name: Sardi's
@@ -877,13 +877,14 @@ regions:
         description: >
           The theatre crowd's favourite canteen, with caricatures on every inch
           of wall. Grace joked in 1955 that actors had become so respectable,
-          "they're even parking their babies at Sardi's." Go before a show and
-          look for faces you recognise.
+          "they're even parking their babies at Sardi's." It is closed for a
+          refresh and promises to be back in 2027, so check before you plan a
+          pre-theatre supper around it.
 
 
           [Visit the website](https://www.sardis.com)
-        detail: West 44th Street, Theater District. Mains from around $30.
-        status: Open
+        detail: West 44th Street, Theater District. Currently closed.
+        status: Closed
       - name: Le Veau d'Or
         category: Eat
         image: /images/stars/grace-kelly/regions/8/places/4/image.jpg
@@ -1333,15 +1334,15 @@ regions:
         description: >
           Grace was given a private tour of this beautifully restored townhouse
           when she came up for the 1976 Festival, and a candid photograph of her
-          in the dining room later resurfaced in the archives.
+          in the dining room later resurfaced in the archives. It is closed for
+          conservation work, with no reopening date yet, but Charlotte Square is
+          worth the walk for the outside alone.
 
 
           [Visit the
           website](https://www.nts.org.uk/visit/places/georgian-house)
-        detail: >-
-          Charlotte Square, Edinburgh. Admission charged; check seasonal
-          opening.
-        status: Open
+        detail: Charlotte Square, Edinburgh. Currently closed.
+        status: Closed
       - name: The Signet Library, Edinburgh
         category: See
         image: /images/stars/grace-kelly/regions/18/places/1/image.jpg
@@ -1909,7 +1910,7 @@ regions:
 
 
           [Visit the
-          website](https://www.marriott.com/en-us/hotels/athlg-king-george-a-luxury-collection-hotel-athens/overview/)
+          website](https://www.marriott.com/en-us/hotels/athgl-king-george-a-luxury-collection-hotel-athens/overview/)
         detail: Syntagma Square, Athens. Rooms from around £300 per night.
         status: Open
       - name: Mykonos Theoxenia
