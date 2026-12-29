@@ -129,6 +129,14 @@ export default config({
               label: 'Pull Quote / Callout (optional)',
               description: 'An optional highlighted quote or callout for this section.',
             }),
+            amazonUrl: fields.url({
+              label: 'Amazon Link (optional)',
+              description: 'Full Amazon UK link, including tag=traveloldholl-21. Adds a button and the disclosure.',
+            }),
+            amazonLabel: fields.text({
+              label: 'Amazon Button Text (optional)',
+              description: 'e.g. "Find To Catch a Thief on Amazon"',
+            }),
           }),
           {
             label: 'Article Sections',

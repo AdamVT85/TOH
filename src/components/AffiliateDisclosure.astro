@@ -10,16 +10,17 @@
  *
  * Usage:
  *   <AffiliateDisclosure />                      // banner, top of a monetised page
+ *   <AffiliateDisclosure mode="amazon" />        // banner for pages with Amazon links
  *   <AffiliateDisclosure mode="inline" />        // small label next to a booking CTA/link
  */
 interface Props {
-  mode?: 'banner' | 'inline';
+  mode?: 'banner' | 'inline' | 'amazon';
   class?: string;
 }
 const { mode = 'banner', class: className = '' } = Astro.props;
 ---
 
-{mode === 'banner' ? (
+{mode !== 'inline' ? (
   <aside
     role="note"
     aria-label="Advertising disclosure"
@@ -31,8 +32,12 @@ const { mode = 'banner', class: className = '' } = Astro.props;
         Advertising&nbsp;Disclosure
       </span>
       <p class="font-sans text-xs md:text-sm leading-relaxed text-[#2b3a55]">
-        Some links on this page are affiliate links. If you book or buy through them, Travel Old Hollywood may earn a small commission — at no extra cost to you, and it never changes which places we feature or what we say about them.{' '}
-        <a href="/affiliate-disclosure" class="text-[#c13a3a] underline underline-offset-2 hover:text-[#1a2b4c] transition-colors whitespace-nowrap">How we make money →</a>
+        {mode === 'amazon' ? (
+          <>As an Amazon Associate I earn from qualifying purchases. The Amazon links on this page are affiliate links, so if you buy through them I may earn a small commission, at no extra cost to you.</>
+        ) : (
+          <>Some links on this page are affiliate links. If you book or buy through them, Travel Old Hollywood may earn a small commission — at no extra cost to you, and it never changes which places we feature or what we say about them.</>
+        )}{' '}
+        <a href="/affiliate-disclosure" class="text-[#c13a3a] underline underline-offset-2 hover:text-[#1a2b4c] transition-colors whitespace-nowrap">{mode === 'amazon' ? 'How I make money' : 'How we make money'} →</a>
       </p>
     </div>
   </aside>

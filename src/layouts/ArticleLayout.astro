@@ -3,6 +3,7 @@ import BaseLayout from './BaseLayout.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import RichText from '../components/RichText.astro';
+import AffiliateDisclosure from '../components/AffiliateDisclosure.astro';
 import Img from '../components/Img.astro';
 import { frameStyle } from '../lib/images.js';
 import { hasRichText } from '../lib/richtext.js';
@@ -18,6 +19,8 @@ interface Section {
   caption?: string;
   copy?: RichValue;
   callout?: RichValue;
+  amazonUrl?: string | null;
+  amazonLabel?: string;
 }
 
 interface Props {
@@ -51,6 +54,7 @@ const {
 } = Astro.props;
 
 // Frame sizes for the in-article pictures, so each is shown whole.
+const hasAmazonLinks = sections.some((section) => section.amazonUrl);
 const frames = await Promise.all((sections || []).map((section) => frameStyle(section.image)));
 ---
 
@@ -89,6 +93,8 @@ const frames = await Promise.all((sections || []).map((section) => frameStyle(se
           </h1>
         </div>
       </div>
+
+      {hasAmazonLinks && <AffiliateDisclosure mode="amazon" />}
 
       <!-- Content Area -->
       <div class="p-6 md:p-12 lg:p-16 max-w-6xl mx-auto">
@@ -160,6 +166,16 @@ const frames = await Promise.all((sections || []).map((section) => frameStyle(se
                   <span class="absolute -top-6 -left-4 font-anton text-8xl text-[#c13a3a] opacity-20">"</span>
                   <RichText content={section.callout} class="[&_p:last-child]:mb-0" />
                 </blockquote>
+              )}
+
+              {section.amazonUrl && (
+                <p class="mt-6">
+                  {/* Links straight to Amazon, never through /go: Amazon does not pay on redirected clicks. */}
+                  <a href={section.amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="inline-flex items-center gap-3 bg-[#1a2b4c] text-[#fceeb5] font-oswald text-sm uppercase tracking-widest px-5 py-3 border-2 border-[#d4b872] shadow-[4px_4px_0px_#8b5a2b] hover:bg-[#c13a3a] transition-colors no-underline">
+                    <span class="text-[10px] leading-none border border-[#d4b872] px-1.5 py-0.5">Ad</span>
+                    <span>{section.amazonLabel || 'Find it on Amazon'} <span aria-hidden="true">&rarr;</span></span>
+                  </a>
+                </p>
               )}
             </div>
           ))}
