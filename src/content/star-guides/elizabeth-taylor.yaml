@@ -219,9 +219,10 @@ regions:
           Famous for its celebrity caricatures on the walls, this Theatre
           District institution was a favourite. Taylor hosted many dinners here
           in Burton's honour during his highly successful run in Hamlet on
-          Broadway. Still open and still covered in caricatures.
-        detail: West 44th Street, New York.
-        status: Open
+          Broadway. It is closed for a refresh and promises to be back in 2027, so
+          check before you plan supper around it.
+        detail: West 44th Street, New York. Currently closed.
+        status: Closed
       - name: Tavern on the Green
         category: Eat
         description: >
