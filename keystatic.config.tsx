@@ -185,6 +185,13 @@ export default config({
           fields.object({
             title: fields.text({ label: 'Film Title' }),
             year: fields.text({ label: 'Year' }),
+            image: fields.image({
+              label: 'Poster or Title Card',
+              description: 'Optional. Upright 2:3 image for the Essential Viewing slot.',
+              directory: 'public/images/stars',
+              publicPath: '/images/stars/',
+            }),
+            imageAlt: fields.text({ label: 'Image Alt Text' }),
           }),
           {
             label: 'Key Films',

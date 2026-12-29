@@ -20,12 +20,18 @@ keyFilms:
     year: '1932'
   - title: Letty Lynton
     year: '1932'
+    image: /images/stars/joan-crawford/keyFilms/1/image.jpg
+    imageAlt: "Illustrated title card for Letty Lynton"
   - title: Mildred Pierce
     year: '1945'
   - title: The Story of Esther Costello
     year: '1957'
+    image: /images/stars/joan-crawford/keyFilms/3/image.jpg
+    imageAlt: "Illustrated title card for The Story of Esther Costello"
   - title: Trog
     year: '1970'
+    image: /images/stars/joan-crawford/keyFilms/4/image.jpg
+    imageAlt: "Illustrated title card for Trog"
 keyDestinations:
   - Los Angeles
   - New York

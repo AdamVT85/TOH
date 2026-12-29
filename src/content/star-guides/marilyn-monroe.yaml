@@ -16,14 +16,22 @@ publishDate: 2026-07-07
 keyFilms:
   - title: Niagara
     year: '1953'
+    image: /images/stars/marilyn-monroe/keyFilms/0/image.jpg
+    imageAlt: "Illustrated title card for Niagara"
   - title: Gentlemen Prefer Blondes
     year: '1953'
   - title: River of No Return
     year: '1954'
+    image: /images/stars/marilyn-monroe/keyFilms/2/image.jpg
+    imageAlt: "Illustrated title card for River of No Return"
   - title: The Seven Year Itch
     year: '1955'
+    image: /images/stars/marilyn-monroe/keyFilms/3/image.jpg
+    imageAlt: "Illustrated title card for The Seven Year Itch"
   - title: Bus Stop
     year: '1956'
+    image: /images/stars/marilyn-monroe/keyFilms/4/image.jpg
+    imageAlt: "Illustrated title card for Bus Stop"
   - title: The Prince and the Showgirl
     year: '1957'
   - title: Some Like It Hot

@@ -15,22 +15,34 @@ keyFilms:
     year: '1952'
   - title: Mogambo
     year: '1953'
+    image: /images/stars/grace-kelly/keyFilms/1/image.jpg
+    imageAlt: "Illustrated title card for Mogambo"
   - title: Dial M for Murder
     year: '1954'
   - title: Rear Window
     year: '1954'
   - title: The Country Girl
     year: '1954'
+    image: /images/stars/grace-kelly/keyFilms/4/image.jpg
+    imageAlt: "Illustrated title card for The Country Girl"
   - title: Green Fire
     year: '1954'
+    image: /images/stars/grace-kelly/keyFilms/5/image.jpg
+    imageAlt: "Illustrated title card for Green Fire"
   - title: The Bridges at Toko-Ri
     year: '1954'
+    image: /images/stars/grace-kelly/keyFilms/6/image.jpg
+    imageAlt: "Illustrated title card for The Bridges at Toko-Ri"
   - title: To Catch a Thief
     year: '1955'
   - title: The Swan
     year: '1956'
+    image: /images/stars/grace-kelly/keyFilms/8/image.jpg
+    imageAlt: "Illustrated title card for The Swan"
   - title: High Society
     year: '1956'
+    image: /images/stars/grace-kelly/keyFilms/9/image.jpg
+    imageAlt: "Illustrated title card for High Society"
 keyDestinations:
   - Monaco
   - French Riviera

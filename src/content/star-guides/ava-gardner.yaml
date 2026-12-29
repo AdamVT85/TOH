@@ -17,20 +17,34 @@ keyFilms:
     year: '1946'
   - title: Pandora and the Flying Dutchman
     year: '1951'
+    image: /images/stars/ava-gardner/keyFilms/1/image.jpg
+    imageAlt: "Illustrated title card for Pandora and the Flying Dutchman"
   - title: Show Boat
     year: '1951'
+    image: /images/stars/ava-gardner/keyFilms/2/image.jpg
+    imageAlt: "Illustrated title card for Show Boat"
   - title: Mogambo
     year: '1953'
+    image: /images/stars/ava-gardner/keyFilms/3/image.jpg
+    imageAlt: "Illustrated title card for Mogambo"
   - title: The Barefoot Contessa
     year: '1954'
+    image: /images/stars/ava-gardner/keyFilms/4/image.jpg
+    imageAlt: "Illustrated title card for The Barefoot Contessa"
   - title: Bhowani Junction
     year: '1956'
+    image: /images/stars/ava-gardner/keyFilms/5/image.jpg
+    imageAlt: "Illustrated title card for Bhowani Junction"
   - title: The Sun Also Rises
     year: '1957'
+    image: /images/stars/ava-gardner/keyFilms/6/image.jpg
+    imageAlt: "Illustrated title card for The Sun Also Rises"
   - title: On the Beach
     year: '1959'
   - title: The Night of the Iguana
     year: '1964'
+    image: /images/stars/ava-gardner/keyFilms/8/image.jpg
+    imageAlt: "Illustrated title card for The Night of the Iguana"
 keyDestinations:
   - Madrid
   - Rome
