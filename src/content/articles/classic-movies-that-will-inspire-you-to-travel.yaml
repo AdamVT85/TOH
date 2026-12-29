@@ -11,23 +11,7 @@ excerpt: >-
   An ultimate list of classic movies that will inspire you to travel, from the
   French Riviera to Rome, Rio, Venice, Spain and beyond, with tips on visiting
   the locations today.
-watchList:
-  - title: To Catch a Thief
-    year: '1955'
-  - title: Pandora and the Flying Dutchman
-    year: '1951'
-  - title: Around the World in 80 Days
-    year: '1956'
-  - title: Roman Holiday
-    year: '1953'
-  - title: Mogambo
-    year: '1953'
-  - title: Summertime
-    year: '1955'
-  - title: The Barefoot Contessa
-    year: '1954'
-  - title: La Dolce Vita
-    year: '1960'
+watchList: []
 sections:
   - copy: |-
       Film has the ability to transport you to places you have never heard of and make you wish that you were there. I love visiting locations I have seen in old movies, more often than not they're still as chic today as they were back then.
