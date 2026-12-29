@@ -37,8 +37,9 @@ interface Props {
     image?: string;
     imageAlt?: string;
     imageFocus?: string;
+    imageFit?: string;
     caption?: string;
-    places?: { name?: string; category?: string; venueSlug?: string; description?: RichValue; detail?: string; status?: string }[];
+    places?: { name?: string; category?: string; venueSlug?: string; image?: string; imageAlt?: string; imageFocus?: string; imageCredit?: string; imageSource?: string; description?: RichValue; detail?: string; status?: string }[];
   }[];
   lifestyle?: { label?: string; text?: RichValue }[];
 }
@@ -170,7 +171,11 @@ const sections = props.sections || [];
                 <RichText content={region.intro} class="text-[#222] leading-relaxed" />
                 {region.image && (
                   <figure class="my-6 p-2 bg-[#fdfbf2] border border-[#d4b872] shadow-[4px_4px_0px_rgba(212,184,114,0.4)] flow-root">
-                    <Img src={region.image} alt={region.imageAlt || region.region || ''} preset="hero" class="w-full h-64 md:h-80 object-cover filter contrast-125 sepia-[.3]" style={`object-position: ${region.imageFocus || 'center'}`} />
+                    {region.imageFit === 'whole' ? (
+                      <Img src={region.image} alt={region.imageAlt || region.region || ''} preset="hero" class="block mx-auto w-auto h-auto max-w-full md:max-h-[720px]" />
+                    ) : (
+                      <Img src={region.image} alt={region.imageAlt || region.region || ''} preset="hero" class="w-full h-64 md:h-80 object-cover filter contrast-125 sepia-[.3]" style={`object-position: ${region.imageFocus || 'center'}`} />
+                    )}
                     {region.caption && (
                       <figcaption class="text-center font-typewriter text-xs text-[#8b5a2b] mt-3 uppercase tracking-widest">{region.caption}</figcaption>
                     )}
@@ -182,6 +187,16 @@ const sections = props.sections || [];
                       const closed = place.status && place.status !== 'Open';
                       return (
                         <div class="bg-white border border-[#e8d5b5] p-5 shadow-sm hover:shadow-md transition-shadow">
+                          {place.image && (
+                            <figure class="-mx-5 -mt-5 mb-4">
+                              <Img src={place.image} alt={place.imageAlt || place.name || ''} preset="card" class="w-full aspect-[3/2] object-cover" style={`object-position: ${place.imageFocus || 'center'}`} />
+                              {place.imageCredit && (
+                                <figcaption class="font-typewriter text-[10px] text-[#8b5a2b] text-right px-3 pt-1">
+                                  Photo: {place.imageSource ? <a href={place.imageSource} target="_blank" rel="noopener noreferrer" class="hover:text-[#c13a3a]">{place.imageCredit}</a> : place.imageCredit}
+                                </figcaption>
+                              )}
+                            </figure>
+                          )}
                           <div class="flex flex-wrap items-center gap-2 mb-2">
                             {place.category && (
                               <span class="font-oswald text-[10px] tracking-widest uppercase bg-[#1a2b4c] text-[#fceeb5] px-2 py-0.5">{place.category}</span>

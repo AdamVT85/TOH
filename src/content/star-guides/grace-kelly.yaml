@@ -109,11 +109,23 @@ regions:
       to stairs. There is one lovely irony. Before she moved to one of the
       sunniest spots in Europe, Grace confessed to a reporter that she adored
       rain: "I get a dull feeling when it's hot and sunny all the time."
+    image: /images/stars/grace-kelly/regions/0/image.jpg
+    imageAlt: Port Hercule harbour in Monaco seen from the hills
     imageFocus: center
+    imageFit: whole
+    caption: >-
+      Port Hercule harbour in Monaco seen from the hills. Photo: Gérard Kieffer
+      / CC BY-SA 3.0
     places:
       - name: Hôtel de Paris Monte-Carlo
         category: Sleep
         venueSlug: hotel-de-paris-monte-carlo
+        image: /images/stars/grace-kelly/regions/0/places/0/image.jpg
+        imageAlt: Hôtel de Paris Monte-Carlo and its gardens
+        imageFocus: center
+        imageCredit: Arnaud 25 / CC BY-SA 4.0
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:H%C3%B4tel_de_Paris_Monte-Carlo_001.jpg
         description: >
           The grandest address on Place du Casino, and the scene of that flipper
           incident. *Photoplay* reported in June 1963 that Elsa Maxwell threw
@@ -130,6 +142,11 @@ regions:
         status: Open
       - name: The Prince's Palace of Monaco
         category: See
+        image: /images/stars/grace-kelly/regions/0/places/1/image.jpg
+        imageAlt: The Prince's Palace of Monaco
+        imageFocus: center
+        imageCredit: Jorge Franganillo / CC BY 4.0
+        imageSource: https://commons.wikimedia.org/wiki/File:Palais_Princier_de_Monaco.jpg
         description: >
           Climb up to the Rock and walk through the State Apartments, including
           the Throne Room, where Grace and Rainier had their civil wedding on
@@ -149,6 +166,12 @@ regions:
         status: Open
       - name: Monaco Cathedral
         category: See
+        image: /images/stars/grace-kelly/regions/0/places/2/image.jpg
+        imageAlt: Monaco Cathedral, where Grace Kelly married and is buried
+        imageFocus: top
+        imageCredit: Joseolgon / CC BY-SA 4.0
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:Saint_Nicholas_Cathedral_Monaco.jpg
         description: >
           Grace walked up this aisle on April 19, 1956, in the most copied
           wedding dress of the century, with a good part of the world watching
@@ -160,6 +183,12 @@ regions:
         status: Open
       - name: Princess Grace Irish Library
         category: See
+        image: /images/stars/grace-kelly/regions/0/places/3/image.jpg
+        imageAlt: The path up to the Rock, Monaco-Ville
+        imageFocus: center
+        imageCredit: Monaco-Ville. Ximonic (Simo Räsänen) / CC BY-SA 4.0
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:Path_up_to_Le_Rocher_in_Monaco-Ville,_Monaco,_2012_July.jpg
         description: >
           My favourite stop on the Rock, and the one most day-trippers miss.
           Grace was proud of her Irish roots and collected Irish books
@@ -175,6 +204,12 @@ regions:
         status: Open
       - name: Princess Grace Rose Garden
         category: See
+        image: /images/stars/grace-kelly/regions/0/places/4/image.jpg
+        imageAlt: Fountain in the Princess Grace Rose Garden, Fontvieille
+        imageFocus: center
+        imageCredit: Mister No / CC BY 3.0
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:Roseraie_Princesse_Grace_-_panoramio_(2).jpg
         description: >
           Created in her memory, this garden in Fontvieille is planted with
           thousands of roses, along with sculptures, winding paths, and a statue
@@ -184,6 +219,12 @@ regions:
         status: Open
       - name: The Prince of Monaco's Car Collection
         category: See
+        image: /images/stars/grace-kelly/regions/0/places/5/image.jpg
+        imageAlt: Vintage cars in the Prince of Monaco's car collection
+        imageFocus: center
+        imageCredit: Victor Grigas / CC BY-SA 4.0
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:Monaco_Top_Cars_Collection_2016-546.jpg
         description: >
           Rainier was a hopeless car enthusiast, and his collection ended up
           outgrowing the palace garage. Among the Ferraris and Rolls-Royces is
@@ -198,6 +239,12 @@ regions:
         status: Open
       - name: Théâtre Princesse Grace
         category: Do
+        image: /images/stars/grace-kelly/regions/0/places/6/image.jpg
+        imageAlt: Avenue d'Ostende, Monaco
+        imageFocus: center
+        imageCredit: Avenue d'Ostende. Tiia Monto / CC BY-SA 3.0
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:Monaco_-_Avenue_d%27Ostende.jpg
         description: >
           If you want to see Grace's own taste, book a seat here. She oversaw
           the restoration of this 1930s theatre, designed the interior herself,
@@ -212,6 +259,12 @@ regions:
         status: Open
       - name: Casino de Monte-Carlo
         category: Drink
+        image: /images/stars/grace-kelly/regions/0/places/7/image.jpg
+        imageAlt: Casino de Monte-Carlo seen from its gardens
+        imageFocus: center
+        imageCredit: Alexkom000 / CC BY 4.0
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:2024-09-22_Casino_de_Monte_Carlo.jpg
         description: >
           In the run-up to the wedding, Grace's father hosted a champagne dinner
           here, and *Photoplay* caught the bride and groom dancing cheek to
@@ -235,6 +288,12 @@ regions:
         status: Open
       - name: Monte-Carlo Beach
         category: Do
+        image: /images/stars/grace-kelly/regions/0/places/9/image.jpg
+        imageAlt: Striped parasols at Monte-Carlo Beach
+        imageFocus: center
+        imageCredit: otterboris / CC BY 3.0
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:MONTE_CARLO_BEACH_HOTEL_2_-_panoramio.jpg
         description: >
           In 1963 *Photoplay* noted approvingly that Princess Grace took her
           children to the beach without having the sands cleared first. You will
@@ -255,6 +314,7 @@ regions:
       Photoplay spread of Grace Kelly and Cary Grant filming To Catch a Thief on
       the French Riviera
     imageFocus: top
+    imageFit: whole
     caption: >-
       Nice work if you can get it: with Cary Grant on the Riviera. Photoplay,
       August 1955
@@ -262,6 +322,12 @@ regions:
       - name: Carlton Cannes
         category: Sleep
         venueSlug: carlton-cannes
+        image: /images/stars/grace-kelly/regions/1/places/0/image.jpg
+        imageAlt: The Carlton hotel on La Croisette, Cannes
+        imageFocus: center
+        imageCredit: Gilberet Bochenek / CC BY-SA 4.0
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Carlton-Cannes-2023.jpg
         description: >
           If you only book one hotel on this trail, make it this one. Grace
           stayed at the Carlton while filming *To Catch a Thief* in the summer
@@ -278,6 +344,12 @@ regions:
         status: Open
       - name: La Croix-des-Gardes
         category: See
+        image: /images/stars/grace-kelly/regions/1/places/1/image.jpg
+        imageAlt: Bay of Cannes seen from La Croix-des-Gardes
+        imageFocus: center
+        imageCredit: Florian Pépellin / CC BY-SA 3.0
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:Parc_de_la_Croix-des-Gardes,_Cannes_(2014).JPG
         description: >
           The costume ball in *To Catch a Thief*, where Grace wears the gold
           gown, used a château in this smart hillside district for its
@@ -291,6 +363,12 @@ regions:
     places:
       - name: Drive the corniches
         category: Do
+        image: /images/stars/grace-kelly/regions/2/places/0/image.jpg
+        imageAlt: Bridge on the Moyenne Corniche at Èze
+        imageFocus: center
+        imageCredit: Moyenne Corniche, Èze. miketnorton / CC BY 2.0
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:Eze_Bridge_on_Moyenne_Corniche_(middle_coastal_road).jpg
         description: >
           In *To Catch a Thief*, Grace takes Cary Grant for a spin in an
           open-topped Sunbeam Alpine while he quietly clutches his knees. You
@@ -305,6 +383,12 @@ regions:
         status: Open
       - name: Nice flower market
         category: See
+        image: /images/stars/grace-kelly/regions/2/places/1/image.jpg
+        imageAlt: Flower stalls at the Cours Saleya market, Nice
+        imageFocus: center
+        imageCredit: Irene Grassi / CC BY-SA 2.0
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:Nice,_March%C3%A9_aux_fleurs_(23980015333).jpg
         description: >
           The scene in which Cary Grant is pelted with blooms is set in the Nice
           flower market. Film detectives have worked out that Hitchcock shot it
@@ -315,6 +399,12 @@ regions:
         status: Open
       - name: Saint-Paul-de-Vence
         category: See
+        image: /images/stars/grace-kelly/regions/2/places/2/image.jpg
+        imageAlt: Hilltop village of Saint-Paul-de-Vence
+        imageFocus: center
+        imageCredit: Berthold Werner / CC BY-SA 3.0
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:Saint-Paul-de-Vence_BW_2011-06-09_12-19-00.JPG
         description: >
           Two days after meeting Rainier in May 1955, Grace came to this hilltop
           village with the French actor Jean-Pierre Aumont, who was then the
@@ -326,6 +416,11 @@ regions:
         status: Open
       - name: Saint-Jeannet
         category: See
+        image: /images/stars/grace-kelly/regions/2/places/3/image.jpg
+        imageAlt: Saint-Jeannet beneath its cliff
+        imageFocus: center
+        imageCredit: Olivier Cleynen / CC BY 4.0
+        imageSource: https://commons.wikimedia.org/wiki/File:Saint-Jeannet_01.jpg
         description: >
           John Robie's hilltop villa, all terraces and vines, is just outside
           this village beneath a great limestone crag. The house is private and
@@ -337,6 +432,12 @@ regions:
         status: Open
       - name: Peille
         category: See
+        image: /images/stars/grace-kelly/regions/2/places/4/image.jpg
+        imageAlt: The mountain village of Peille
+        imageFocus: center
+        imageCredit: MOSSOT / CC BY-SA 3.0
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:Peille_-_Le_village_vu_de_la_chapelle_Saint-Roch.JPG
         description: >
           High above Monaco is Roc Agel, the 56-hectare mountain estate that
           Grace and Rainier bought in 1957, and where she grew vegetables and
@@ -349,6 +450,12 @@ regions:
         status: Open
       - name: Walk around Cap Ferrat
         category: Do
+        image: /images/stars/grace-kelly/regions/2/places/5/image.jpg
+        imageAlt: Aerial view of Cap Ferrat
+        imageFocus: center
+        imageCredit: Olivier Cleynen / CC BY 4.0
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:Aerial_view_of_Saint-Jean-Cap-Ferrat.jpg
         description: >
           As a bachelor, Rainier lived here at the Villa Iberia, and *Photoplay*
           reported that he brought Grace and her parents to lunch in the days
@@ -360,6 +467,11 @@ regions:
         status: Open
       - name: Loulou Pirate
         category: Eat
+        image: /images/stars/grace-kelly/regions/2/places/6/image.jpg
+        imageAlt: The coast at Roquebrune-Cap-Martin
+        imageFocus: center
+        imageCredit: Roquebrune-Cap-Martin. Florian Pépellin / CC BY-SA 3.0
+        imageSource: https://commons.wikimedia.org/wiki/File:Roquebrune_Cap-Martin.JPG
         description: >
           In the 1960s this was Le Pirate, a seafront party spot run by a former
           croupier with an earring and a flair for publicity. Sinatra and Bardot
@@ -376,6 +488,12 @@ regions:
     places:
       - name: Hôtel Plaza Athénée
         category: Sleep
+        image: /images/stars/grace-kelly/regions/3/places/0/image.jpg
+        imageAlt: Red awnings and balconies at Hôtel Plaza Athénée, Paris
+        imageFocus: center
+        imageCredit: Joe deSousa / CC0
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:Facade_of_the_H%C3%B4tel_Plaza_Ath%C3%A9n%C3%A9e,_Paris_17_July_2017.jpg
         description: >
           Red geraniums, red awnings, and Dior practically next door: the Plaza
           Athénée is Paris in its good jewellery. Grace was a guest, and it
@@ -391,6 +509,12 @@ regions:
         status: Open
       - name: Hôtel Lancaster
         category: Sleep
+        image: /images/stars/grace-kelly/regions/3/places/1/image.jpg
+        imageAlt: Rue de Berri, Paris
+        imageFocus: center
+        imageCredit: Rue de Berri. Chabe01 / CC BY-SA 4.0
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:Rue_Berri_-_Paris_VIII_(FR75)_-_2021-08-22_-_1.jpg
         description: >
           A former private mansion just off the Champs-Élysées, beloved of
           Marlene Dietrich, Greta Garbo, and Grace. It still feels like staying
@@ -403,6 +527,12 @@ regions:
         status: Open
       - name: Hôtel Raphael
         category: Sleep
+        image: /images/stars/grace-kelly/regions/3/places/2/image.jpg
+        imageAlt: Entrance to Hôtel Raphael, Paris
+        imageFocus: center
+        imageCredit: Peter Potrowl (sitemai.eu) / CC BY 2.5
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Rapha%C3%ABl,_Paris_2.jpg
         description: >
           Here is one for the true devotees. In October 1955 *Photoplay*
           described the "expensive, decorous" Raphael as a favourite of both
@@ -417,6 +547,10 @@ regions:
         status: Closed
       - name: And the rest of the guest book
         category: Sleep
+        image: /images/stars/grace-kelly/regions/3/places/3/image.jpg
+        imageAlt: The facade of the Ritz Paris on Place Vendôme
+        imageFocus: center
+        imageCredit: The Ritz Paris. Gzen92 / CC BY-SA 4.0
         description: >
           Grace got around. She also features in the histories of [the
           Ritz](/venues/the-ritz-paris), [the George V](/venues/george-v-paris),
@@ -425,6 +559,12 @@ regions:
         status: Open
       - name: Maxim's
         category: Eat
+        image: /images/stars/grace-kelly/regions/3/places/4/image.jpg
+        imageAlt: Maxim's restaurant on rue Royale, Paris
+        imageFocus: center
+        imageCredit: Ricardalovesmonuments / CC BY-SA 4.0
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:Maxim%27s,_7_Rue_Royale,_75008_Paris,_14_September_2019.jpg
         description: >
           Grace loved this crimson and gilt temple of Belle Époque excess, and
           it is still going. Dress up properly, order champagne, and pretend you
@@ -436,6 +576,12 @@ regions:
         status: Open
       - name: Maxim's sur Seine
         category: Do
+        image: /images/stars/grace-kelly/regions/3/places/5/image.jpg
+        imageAlt: The Maxim's boat on the Seine, Paris
+        imageFocus: center
+        imageCredit: Norio NAKAYAMA / CC BY-SA 2.0
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:Bateau_Ivre_Maxim%E2%80%99s,_Paris_2_August_2015.jpg
         description: >
           Full confession: Grace never did this one. But she adored Maxim's, and
           this is Maxim's afloat, a dinner cruise dressed in the restaurant's
@@ -451,6 +597,12 @@ regions:
         status: Open
       - name: La Tour d'Argent
         category: Eat
+        image: /images/stars/grace-kelly/regions/3/places/6/image.jpg
+        imageAlt: La Tour d'Argent restaurant seen from the Seine
+        imageFocus: center
+        imageCredit: Tangopaso / Public domain
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:Tour_d%27Argent_restaurant_seen_from_Seine_River.jpg
         description: >
           Every pressed duck served here comes with its own number, and Grace is
           on the restaurant's roll of distinguished duck eaters. Order it, keep
@@ -468,6 +620,12 @@ regions:
     places:
       - name: La Couronne
         category: Eat
+        image: /images/stars/grace-kelly/regions/4/places/0/image.jpg
+        imageAlt: Half-timbered façade of La Couronne, Rouen
+        imageFocus: center
+        imageCredit: César2701 / CC BY-SA 4.0
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:Fa%C3%A7ade_du_Restaurant_La_Couronne_-_2023.jpg
         description: >
           Said to date from 1345, this half-timbered inn in Rouen lines its
           walls with signed photographs of famous diners, Grace among them. It
@@ -484,6 +642,12 @@ regions:
     places:
       - name: Hôtel du Palais
         category: Sleep
+        image: /images/stars/grace-kelly/regions/5/places/0/image.jpg
+        imageAlt: Hôtel du Palais, Biarritz
+        imageFocus: center
+        imageCredit: Andrew Stobart / CC BY-SA 4.0
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:H%C3%B4tel_du_Palais_Biarritz_Napol%C3%A9on_III.jpg
         description: >
           Napoleon III built this seafront palace for the Empress Eugénie, and
           Hollywood moved in about a century later. Grace stayed here, as did
@@ -500,10 +664,22 @@ regions:
       medals for rowing and then made a fortune in construction. The family
       neighbourhood of East Falls is a short hop from the centre, and you can
       see her whole childhood in an afternoon.
+    image: /images/stars/grace-kelly/regions/6/image.jpg
+    imageAlt: Statue of Jack Kelly rowing, Kelly Drive, Philadelphia
     imageFocus: center
+    imageFit: whole
+    caption: >-
+      Statue of Jack Kelly rowing, Kelly Drive, Philadelphia. Photo: Smallbones
+      / Public domain
     places:
       - name: 3901 Henry Avenue
         category: See
+        image: /images/stars/grace-kelly/regions/6/places/0/image.jpg
+        imageAlt: The Kelly family home at 3901 Henry Avenue, Philadelphia
+        imageFocus: center
+        imageCredit: Shuvaev / CC BY-SA 3.0
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:The_Kelly_Family_House_in_East_Falls,_Philadelphia.JPG
         description: >
           Jack Kelly built this handsome brick house himself, naturally, and it
           was here that Rainier came for Christmas in 1955 and left engaged.
@@ -538,6 +714,12 @@ regions:
         status: Open
       - name: Philadelphia Museum of Art
         category: See
+        image: /images/stars/grace-kelly/regions/6/places/3/image.jpg
+        imageAlt: Philadelphia Museum of Art
+        imageFocus: center
+        imageCredit: Wikimedia Commons contributor / Public domain
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:Philadelphia_Museum_of_Art,_main_building.jpg
         description: >
           Grace gave her wedding dress to her hometown museum in 1956. According
           to *Photoplay*, there was a condition: if she ever had a daughter, she
@@ -552,6 +734,12 @@ regions:
         status: Open
       - name: Bucks County Playhouse
         category: Do
+        image: /images/stars/grace-kelly/regions/6/places/4/image.jpg
+        imageAlt: Bucks County Playhouse beside the mill dam, New Hope
+        imageFocus: center
+        imageCredit: Zeete / CC BY-SA 4.0
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:Mill_Dam,_Bucks_County_Playhouse,_New_Hope,_PA_-_2025.jpg
         description: >
           Grace made her professional stage debut in this converted mill in
           1949. New Hope is one of the prettiest little towns in Pennsylvania,
@@ -563,10 +751,22 @@ regions:
         status: Open
   - region: Ocean City, New Jersey
     intro: ''
+    image: /images/stars/grace-kelly/regions/7/image.jpg
+    imageAlt: Vintage view of the beach at Ocean City, New Jersey
     imageFocus: center
+    imageFit: whole
+    caption: >-
+      Vintage view of the beach at Ocean City, New Jersey. Photo: John Margolies
+      / Public domain (cropped)
     places:
       - name: The Flanders Hotel
         category: Sleep
+        image: /images/stars/grace-kelly/regions/7/places/0/image.jpg
+        imageAlt: The Flanders Hotel, Ocean City, New Jersey
+        imageFocus: center
+        imageCredit: John Margolies / Public domain (cropped)
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:Flanders_Hotel,_Ocean_City,_New_Jersey_LCCN2017711013.tif
         description: >
           The Kellys stayed at this boardwalk landmark in 1931 while their
           summer house was being finished. These days it hosts the Ocean City
@@ -611,12 +811,18 @@ regions:
       Photoplay article That Girl Kelly and Me by Rita Gam, with a full-page
       photo of Grace Kelly
     imageFocus: top
+    imageFit: whole
     caption: >-
       Rita Gam tells all, or at least the bit about the prunes. Photoplay, April
       1955
     places:
       - name: The Barbizon
         category: See
+        image: /images/stars/grace-kelly/regions/8/places/0/image.jpg
+        imageAlt: The former Barbizon Hotel on Lexington Avenue, New York
+        imageFocus: center
+        imageCredit: Epicgenius / CC BY-SA 4.0
+        imageSource: https://commons.wikimedia.org/wiki/File:Lexington_Av_Feb_2023_95.jpg
         description: >
           In 1947 a determined Grace arrived to study acting and moved into this
           women-only hotel, where gentlemen were not permitted above the ground
@@ -628,6 +834,11 @@ regions:
         status: Open
       - name: Manhattan House
         category: See
+        image: /images/stars/grace-kelly/regions/8/places/1/image.jpg
+        imageAlt: Manhattan House, East 66th Street, New York
+        imageFocus: center
+        imageCredit: Jim.henderson / Public domain
+        imageSource: https://commons.wikimedia.org/wiki/File:Manhattan_House_200E66_jeh.JPG
         description: >
           Once she could afford it, Grace took an apartment in this vast
           white-brick modernist block and filled it with French Provincial
@@ -638,6 +849,12 @@ regions:
         status: Open
       - name: Waldorf Astoria New York
         category: Sleep
+        image: /images/stars/grace-kelly/regions/8/places/2/image.jpg
+        imageAlt: Waldorf Astoria New York
+        imageFocus: center
+        imageCredit: Epicgenius / CC BY-SA 4.0
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:Waldorf_Astoria_New_York_Nov_2025_08.jpg
         description: >
           The night after the engagement was announced in January 1956, Grace
           and Rainier made their entrance at the Monte Carlo Ball here. She wore
@@ -651,6 +868,12 @@ regions:
         status: Open
       - name: Sardi's
         category: Eat
+        image: /images/stars/grace-kelly/regions/8/places/3/image.jpg
+        imageAlt: Sardi's restaurant, New York
+        imageFocus: center
+        imageCredit: Leonard J. DeFrancisci / CC BY-SA 3.0
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:Sardi%27s_restaurant_(Manhattan,_New_York)_001.jpg
         description: >
           The theatre crowd's favourite canteen, with caricatures on every inch
           of wall. Grace joked in 1955 that actors had become so respectable,
@@ -663,6 +886,11 @@ regions:
         status: Open
       - name: Le Veau d'Or
         category: Eat
+        image: /images/stars/grace-kelly/regions/8/places/4/image.jpg
+        imageAlt: Le Veau d'Or, New York
+        imageFocus: center
+        imageCredit: Transpoman / CC BY-SA 4.0
+        imageSource: https://commons.wikimedia.org/wiki/File:Le_Veau_d%27Or_NYC.jpg
         description: >
           A tiny French bistro that opened in 1937, fed Grace, Orson Welles, and
           Jackie Onassis, and has lately been brought back to life with great
@@ -671,6 +899,11 @@ regions:
         status: Open
       - name: The Stork Club site
         category: See
+        image: /images/stars/grace-kelly/regions/8/places/5/image.jpg
+        imageAlt: Paley Park, New York, on the site of the Stork Club
+        imageFocus: center
+        imageCredit: Paley Park. Rhododendrites / CC BY-SA 4.0
+        imageSource: https://commons.wikimedia.org/wiki/File:Paley_Park_(54035).jpg
         description: >
           Grace was a regular before she was a royal. The club closed in 1965,
           and Paley Park now stands on the spot, a tiny garden with a waterfall.
@@ -683,6 +916,12 @@ regions:
     places:
       - name: Castle Hill Inn
         category: Sleep
+        image: /images/stars/grace-kelly/regions/9/places/0/image.jpg
+        imageAlt: Castle Hill Lighthouse at sunset, Newport
+        imageFocus: center
+        imageCredit: Castle Hill Lighthouse. Heather Mattos / CC BY-SA 4.0
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:Castle_Hill_Light_-_Newport_RI.jpg
         description: >
           Grace stayed in the Harbor Houses here while making *High Society*,
           her last film. The story goes that staff spotted her scrambling down
@@ -696,6 +935,11 @@ regions:
         status: Open
       - name: Bellevue Avenue and Clarendon Court
         category: See
+        image: /images/stars/grace-kelly/regions/9/places/1/image.jpg
+        imageAlt: Clarendon Court through its gates, Newport
+        imageFocus: center
+        imageCredit: Matt Hoke / CC BY-SA 3.0
+        imageSource: https://commons.wikimedia.org/wiki/File:ClarendonCourt.JPG
         description: >
           The *High Society* mansion is Clarendon Court, still private and still
           outrageous. Drive slowly down Bellevue Avenue with the roof down and
@@ -711,6 +955,12 @@ regions:
     places:
       - name: Biltmore Estate
         category: See
+        image: /images/stars/grace-kelly/regions/10/places/0/image.jpg
+        imageAlt: Biltmore House, Asheville
+        imageFocus: center
+        imageCredit: Warren LeMay / CC0
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:Biltmore_House,_Biltmore_Estate,_Asheville,_NC_(46727467431).jpg
         description: >
           In *The Swan*, Grace plays a princess who is expected to marry a
           prince. Within months of filming, life took the hint. Biltmore, the
@@ -729,13 +979,20 @@ regions:
       Grace Kelly holding her Oscar beside William Holden at the 1955 Academy
       Awards
     imageFocus: center
+    imageFit: whole
     caption: >-
       With William Holden and her Oscar for The Country Girl, 1955. Photo: Los
-      Angeles Times / UCLA Library, CC BY 4.0, cropped
+      Angeles Times / UCLA Library, CC BY 4.0
     places:
       - name: Hotel Bel-Air
         category: Sleep
         venueSlug: hotel-bel-air
+        image: /images/stars/grace-kelly/regions/11/places/0/image.jpg
+        imageAlt: >-
+          The swimming pool and lush gardens of the Hotel Bel-Air in Stone
+          Canyon, Los Angeles
+        imageFocus: center
+        imageCredit: Alan Light / CC BY 2.0
         description: >
           Grace's Hollywood hideaway. She stayed so often that there is a suite
           in her name, all vaulted ceilings and soft 1940s colours, with a
@@ -749,6 +1006,12 @@ regions:
       - name: Chateau Marmont
         category: Sleep
         venueSlug: chateau-marmont
+        image: /images/stars/grace-kelly/regions/11/places/1/image.jpg
+        imageAlt: Chateau Marmont, Los Angeles
+        imageFocus: center
+        imageCredit: Tony Hisgett / CC BY 2.0
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:Chateau_Marmont_Hollywood_(15061611393).jpg
         description: >
           The young Grace took Room 53 around the time of *High Noon*. Legend
           has it that she paced the floor rehearsing at full volume and tried to
@@ -759,6 +1022,11 @@ regions:
         status: Open
       - name: Musso & Frank Grill
         category: Eat
+        image: /images/stars/grace-kelly/regions/11/places/2/image.jpg
+        imageAlt: Musso & Frank Grill, Hollywood
+        imageFocus: center
+        imageCredit: Gary Minnaert / Public domain
+        imageSource: https://commons.wikimedia.org/wiki/File:Musso%26Franks_03.jpg
         description: >
           The composer Van Dyke Parks, then a child actor, remembered being
           taken here in 1955 with Grace and Alec Guinness, and sitting in
@@ -771,6 +1039,11 @@ regions:
         status: Open
       - name: The Beverly Hilton
         category: Drink
+        image: /images/stars/grace-kelly/regions/11/places/3/image.jpg
+        imageAlt: The Beverly Hilton
+        imageFocus: center
+        imageCredit: Minnaert / Public domain
+        imageSource: https://commons.wikimedia.org/wiki/File:BeverlyHilton01.jpg
         description: >
           Grace was honorary hostess at a glittering charity awards dinner here,
           covered by *Photoplay* in January 1956, when the hotel was brand new.
@@ -783,6 +1056,12 @@ regions:
         status: Open
       - name: Academy Museum of Motion Pictures
         category: See
+        image: /images/stars/grace-kelly/regions/11/places/4/image.jpg
+        imageAlt: The former May Company building, now part of the Academy Museum
+        imageFocus: center
+        imageCredit: Carol M. Highsmith / Public domain
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:Highsmithmaycompanywilshire.jpg
         description: >
           Visitors have spotted a life cast of Grace's face among the displays,
           which is both fascinating and faintly eerie. Exhibits rotate, so check
@@ -794,6 +1073,12 @@ regions:
         status: Open
       - name: Hollywood Walk of Fame Star
         category: See
+        image: /images/stars/grace-kelly/regions/11/places/5/image.jpg
+        imageAlt: Grace Kelly's star on the Hollywood Walk of Fame
+        imageFocus: center
+        imageCredit: Andrek02 / CC0
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:Hollywood_Walk_of_Fame_-_Grace_Kelly.jpg
         description: |
           Grace's star is at 6329 Hollywood Boulevard.
         detail: Hollywood. Free to visit.
@@ -809,6 +1094,12 @@ regions:
     places:
       - name: Sony Pictures Studio Tour, formerly MGM
         category: Do
+        image: /images/stars/grace-kelly/regions/12/places/0/image.jpg
+        imageAlt: Gate of Sony Pictures Studios, formerly MGM, Culver City
+        imageFocus: center
+        imageCredit: Coolcaesar / CC BY-SA 3.0
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:Sony_Pictures_Entertainment_entrance_1.jpg
         description: >
           Her home studio, and the one to choose if you only do one. It was the
           base for *The Swan* and *High Society*, and *Photoplay* once solemnly
@@ -828,6 +1119,12 @@ regions:
         status: Open
       - name: Paramount Pictures Studio Tour
         category: Do
+        image: /images/stars/grace-kelly/regions/12/places/1/image.jpg
+        imageAlt: The Paramount Pictures gate, Hollywood
+        imageFocus: center
+        imageCredit: Carol M. Highsmith / Public domain
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:Paramount_Pictures_entrance_gate,_Hollywood,_Los_Angeles,_California_LCCN2011630074.tif
         description: >
           This is where Hitchcock built the *Rear Window* courtyard, indoors, on
           Stage 18. There were thirty-one apartments, twelve of them fully
@@ -844,6 +1141,12 @@ regions:
         status: Open
       - name: Warner Bros. Studio Tour
         category: Do
+        image: /images/stars/grace-kelly/regions/12/places/2/image.jpg
+        imageAlt: Warner Bros. water tower, Burbank
+        imageFocus: center
+        imageCredit: Chris Yarzab / CC BY 2.0
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:Warner_Bros._Studios_Water_Tower_2020.jpg
         description: >
           Grace and Hitchcock first worked together here, on *Dial M for
           Murder*, in the summer of 1953. Choose the TCM Classic Films Tour,
@@ -861,6 +1164,12 @@ regions:
     places:
       - name: Sahara Las Vegas
         category: Sleep
+        image: /images/stars/grace-kelly/regions/13/places/0/image.jpg
+        imageAlt: Entrance to the Sahara, Las Vegas, in 2006
+        imageFocus: center
+        imageCredit: Johnwalton / CC BY-SA 3.0
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:Sahara_Hotel_Casino_Las_Vegas_(entrance).jpg
         description: >
           In April 1955, fresh from winning her Oscar, Grace let her hair down
           at the Sahara with Cary Grant, his wife Betsy Drake, and the Scarecrow
@@ -877,6 +1186,12 @@ regions:
     places:
       - name: Ambassador Chicago
         category: Sleep
+        image: /images/stars/grace-kelly/regions/14/places/0/image.jpg
+        imageAlt: State Parkway in the Gold Coast district, Chicago
+        imageFocus: center
+        imageCredit: State Parkway. Warren LeMay / CC BY-SA 2.0
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:State_Parkway,_Gold_Coast,_Chicago,_IL_(52878190725).jpg
         description: >
           When this was the Ambassador East, Booth One in the Pump Room was the
           place to be seen between trains, and Grace was photographed there in
@@ -892,6 +1207,11 @@ regions:
     places:
       - name: The Connaught
         category: Sleep
+        image: /images/stars/grace-kelly/regions/15/places/0/image.jpg
+        imageAlt: Entrance to The Connaught, Mayfair
+        imageFocus: center
+        imageCredit: JRennocks / CC BY 4.0
+        imageSource: https://commons.wikimedia.org/wiki/File:The_Connaught_Hotel.jpg
         description: >
           Her favourite London hotel, and when you see it you will understand
           why. Grace and Rainier stayed here on a quiet break in November 1957.
@@ -914,6 +1234,12 @@ regions:
       - name: Savoy Grill
         category: Eat
         venueSlug: the-savoy-london
+        image: /images/stars/grace-kelly/regions/15/places/1/image.jpg
+        imageAlt: Savoy Court and The Savoy, London
+        imageFocus: center
+        imageCredit: Anthony O'Neil / CC BY-SA 2.0
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:Entrance_to_the_Savoy_Hotel,_London_-_geograph.org.uk_-_2281522.jpg
         description: >
           Staff at the Savoy Grill say Grace liked a table near the entrance, so
           that she could see who was coming in and give everyone a good look at
@@ -923,6 +1249,11 @@ regions:
         status: Open
       - name: The Grace Kelly shopping crawl
         category: Do
+        image: /images/stars/grace-kelly/regions/15/places/2/image.jpg
+        imageAlt: Old Bond Street, London
+        imageFocus: center
+        imageCredit: Old Bond Street. Garry Knight / CC BY 2.0
+        imageSource: https://commons.wikimedia.org/wiki/File:Old_Bond_Street,_London.jpg
         description: >
           Put on flat shoes, because this one is an entire Mayfair afternoon.
           Begin at [Smythson](https://www.smythson.com) on New Bond Street for
@@ -935,10 +1266,22 @@ regions:
         status: Open
   - region: Henley-on-Thames
     intro: ''
+    image: /images/stars/grace-kelly/regions/16/image.jpg
+    imageAlt: Victorian colour print of Henley-on-Thames
     imageFocus: center
+    imageFit: whole
+    caption: >-
+      Victorian colour print of Henley-on-Thames. Photo: Library of Congress /
+      Public domain
     places:
       - name: The Relais Henley
         category: Sleep
+        image: /images/stars/grace-kelly/regions/16/places/0/image.jpg
+        imageAlt: The Relais Henley under its former Red Lion name
+        imageFocus: center
+        imageCredit: Tim Sheerman-Chase / CC BY 2.0
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:Red_Lion_Hotel,_Henley-on-Thames.jpg
         description: >
           The budget-friendly pick on the trail, and one with a cracking story.
           In 1920 Henley Royal Regatta turned down the entry of Grace's father.
@@ -958,6 +1301,12 @@ regions:
     places:
       - name: The Queens Hotel
         category: Sleep
+        image: /images/stars/grace-kelly/regions/17/places/0/image.jpg
+        imageAlt: The Queens Hotel, Leeds
+        imageFocus: center
+        imageCredit: Mtaylor848 / CC BY-SA 4.0
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:Queen%27s_Hotel,_Leeds_(26th_May_2022)_001.jpg
         description: >
           Perhaps the least expected stop on the trail. In October 1972 Grace,
           Rainier, Cary Grant, and Roger Moore all boarded a train at King's
@@ -975,6 +1324,12 @@ regions:
     places:
       - name: The Georgian House, Edinburgh
         category: See
+        image: /images/stars/grace-kelly/regions/18/places/0/image.jpg
+        imageAlt: The Georgian House, Charlotte Square, Edinburgh
+        imageFocus: center
+        imageCredit: David Hillas / CC BY-SA 2.0
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:The_Georgian_House,_Edinburgh_-_geograph.org.uk_-_4833073.jpg
         description: >
           Grace was given a private tour of this beautifully restored townhouse
           when she came up for the 1976 Festival, and a candid photograph of her
@@ -989,6 +1344,11 @@ regions:
         status: Open
       - name: The Signet Library, Edinburgh
         category: See
+        image: /images/stars/grace-kelly/regions/18/places/1/image.jpg
+        imageAlt: The Signet Library, Edinburgh
+        imageFocus: center
+        imageCredit: Tartanqueen / CC BY-SA 4.0
+        imageSource: https://commons.wikimedia.org/wiki/File:Signet_Library.jpg
         description: >
           Twenty years after her last film, Grace stepped back in front of an
           audience here in 1976, reading American poetry in one of the loveliest
@@ -997,6 +1357,12 @@ regions:
         status: Open
       - name: The Caledonian, Edinburgh
         category: Sleep
+        image: /images/stars/grace-kelly/regions/18/places/2/image.jpg
+        imageAlt: The Caledonian, Edinburgh
+        imageFocus: center
+        imageCredit: Enric / CC BY-SA 4.0
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:Edinburgh_-_Edinburgh,_4_Princes_Street,_Caledonian_Hotel_-_20140426181813.jpg
         description: >
           The grand red sandstone railway hotel at the end of Princes Street,
           where Grace met the press during that 1976 visit. Ask for a room with
@@ -1009,6 +1375,11 @@ regions:
         status: Open
       - name: Tannadice Park, Dundee
         category: See
+        image: /images/stars/grace-kelly/regions/18/places/3/image.jpg
+        imageAlt: Tannadice Park under floodlights, Dundee
+        imageFocus: center
+        imageCredit: Wanaka / Public domain
+        imageSource: https://commons.wikimedia.org/wiki/File:Tannadice_2007-10-31.jpg
         description: >
           On September 30, 1981, Princess Grace of Monaco watched AS Monaco play
           Dundee United. Monaco won on the night and still went out of the
@@ -1030,10 +1401,22 @@ regions:
     places: []
   - region: County Mayo
     intro: ''
+    image: /images/stars/grace-kelly/regions/20/image.jpg
+    imageAlt: Seven Arches viaduct, Newport, County Mayo
     imageFocus: center
+    imageFit: whole
+    caption: >-
+      Seven Arches viaduct, Newport, County Mayo. Photo: Suzanne Mischyshyn / CC
+      BY-SA 2.0
     places:
       - name: The Kelly homestead, Drimurla
         category: See
+        image: /images/stars/grace-kelly/regions/20/places/0/image.jpg
+        imageAlt: Countryside near Newport, County Mayo
+        imageFocus: center
+        imageCredit: Near Newport, County Mayo. Colin Park / CC BY-SA 2.0
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:Burrishoole_Bridge_near_Newport,_Co_Mayo_-_geograph.org.uk_-_5220660.jpg
         description: >
           Just outside Newport, overlooking the wonderfully named Leg of Mutton
           Lake, are the remains of the tiny cottage where Grace's grandfather
@@ -1046,6 +1429,11 @@ regions:
         status: Open
       - name: Newport and Croagh Patrick
         category: Do
+        image: /images/stars/grace-kelly/regions/20/places/1/image.jpg
+        imageAlt: Croagh Patrick, County Mayo
+        imageFocus: center
+        imageCredit: MickReynolds / CC BY-SA 4.0
+        imageSource: https://commons.wikimedia.org/wiki/File:Clew_Bay_Croagh_Patrick.jpg
         description: >
           Newport has a sculpture of Grace, seated and facing towards the old
           family home. From there it is a short drive to Croagh Patrick,
@@ -1060,6 +1448,11 @@ regions:
     places:
       - name: The Shelbourne
         category: Sleep
+        image: /images/stars/grace-kelly/regions/21/places/0/image.jpg
+        imageAlt: The Shelbourne, Dublin
+        imageFocus: center
+        imageCredit: Type17 / CC BY-SA 3.0
+        imageSource: https://commons.wikimedia.org/wiki/File:Shelbourne,-Dublin.jpg
         description: >
           Grace was based at the Gresham in 1961, when the crowds outside were
           so frantic that she and Rainier had to be rescued. When she returned
@@ -1077,6 +1470,12 @@ regions:
     places:
       - name: Parknasilla Resort
         category: Sleep
+        image: /images/stars/grace-kelly/regions/22/places/0/image.jpg
+        imageAlt: Victorian colour print of Parknasilla, County Kerry
+        imageFocus: center
+        imageCredit: Library of Congress / Public domain
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:At_Parknasilla._County_Kerry,_Ireland-LCCN2002717416.tif
         description: >
           After the crowds of Dublin and Mayo, the family escaped here in 1961,
           to a big, comfortable hotel on a wild and wooded bay. The Princess
@@ -1088,6 +1487,12 @@ regions:
         status: Open
       - name: The Great Southern Killarney
         category: Sleep
+        image: /images/stars/grace-kelly/regions/22/places/1/image.jpg
+        imageAlt: Victorian colour print of the Great Southern Hotel, Killarney
+        imageFocus: center
+        imageCredit: Library of Congress / Public domain
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:Great_Southern_Hotel,_Killarney._County_Kerry,_Ireland-LCCN2002717433.jpg
         description: >
           A magnificent Victorian railway hotel beside the station, with a
           sweeping staircase and its own Grace Kelly Suite, complete with
@@ -1104,6 +1509,12 @@ regions:
     places:
       - name: Danieli, Venezia, A Four Seasons Hotel
         category: Sleep
+        image: /images/stars/grace-kelly/regions/23/places/0/image.jpg
+        imageAlt: Hotel Danieli, Venice
+        imageFocus: center
+        imageCredit: Radu Costel / CC BY-SA 3.0
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:Hotel_Danieli_-_panoramio_-_Radu_Costel.jpg
         description: >
           Grace's regular address in Venice, a fifteenth-century palace on the
           lagoon with a staircase designed for sweeping down. It reopened as a
@@ -1117,6 +1528,12 @@ regions:
       - name: The Gritti Palace, Venice
         category: Sleep
         venueSlug: the-gritti-palace
+        image: /images/stars/grace-kelly/regions/23/places/1/image.jpg
+        imageAlt: The Gritti Palace on the Grand Canal, Venice
+        imageFocus: center
+        imageCredit: Didier Descouens / CC BY-SA 4.0
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:Palazzo_Pisani_Gritti_(Venice).jpg
         description: >
           Venice's other great address counts Grace among its frequent guests,
           along with Winston Churchill and Ernest Hemingway, who called it his
@@ -1131,6 +1548,12 @@ regions:
       - name: Splendido, Portofino
         category: Sleep
         venueSlug: hotel-splendido
+        image: /images/stars/grace-kelly/regions/23/places/2/image.jpg
+        imageAlt: >-
+          The Belmond Hotel Splendido on the hillside above Portofino harbour,
+          Italian Riviera
+        imageFocus: center
+        imageCredit: Quintin Soloviev / CC BY 4.0
         description: >
           A former monastery above the prettiest harbour in Italy, with a guest
           book that takes in Grace, Bogart and Bacall, and Burton and Taylor.
@@ -1140,6 +1563,11 @@ regions:
         status: Open
       - name: Grand Hotel Quisisana, Capri
         category: Sleep
+        image: /images/stars/grace-kelly/regions/23/places/3/image.jpg
+        imageAlt: Flags outside Grand Hotel Quisisana, Capri
+        imageFocus: center
+        imageCredit: Justin Ennis (Averain) / CC BY 2.0
+        imageSource: https://commons.wikimedia.org/wiki/File:Grand_Hotel_Quisisana.jpg
         description: >
           Capri's grande dame has hosted everyone, Grace included. Take a seat
           on the terrace at cocktail hour and watch the whole island parade
@@ -1151,6 +1579,11 @@ regions:
         status: Open
       - name: Hassler Roma
         category: Sleep
+        image: /images/stars/grace-kelly/regions/23/places/4/image.jpg
+        imageAlt: Piazza Trinità dei Monti, Rome, with the Hassler on the left
+        imageFocus: center
+        imageCredit: Russell Yarwood / CC BY-SA 2.0
+        imageSource: https://commons.wikimedia.org/wiki/File:Rome_(29319735).jpg
         description: >
           At the very top of the Spanish Steps, the Hassler counts Grace and
           Rainier among its honeymooners. The rooftop view is worth the price of
@@ -1162,6 +1595,12 @@ regions:
         status: Open
       - name: Villa Cora, Florence
         category: Sleep
+        image: /images/stars/grace-kelly/regions/23/places/5/image.jpg
+        imageAlt: Florence and its cathedral seen from the hills
+        imageFocus: center
+        imageCredit: Florence. Dllu / CC BY-SA 4.0
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:Florence_Cathedral_seen_from_Piazzale_Michelangelo_dllu.jpg
         description: >
           One for the villa lovers. This nineteenth-century mansion in the hills
           just above the city has rooms inspired by its most famous past guests,
@@ -1178,6 +1617,11 @@ regions:
     places:
       - name: Four Seasons Resort Mallorca at Formentor
         category: Sleep
+        image: /images/stars/grace-kelly/regions/24/places/0/image.jpg
+        imageAlt: Formentor beach, Majorca
+        imageFocus: center
+        imageCredit: Formentor beach. Joergsam / CC BY-SA 3.0
+        imageSource: https://commons.wikimedia.org/wiki/File:HotelFormentorStrand2004.jpg
         description: >
           Majorca was the first stop on the honeymoon, and within days of the
           wedding the couple had dropped anchor in the bay here and come ashore
@@ -1191,6 +1635,12 @@ regions:
         status: Open
       - name: Castillo Hotel Son Vida
         category: Sleep
+        image: /images/stars/grace-kelly/regions/24/places/1/image.jpg
+        imageAlt: Castillo Hotel Son Vida, Palma
+        imageFocus: center
+        imageCredit: Joan Gené / CC BY-SA 4.0
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:Palma._Castell_de_Son_Vida_(2).jpg
         description: >
           Grace and Rainier were guests at the opening of this hilltop castle in
           June 1961, again with Callas and Onassis. A *Photoplay* columnist who
@@ -1208,6 +1658,11 @@ regions:
     places:
       - name: Mandarin Oriental Ritz, Madrid
         category: Sleep
+        image: /images/stars/grace-kelly/regions/25/places/0/image.jpg
+        imageAlt: The Ritz, Madrid
+        imageFocus: center
+        imageCredit: Luis García (Zaqarbal) / CC BY-SA 3.0
+        imageSource: https://commons.wikimedia.org/wiki/File:Hotel_Ritz_(Madrid)_03.jpg
         description: >
           The honeymooners stayed at the Ritz in May 1956 and took in a
           bullfight at Las Ventas. The hotel has since been restored to full
@@ -1221,6 +1676,11 @@ regions:
         status: Open
       - name: Marbella Club
         category: Sleep
+        image: /images/stars/grace-kelly/regions/25/places/1/image.jpg
+        imageAlt: Bougainvillea at the Marbella Club
+        imageFocus: center
+        imageCredit: Jeff Hitchcock / CC BY 2.0
+        imageSource: https://commons.wikimedia.org/wiki/File:Marbella_Club_Hotel2.jpg
         description: >
           Prince Alfonso's beach hotel was the clubhouse of the 1960s jet set,
           and Grace is part of its lore. Whitewashed, bougainvillea-draped, and
@@ -1232,6 +1692,11 @@ regions:
         status: Open
       - name: Seville in April
         category: Do
+        image: /images/stars/grace-kelly/regions/25/places/2/image.jpg
+        imageAlt: Horse-drawn carriage at Seville's April Fair
+        imageFocus: center
+        imageCredit: Tajchman / CC BY-SA 4.0
+        imageSource: https://commons.wikimedia.org/wiki/File:Sevilla_Feria_de_Abril_17.jpg
         description: >
           In 1966 Grace and Rainier attended the Feria as guests of the Duchess
           of Alba, at the same time as Jackie Kennedy. The world's photographers
@@ -1242,6 +1707,12 @@ regions:
         status: Open
       - name: Hotel Alfonso XIII, Seville
         category: Sleep
+        image: /images/stars/grace-kelly/regions/25/places/3/image.jpg
+        imageAlt: Hotel Alfonso XIII, Seville
+        imageFocus: center
+        imageCredit: MichalPL / CC BY-SA 4.0
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:Hotel_Alfonso_XIII,_Seville,_Spain,_August_2009.jpg
         description: >
           Built to impress visiting royalty for the 1929 exhibition, and still
           very good at it, this palace of tiles, arches, and shady courtyards is
@@ -1255,6 +1726,12 @@ regions:
         status: Open
       - name: Hotel María Cristina, San Sebastián
         category: Sleep
+        image: /images/stars/grace-kelly/regions/25/places/4/image.jpg
+        imageAlt: Hotel María Cristina beside the river, San Sebastián
+        imageFocus: center
+        imageCredit: Rehman Abubakr / CC BY-SA 4.0
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:Hotel_Maria_Cristina_-_April_2019.jpg
         description: >
           The film festival hotel, opened in 1912 and favoured by visiting stars
           ever since. Grace is on the list of golden age names linked with it,
@@ -1271,6 +1748,12 @@ regions:
         status: Open
       - name: Cristóbal Balenciaga Museum, Getaria
         category: See
+        image: /images/stars/grace-kelly/regions/25/places/5/image.jpg
+        imageAlt: Cristóbal Balenciaga Museum, Getaria
+        imageFocus: center
+        imageCredit: Alberto-g-rovi / CC BY 3.0
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:Museo_Crist%C3%B3bal_Balenciaga_(2).jpg
         description: >
           Grace wore Balenciaga throughout her 1963 television tour of Monaco,
           including a jewelled white ball gown and a green suit with a leopard
@@ -1288,12 +1771,18 @@ regions:
       Princess Grace with her children Albert and Caroline on the steps of the
       Ritz, Lisbon
     imageFocus: center
+    imageFit: whole
     caption: >-
       Arriving at the Ritz, Lisbon, with Albert and Caroline, April 1964. Photo:
       Anefo / Dutch National Archives
     places:
       - name: Palácio Estoril
         category: Sleep
+        image: /images/stars/grace-kelly/regions/26/places/0/image.jpg
+        imageAlt: Palácio Estoril hotel and gardens
+        imageFocus: center
+        imageCredit: xiquinhosilva / CC BY 2.0
+        imageSource: https://commons.wikimedia.org/wiki/File:Estoril_(53564447143).jpg
         description: >
           The hotel of spies and kings, where exiled royals and secret agents
           eyed each other over the bridge tables. Grace and Rainier were
@@ -1305,6 +1794,11 @@ regions:
         status: Open
       - name: Four Seasons Hotel Ritz Lisbon
         category: Sleep
+        image: /images/stars/grace-kelly/regions/26/places/1/image.jpg
+        imageAlt: Four Seasons Hotel Ritz Lisbon
+        imageFocus: center
+        imageCredit: Manuelvbotelho / CC BY-SA 3.0
+        imageSource: https://commons.wikimedia.org/wiki/File:Hotel_Ritz_Lisboa_5529.jpg
         description: >
           The family made the Ritz their base for a twelve-day holiday in April
           1964, setting off each day for Sintra, Fátima, and the sights. Even
@@ -1319,6 +1813,7 @@ regions:
     image: /images/stars/grace-kelly/regions/27/image.jpg
     imageAlt: Princess Grace and Prince Rainier with their young children in Switzerland
     imageFocus: center
+    imageFit: whole
     caption: >-
       The family in Switzerland, February 1960. Photo: Anefo / Dutch National
       Archives
@@ -1326,6 +1821,11 @@ regions:
       - name: Gstaad Palace
         category: Sleep
         venueSlug: palace-hotel-gstaad
+        image: /images/stars/grace-kelly/regions/27/places/0/image.jpg
+        imageAlt: Gstaad Palace in winter
+        imageFocus: center
+        imageCredit: Schweiz41 / Public domain
+        imageSource: https://commons.wikimedia.org/wiki/File:Gstaad_Palace_2020-01-02.jpg
         description: >
           The turreted queen of the Swiss Alps. Grace and Rainier had a family
           chalet in the village, and in 1957 *Photoplay* named their "lovely
@@ -1336,6 +1836,12 @@ regions:
         status: Open
       - name: The Ritz-Carlton Hotel de la Paix, Geneva
         category: Sleep
+        image: /images/stars/grace-kelly/regions/27/places/1/image.jpg
+        imageAlt: The Quai du Mont-Blanc and its grand hotels, Geneva
+        imageFocus: center
+        imageCredit: Quai du Mont-Blanc. Chabe01 / CC BY-SA 4.0
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:B%C3%A2timents_quai_Mont_Blanc_Gen%C3%A8ve_1.jpg
         description: >
           Grace stayed at this lakeside hotel in the 1960s, and its Grace Kelly
           Suite is all gold leaf and Art Deco curves, with Alpine views on a
@@ -1348,6 +1854,12 @@ regions:
         status: Open
       - name: Hotel Sacher, Vienna
         category: Sleep
+        image: /images/stars/grace-kelly/regions/27/places/2/image.jpg
+        imageAlt: Hotel Sacher, Vienna
+        imageFocus: center
+        imageCredit: Gryffindor / CC BY 2.5
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:Hotel_Sacher_Vienna_Sept_2006_002.jpg
         description: >
           Grace's photograph is still on the wall here, alongside the many other
           royals who came for the opera and stayed for the cake. Order the
@@ -1364,6 +1876,12 @@ regions:
     places:
       - name: Hotel Grande Bretagne, Athens
         category: Sleep
+        image: /images/stars/grace-kelly/regions/28/places/0/image.jpg
+        imageAlt: Hotel Grande Bretagne, Athens
+        imageFocus: center
+        imageCredit: Andrzej Otrębski / CC BY-SA 3.0
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:Athina_Hotel_Grande_Bretagne.jpg
         description: >
           The grandest hotel in Athens lists Grace among its famous guests. She
           was in the city in May 1962 for the wedding of Princess Sophia of
@@ -1377,6 +1895,12 @@ regions:
         status: Open
       - name: King George, Athens
         category: Sleep
+        image: /images/stars/grace-kelly/regions/28/places/1/image.jpg
+        imageAlt: Syntagma Square, Athens, with the Grande Bretagne and King George
+        imageFocus: center
+        imageCredit: A.Savin / CC BY-SA 3.0
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:Attica_06-13_Athens_05_Syntagma.jpg
         description: >
           Right next door to the Grande Bretagne, smaller and a touch more
           discreet, the King George also welcomed Grace, as well as Maria Callas
@@ -1390,6 +1914,12 @@ regions:
         status: Open
       - name: Mykonos Theoxenia
         category: Sleep
+        image: /images/stars/grace-kelly/regions/28/places/2/image.jpg
+        imageAlt: Windmills of Mykonos
+        imageFocus: center
+        imageCredit: Mykonos windmills. dronepicr / CC BY 2.0
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:A_closer_view_of_the_windmills_in_Little_Venice_in_Mykonos,_Greece.jpg
         description: >
           A 1960s jewel beside the windmills, said to have been adored by both
           Grace and Jackie, and still gloriously of its era.
@@ -1401,6 +1931,11 @@ regions:
     places:
       - name: Grand Hôtel, Stockholm
         category: Sleep
+        image: /images/stars/grace-kelly/regions/29/places/0/image.jpg
+        imageAlt: Grand Hôtel, Stockholm
+        imageFocus: center
+        imageCredit: Arild Vågen / CC BY-SA 4.0
+        imageSource: https://commons.wikimedia.org/wiki/File:Grand_Hotel_June_2018_01.jpg
         description: >
           Facing the Royal Palace across the water, this is where visiting
           princesses stay, and Grace and Rainier are both in the guest book.
@@ -1411,6 +1946,12 @@ regions:
         status: Open
       - name: Hotel d'Angleterre, Copenhagen
         category: Sleep
+        image: /images/stars/grace-kelly/regions/29/places/1/image.jpg
+        imageAlt: Hotel d'Angleterre, Copenhagen
+        imageFocus: center
+        imageCredit: Casper Moller / CC BY 2.0
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:Hotel_dAngleterre_-_the_grand_olde_lady_of_Copenhagen_hotels_(2511026670).jpg
         description: >
           Copenhagen's gleaming white grande dame counts Grace and Alfred
           Hitchcock among its past guests, so somebody really ought to put a
@@ -1426,6 +1967,12 @@ regions:
     places:
       - name: Round Hill Hotel & Villas, Jamaica
         category: Sleep
+        image: /images/stars/grace-kelly/regions/30/places/0/image.jpg
+        imageAlt: Round Hill seen from the sea, Jamaica
+        imageFocus: center
+        imageCredit: Don Ramey Logan / CC BY-SA 3.0
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:Hopewell_Hanover_Jamaica_round_hill_resort_Photo_Don_Ramey_Logan.jpg
         description: >
           In 1955 Grace came to Jamaica with her sister Peggy and the
           photographer Howell Conant, who shot her in the sea with wet hair and
@@ -1440,6 +1987,12 @@ regions:
         status: Open
       - name: Sail on her honeymoon yacht
         category: Do
+        image: /images/stars/grace-kelly/regions/30/places/1/image.jpg
+        imageAlt: Bartolomé Island in the Galápagos
+        imageFocus: center
+        imageCredit: Bartolomé Island. Cayambe / CC BY-SA 3.0
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:Bartolom%C3%A9_Island_Pinnacle_Rock.jpg
         description: >
           Yes, really. The *Deo Juvante II*, a wedding present from Aristotle
           Onassis, is alive and well and cruising the Galápagos as the M/Y
@@ -1460,6 +2013,12 @@ regions:
     places:
       - name: Fairmont Le Château Frontenac, Québec City
         category: Sleep
+        image: /images/stars/grace-kelly/regions/31/places/0/image.jpg
+        imageAlt: Château Frontenac at dusk, Québec City
+        imageFocus: center
+        imageCredit: Wilfredo Rodríguez (Wilfredor) / CC0
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:Chateau_Frontenac_at_dusk_in_Quebec_City.jpg
         description: >
           In February 1969 Grace came to preside over the ball at the Québec
           Winter Carnival, and this fairy-tale railway hotel was the only
@@ -1473,6 +2032,12 @@ regions:
         status: Open
       - name: Fairmont Le Château Montebello
         category: Sleep
+        image: /images/stars/grace-kelly/regions/31/places/1/image.jpg
+        imageAlt: Fairmont Le Château Montebello
+        imageFocus: center
+        imageCredit: Heather Cowper / CC BY 2.0
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:Fairmont_Le_Chateau_Montebello_in_Quebec_Canada_(29435565406).jpg
         description: >
           A vast, star-shaped log palace on the Ottawa River, with a stone
           fireplace the height of a house. It spent forty years as an exclusive
@@ -1491,6 +2056,12 @@ regions:
     places:
       - name: Montejo 495, Casa Museo
         category: See
+        image: /images/stars/grace-kelly/regions/32/places/0/image.jpg
+        imageAlt: The twin mansions on Paseo de Montejo, Mérida
+        imageFocus: center
+        imageCredit: Andreita Pech / CC BY 2.0
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:Casas_C%C3%A1mara,_Casa_del_Minarete_-_Axtel_-_Paseo_de_Montejo,_M%C3%A9rida,_Yucat%C3%A1n.jpg
         description: >
           In October 1968, on their way to Mexico, Grace and Rainier missed a
           connecting flight and landed in Mérida instead. The local Barbachano
@@ -1516,6 +2087,12 @@ regions:
     places:
       - name: Hotel El Prado
         category: Sleep
+        image: /images/stars/grace-kelly/regions/33/places/0/image.jpg
+        imageAlt: Palm trees at the entrance of Hotel El Prado, Barranquilla
+        imageFocus: center
+        imageCredit: Jdvillalobos / Public domain
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:Hotel_El_Prado,_Barranquilla_28_feb_08_075.jpg
         description: >
           This is where "Grace Kelly sees the World!" met the mosquitoes. Grace
           flew into Barranquilla on April 10, 1954, to make *Green Fire* with
@@ -1534,6 +2111,12 @@ regions:
         status: Open
       - name: The Magdalena River and Ciénaga Grande
         category: See
+        image: /images/stars/grace-kelly/regions/33/places/1/image.jpg
+        imageAlt: Stilt houses at Nueva Venecia, Sitionuevo, Colombia
+        imageFocus: center
+        imageCredit: Augusto Sisa (Tecsie) / CC BY-SA 3.0
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:Puente_en_zona_de_palafitos_en_Nueva_Venecia-Sitionuevo-Magdalena-Colombia.jpg
         description: >
           The Colombian scenes in *Green Fire* were filmed around the river
           village of Sitionuevo and the great coastal lagoon nearby. One
@@ -1552,10 +2135,16 @@ regions:
       The cast of Mogambo at a camp table: Donald Sinden, Grace Kelly, Clark
       Gable, Denis O'Dea, Ava Gardner and Philip Stainton
     imageFocus: top
+    imageFit: whole
     caption: 'Tea in the bush with the Mogambo cast. Photo: MGM, 1953'
     places:
       - name: Sarova Stanley, Nairobi
         category: Sleep
+        image: /images/stars/grace-kelly/regions/34/places/0/image.jpg
+        imageAlt: Sarova Stanley, Nairobi
+        imageFocus: center
+        imageCredit: Bahnfrend / CC BY-SA 4.0
+        imageSource: https://commons.wikimedia.org/wiki/File:Sarova_Stanley,_2025_(01).jpg
         description: >
           This is where Grace stayed while making *Mogambo*. A fan magazine of
           the day, *Screenland*, reported that the whole company, with Clark
@@ -1578,6 +2167,12 @@ regions:
       - name: Fairmont Mount Kenya Safari Club
         category: Sleep
         venueSlug: mount-kenya-safari-club
+        image: /images/stars/grace-kelly/regions/34/places/1/image.jpg
+        imageAlt: Pool at the Fairmont Mount Kenya Safari Club
+        imageFocus: center
+        imageCredit: John Hickey-Fry / CC BY 2.0
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:Fairmont_Mount_Kenya_Safari_Club_Resort.jpg
         description: >
           William Holden, her leading man in *The Bridges at Toko-Ri* and *The
           Country Girl*, turned this mountain hotel into Hollywood's African
@@ -1587,6 +2182,11 @@ regions:
         status: Open
       - name: Winter Palace, Luxor
         category: Sleep
+        image: /images/stars/grace-kelly/regions/34/places/2/image.jpg
+        imageAlt: The Winter Palace, Luxor
+        imageFocus: center
+        imageCredit: Marc Ryckaert / CC BY-SA 4.0
+        imageSource: https://commons.wikimedia.org/wiki/File:Luxor_Winter_Palace_R01.jpg
         description: >
           Keep an eye on this one. The grand old Nile-side hotel, where Grace
           was once a guest, closed in 2026 for a complete restoration and is due
@@ -1600,6 +2200,12 @@ regions:
     places:
       - name: Hilton Istanbul Bosphorus
         category: Sleep
+        image: /images/stars/grace-kelly/regions/35/places/0/image.jpg
+        imageAlt: Hilton Istanbul Bosphorus
+        imageFocus: center
+        imageCredit: Matti Blume / CC BY-SA 4.0
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:Hilton,_Besiktas,_Istanbul_(P1100283).jpg
         description: >
           A mid-century beauty that opened in 1955 and counts Grace among its
           early guests.
@@ -1611,6 +2217,12 @@ regions:
         status: Open
       - name: The party you cannot go to
         category: See
+        image: /images/stars/grace-kelly/regions/35/places/1/image.jpg
+        imageAlt: The Gate of All Nations, Persepolis
+        imageFocus: center
+        imageCredit: Persepolis. Skot / CC BY-SA 4.0
+        imageSource: >-
+          https://commons.wikimedia.org/wiki/File:Persepolis_%E2%80%93_Gate_of_All_Nations_01.jpg
         description: >
           In October 1971 Grace and Rainier joined kings, queens, and presidents
           at the Shah of Iran's celebration of the Persian Empire, held in a

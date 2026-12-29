@@ -21,6 +21,18 @@ const focalPoint = (defaultValue: 'center' | 'top' = 'center') =>
     defaultValue,
   });
 
+// Whether a picture is cropped to the wide strip or shown in full.
+const imageFit = () =>
+  fields.select({
+    label: 'Image Fit',
+    description: 'Choose "Show whole image" for magazine pages, posters and upright portraits.',
+    options: [
+      { label: 'Crop to fill', value: 'crop' },
+      { label: 'Show whole image', value: 'whole' },
+    ],
+    defaultValue: 'crop',
+  });
+
 // Block components editors can insert inside Body Copy fields.
 // Rendered on the site by src/components/RichText.astro.
 const contentComponents = {
@@ -233,6 +245,7 @@ export default config({
             }),
             imageAlt: fields.text({ label: 'Image Alt Text' }),
             imageFocus: focalPoint('center'),
+            imageFit: imageFit(),
             caption: fields.text({ label: 'Image Caption' }),
             places: fields.array(
               fields.object({
@@ -252,6 +265,15 @@ export default config({
                   label: 'Venue Page Slug (optional)',
                   description: 'If this place has a Venue page, enter its slug to link it.',
                 }),
+                image: fields.image({
+                  label: 'Place Image (optional)',
+                  directory: 'public/images/stars',
+                  publicPath: '/images/stars/',
+                }),
+                imageAlt: fields.text({ label: 'Image Alt Text' }),
+                imageFocus: focalPoint('center'),
+                imageCredit: fields.text({ label: 'Image Credit', description: 'Photographer / licence (required for CC images).' }),
+                imageSource: fields.url({ label: 'Image Source Link', description: 'Page the photo came from. The credit links to it.' }),
                 description: fields.markdoc.inline({ label: 'Description' }),
                 detail: fields.text({
                   label: 'Practical Detail (address / price)',
