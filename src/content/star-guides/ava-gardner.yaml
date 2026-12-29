@@ -351,6 +351,11 @@ regions:
     imageFocus: center
     places:
       - name: Twin Palms
+        image: /images/stars/ava-gardner/regions/3/places/0/image.jpg
+        imageAlt: "The pool at Frank Sinatra's Twin Palms, Palm Springs"
+        imageFocus: center
+        imageCredit: "Carol M. Highsmith / Public domain"
+        imageSource: https://commons.wikimedia.org/wiki/File:Frank_Sinatra%27s_Twin_Palms_Estate,_a_spectacular_example_of_mid-century_architecture_in_the_heart_of_Palm_Springs,_California_LCCN2013635061.tif
         category: Sleep
         venueSlug: sinatras-twin-palms
         description: >
