@@ -23,8 +23,12 @@ keyFilms:
     imageAlt: "Illustrated title card for Ivanhoe"
   - title: Giant
     year: '1956'
+    image: /images/stars/elizabeth-taylor/keyFilms/2/image.jpg
+    imageAlt: "Original film poster for Giant"
   - title: Cleopatra
     year: '1963'
+    image: /images/stars/elizabeth-taylor/keyFilms/3/image.jpg
+    imageAlt: "Original film poster for Cleopatra"
   - title: The V.I.P.s
     year: '1963'
     image: /images/stars/elizabeth-taylor/keyFilms/4/image.jpg

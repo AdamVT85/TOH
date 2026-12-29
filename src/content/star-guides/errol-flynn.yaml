@@ -19,6 +19,8 @@ keyFilms:
     imageAlt: "Illustrated title card for Captain Blood"
   - title: The Adventures of Robin Hood
     year: '1938'
+    image: /images/stars/errol-flynn/keyFilms/1/image.jpg
+    imageAlt: "Original film poster for The Adventures of Robin Hood"
 keyDestinations:
   - Port Antonio, Jamaica
 relatedStars: []

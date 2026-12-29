@@ -15,6 +15,8 @@ excerpt: >-
 keyFilms:
   - title: The Killers
     year: '1946'
+    image: /images/stars/ava-gardner/keyFilms/0/image.jpg
+    imageAlt: "Original film poster for The Killers"
   - title: Pandora and the Flying Dutchman
     year: '1951'
     image: /images/stars/ava-gardner/keyFilms/1/image.jpg
@@ -41,6 +43,8 @@ keyFilms:
     imageAlt: "Illustrated title card for The Sun Also Rises"
   - title: On the Beach
     year: '1959'
+    image: /images/stars/ava-gardner/keyFilms/7/image.jpg
+    imageAlt: "Original film poster for On the Beach"
   - title: The Night of the Iguana
     year: '1964'
     image: /images/stars/ava-gardner/keyFilms/8/image.jpg

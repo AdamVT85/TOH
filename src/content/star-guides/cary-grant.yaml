@@ -15,8 +15,12 @@ excerpt: >-
 keyFilms:
   - title: To Catch a Thief
     year: '1955'
+    image: /images/stars/cary-grant/keyFilms/0/image.jpg
+    imageAlt: "Original film poster for To Catch a Thief"
   - title: North by Northwest
     year: '1959'
+    image: /images/stars/cary-grant/keyFilms/1/image.jpg
+    imageAlt: "Original film poster for North by Northwest"
 keyDestinations:
   - Bristol
   - London

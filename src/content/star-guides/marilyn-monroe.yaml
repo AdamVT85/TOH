@@ -20,6 +20,8 @@ keyFilms:
     imageAlt: "Illustrated title card for Niagara"
   - title: Gentlemen Prefer Blondes
     year: '1953'
+    image: /images/stars/marilyn-monroe/keyFilms/1/image.jpg
+    imageAlt: "Original film poster for Gentlemen Prefer Blondes"
   - title: River of No Return
     year: '1954'
     image: /images/stars/marilyn-monroe/keyFilms/2/image.jpg
@@ -34,8 +36,12 @@ keyFilms:
     imageAlt: "Illustrated title card for Bus Stop"
   - title: The Prince and the Showgirl
     year: '1957'
+    image: /images/stars/marilyn-monroe/keyFilms/5/image.jpg
+    imageAlt: "Original film poster for The Prince and the Showgirl"
   - title: Some Like It Hot
     year: '1959'
+    image: /images/stars/marilyn-monroe/keyFilms/6/image.jpg
+    imageAlt: "Original film poster for Some Like It Hot"
 keyDestinations:
   - Los Angeles
   - New York

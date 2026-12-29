@@ -18,12 +18,16 @@ publishDate: 2026-07-05
 keyFilms:
   - title: Grand Hotel
     year: '1932'
+    image: /images/stars/joan-crawford/keyFilms/0/image.jpg
+    imageAlt: "Original film poster for Grand Hotel"
   - title: Letty Lynton
     year: '1932'
     image: /images/stars/joan-crawford/keyFilms/1/image.jpg
     imageAlt: "Illustrated title card for Letty Lynton"
   - title: Mildred Pierce
     year: '1945'
+    image: /images/stars/joan-crawford/keyFilms/2/image.jpg
+    imageAlt: "Illustrated title card for Mildred Pierce: a fresh pie and a cup of coffee on a window counter, with the lights of Glendale beyond"
   - title: The Story of Esther Costello
     year: '1957'
     image: /images/stars/joan-crawford/keyFilms/3/image.jpg

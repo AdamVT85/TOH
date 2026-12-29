@@ -14,8 +14,12 @@ excerpt: >-
 keyFilms:
   - title: On the Town
     year: '1949'
+    image: /images/stars/frank-sinatra/keyFilms/0/image.jpg
+    imageAlt: "Original film poster for On the Town"
   - title: From Here to Eternity
     year: '1953'
+    image: /images/stars/frank-sinatra/keyFilms/1/image.jpg
+    imageAlt: "Original film poster for From Here to Eternity"
   - title: The Joker Is Wild
     year: '1957'
     image: /images/stars/frank-sinatra/keyFilms/2/image.jpg
@@ -34,6 +38,8 @@ keyFilms:
     imageAlt: "Illustrated title card for Ocean's Eleven"
   - title: None but the Brave
     year: '1965'
+    image: /images/stars/frank-sinatra/keyFilms/6/image.jpg
+    imageAlt: "Original film poster for None but the Brave"
 keyDestinations:
   - New York
   - Atlantic City
