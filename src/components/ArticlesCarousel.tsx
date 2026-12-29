@@ -4,6 +4,8 @@ export interface ArticleCardData {
   slug: string;
   title: string;
   heroImage?: string;
+  /** Tall picture: show it whole over a blurred copy instead of cropping faces. */
+  showWhole?: boolean;
   excerpt?: string;
   publishDate?: string;
 }
@@ -81,8 +83,11 @@ export default function ArticlesCarousel({ articles }: Props) {
             <div className="h-full flex flex-col border-[6px] border-[#d4b872] bg-[#fdfbf2] p-4 transform transition-transform duration-500 group-hover:scale-105">
               <div className="w-full h-48 overflow-hidden border-2 border-[#1a2b4c] mb-5 relative pointer-events-none bg-[#1a2b4c]">
                 <div className="absolute inset-0 bg-black/20 group-hover:bg-transparent transition-colors z-10 duration-500"></div>
+                {article.heroImage && article.showWhole && (
+                  <img draggable={false} src={article.heroImage} alt="" aria-hidden="true" loading="lazy" decoding="async" className="absolute inset-0 w-full h-full object-cover scale-125 blur-xl brightness-75" />
+                )}
                 {article.heroImage && (
-                  <img draggable={false} src={article.heroImage} alt={article.title} loading="lazy" decoding="async" className="w-full h-full object-cover filter contrast-110 sepia-[.2] group-hover:scale-110 transition-transform duration-700" />
+                  <img draggable={false} src={article.heroImage} alt={article.title} loading="lazy" decoding="async" className={`relative w-full h-full ${article.showWhole ? 'object-contain' : 'object-cover'} filter contrast-110 sepia-[.2] group-hover:scale-110 transition-transform duration-700`} />
                 )}
               </div>
               <div className="text-center flex-grow flex flex-col pointer-events-none px-1">

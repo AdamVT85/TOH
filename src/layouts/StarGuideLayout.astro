@@ -4,6 +4,7 @@ import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
 import RichText from '../components/RichText.astro';
 import Img from '../components/Img.astro';
+import FitImg from '../components/FitImg.astro';
 import { hasRichText } from '../lib/richtext.js';
 
 type RichValue = { node: any } | null;
@@ -170,7 +171,9 @@ const sections = props.sections || [];
                         <div class:list={['bg-white border border-[#e8d5b5] p-5 shadow-sm hover:shadow-md transition-shadow', textOnly && 'md:col-span-2']}>
                           {place.image && (
                             <figure class="-mx-5 -mt-5 mb-4">
-                              <Img src={place.image} alt={place.imageAlt || place.name || ''} preset="card" class="w-full aspect-[3/2] object-cover" style={`object-position: ${place.imageFocus || 'center'}`} />
+                              <div class="aspect-[3/2] relative overflow-hidden">
+                                <FitImg src={place.image} alt={place.imageAlt || place.name || ''} ratio={3 / 2} focus={place.imageFocus} />
+                              </div>
                               {place.imageCredit && (
                                 <figcaption class="font-typewriter text-[10px] text-[#8b5a2b] text-right px-3 pt-1">
                                   Photo: {place.imageSource ? <a href={place.imageSource} target="_blank" rel="noopener noreferrer" class="hover:text-[#c13a3a]">{place.imageCredit}</a> : place.imageCredit}

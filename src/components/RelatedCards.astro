@@ -1,5 +1,5 @@
 ---
-import Img from './Img.astro';
+import FitImg from './FitImg.astro';
 
 interface Props {
   items?: { href: string; title: string; label: string; image?: string }[];
@@ -14,12 +14,12 @@ const { items = [] } = Astro.props;
         class="group block bg-[#2b3a55] border border-[#d4b872]/20 hover:border-[#d4b872]/60 overflow-hidden transition-colors shadow-md"
       >
         {it.image && (
-          <div class="aspect-video overflow-hidden">
-            <Img
+          <div class="aspect-[4/3] relative overflow-hidden">
+            <FitImg
               src={it.image}
               alt={it.title}
-              preset="card"
-              class="w-full h-full object-cover opacity-90 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500"
+              ratio={4 / 3}
+              class="group-hover:scale-105 transition-all duration-500"
             />
           </div>
         )}

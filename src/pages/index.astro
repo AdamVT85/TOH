@@ -5,6 +5,7 @@ import Footer from '../components/Footer.astro';
 import ArticlesCarousel from '../components/ArticlesCarousel';
 import DeparturesBoard from '../components/DeparturesBoard.astro';
 import Img from '../components/Img.astro';
+import { imageDimensions } from '../lib/images.js';
 import { getInstagramPosts } from '../lib/instagram.js';
 import { createReader } from '@keystatic/core/reader';
 import keystaticConfig from '../../keystatic.config';
@@ -13,7 +14,7 @@ const reader = createReader(process.cwd(), keystaticConfig);
 const allArticles = await reader.collections.articles.all();
 const homepage = await reader.singletons.homepage.read();
 
-const featuredArticles = allArticles
+const latestArticles = allArticles
   .map(({ slug, entry }) => ({
     slug,
     title: entry.title,
@@ -27,6 +28,14 @@ const featuredArticles = allArticles
     return b.publishDate.localeCompare(a.publishDate);
   })
   .slice(0, 8);
+
+// Carousel photos sit in a wide box; anything squarer than this is shown whole.
+const featuredArticles = await Promise.all(
+  latestArticles.map(async (article) => {
+    const dims = await imageDimensions(article.heroImage);
+    return { ...article, showWhole: !!dims && dims.width / dims.height < 1.07 };
+  })
+);
 
 const cardThemes = [
   { bgColor: 'bg-gradient-to-b from-[#5b9ebd] to-[#2a5c7a]', neonType: 'red' },

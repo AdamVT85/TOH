@@ -38,3 +38,16 @@ export async function imageDimensions(src) {
   cache.set(src, result);
   return result;
 }
+
+/**
+ * Inline style for a framed in-article picture shown whole: as wide as the
+ * column allows, but never taller than `maxHeight` or larger than the file.
+ * Setting the frame's width up front stops the page jumping as photos load.
+ * `frame` is the padding + border the figure adds around the picture.
+ */
+export async function frameStyle(src, maxHeight = 640, frame = 18) {
+  const dims = await imageDimensions(src);
+  if (!dims) return undefined;
+  const width = Math.min(Math.max(dims.width, 480), Math.round((maxHeight * dims.width) / dims.height));
+  return `width: ${width + frame}px`;
+}

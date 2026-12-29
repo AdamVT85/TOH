@@ -4,6 +4,7 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import RichText from '../components/RichText.astro';
 import Img from '../components/Img.astro';
+import { frameStyle } from '../lib/images.js';
 import { hasRichText } from '../lib/richtext.js';
 
 type RichValue = { node: any } | null;
@@ -48,6 +49,9 @@ const {
   sections = [],
   destinationTags = [],
 } = Astro.props;
+
+// Frame sizes for the in-article pictures, so each is shown whole.
+const frames = await Promise.all((sections || []).map((section) => frameStyle(section.image)));
 ---
 
 <BaseLayout title={title} description={excerpt} image={heroImage} type="article">
@@ -135,13 +139,13 @@ const {
               )}
 
               {section.image && (
-                <figure class={`my-6 p-2 bg-[#fdfbf2] border border-[#d4b872] shadow-[4px_4px_0px_rgba(212,184,114,0.4)] ${i % 2 === 0 ? 'transform -rotate-1' : 'transform rotate-1'} flow-root`}>
+                <figure class={`my-6 mx-auto max-w-full p-2 bg-[#fdfbf2] border border-[#d4b872] shadow-[4px_4px_0px_rgba(212,184,114,0.4)] ${i % 2 === 0 ? 'transform -rotate-1' : 'transform rotate-1'} flow-root`} style={frames[i]}>
                   {section.venueSlug ? (
                     <a href={`/venues/${section.venueSlug}`}>
-                      <Img src={section.image} alt={section.imageAlt || section.heading || ''} preset="hero" class="w-full h-64 md:h-96 object-cover filter contrast-125 sepia-[.3]" style={`object-position: ${section.imageFocus || 'center'}`} />
+                      <Img src={section.image} alt={section.imageAlt || section.heading || ''} preset="hero" class="block w-full h-auto filter contrast-125 sepia-[.3]" />
                     </a>
                   ) : (
-                    <Img src={section.image} alt={section.imageAlt || section.heading || ''} preset="hero" class="w-full h-64 md:h-96 object-cover filter contrast-125 sepia-[.3]" style={`object-position: ${section.imageFocus || 'center'}`} />
+                    <Img src={section.image} alt={section.imageAlt || section.heading || ''} preset="hero" class="block w-full h-auto filter contrast-125 sepia-[.3]" />
                   )}
                   {section.caption && (
                     <figcaption class="text-center font-typewriter text-xs text-[#8b5a2b] mt-3 mb-1 uppercase tracking-widest">{section.caption}</figcaption>

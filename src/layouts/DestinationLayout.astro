@@ -4,6 +4,7 @@ import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
 import RichText from '../components/RichText.astro';
 import Img from '../components/Img.astro';
+import { frameStyle } from '../lib/images.js';
 import { hasRichText } from '../lib/richtext.js';
 
 type RichValue = { node: any } | null;
@@ -38,6 +39,9 @@ const stampPositions = [
   { side: 'right', top: '13rem', inset: '7rem', rotate: -15 },
   { side: 'left',  top: '11rem', inset: '8rem', rotate: 18 },
 ];
+
+// Frame sizes for the in-article pictures, so each is shown whole.
+const frames = await Promise.all((props.sections || []).map((section) => frameStyle(section.image)));
 ---
 
 <BaseLayout title={`Old Hollywood Guide to ${props.title}`} description={props.excerpt} image={props.heroImage || undefined} type="article">
@@ -103,8 +107,8 @@ const stampPositions = [
                 )}
 
                 {section.image && (
-                  <figure class={`my-6 p-2 bg-[#fdfbf2] border border-[#d4b872] shadow-[4px_4px_0px_rgba(212,184,114,0.4)] ${i % 2 === 0 ? 'transform -rotate-1' : 'transform rotate-1'} flow-root`}>
-                    <Img src={section.image} alt={section.imageAlt || section.heading || ''} preset="hero" class="w-full h-64 md:h-96 object-cover filter contrast-125 sepia-[.3]" />
+                  <figure class={`my-6 mx-auto max-w-full p-2 bg-[#fdfbf2] border border-[#d4b872] shadow-[4px_4px_0px_rgba(212,184,114,0.4)] ${i % 2 === 0 ? 'transform -rotate-1' : 'transform rotate-1'} flow-root`} style={frames[i]}>
+                    <Img src={section.image} alt={section.imageAlt || section.heading || ''} preset="hero" class="block w-full h-auto filter contrast-125 sepia-[.3]" />
                     {section.caption && (
                       <figcaption class="text-center font-typewriter text-xs text-[#8b5a2b] mt-3 mb-1 uppercase tracking-widest">{section.caption}</figcaption>
                     )}

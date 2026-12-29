@@ -7,6 +7,8 @@ import AffiliateDisclosure from '../components/AffiliateDisclosure.astro';
 import { goUrl, hasAffiliateLink } from '../lib/affiliates.js';
 import RichText from '../components/RichText.astro';
 import Img from '../components/Img.astro';
+import { frameStyle } from '../lib/images.js';
+import FitImg from '../components/FitImg.astro';
 import { hasRichText } from '../lib/richtext.js';
 
 type RichValue = { node: any } | null;
@@ -61,6 +63,9 @@ const sections = props.sections || [];
 // exists for this venue; otherwise fall back to any plain bookingUrl in the content.
 const affiliateActive = props.slug ? hasAffiliateLink(props.slug) : false;
 const bookHref = affiliateActive && props.slug ? goUrl(props.slug, `/venues/${props.slug}`) : props.bookingUrl;
+
+// Frame sizes for the in-article pictures, so each is shown whole.
+const frames = await Promise.all((props.sections || []).map((section) => frameStyle(section.image)));
 ---
 
 <BaseLayout title={props.name} description={props.excerpt} image={props.heroImage || undefined} type="article">
@@ -159,8 +164,8 @@ const bookHref = affiliateActive && props.slug ? goUrl(props.slug, `/venues/${pr
                 )}
 
                 {section.image && (
-                  <figure class={`my-6 p-2 bg-[#fdfbf2] border border-[#d4b872] shadow-[4px_4px_0px_rgba(212,184,114,0.4)] ${i % 2 === 0 ? 'transform -rotate-1' : 'transform rotate-1'} flow-root`}>
-                    <Img src={section.image} alt={section.imageAlt || section.heading || ''} preset="hero" class="w-full h-64 md:h-96 object-cover filter contrast-125 sepia-[.3]" style={`object-position: ${section.imageFocus || 'center'}`} />
+                  <figure class={`my-6 mx-auto max-w-full p-2 bg-[#fdfbf2] border border-[#d4b872] shadow-[4px_4px_0px_rgba(212,184,114,0.4)] ${i % 2 === 0 ? 'transform -rotate-1' : 'transform rotate-1'} flow-root`} style={frames[i]}>
+                    <Img src={section.image} alt={section.imageAlt || section.heading || ''} preset="hero" class="block w-full h-auto filter contrast-125 sepia-[.3]" />
                     {section.caption && (
                       <figcaption class="text-center font-typewriter text-xs text-[#8b5a2b] mt-3 mb-1 uppercase tracking-widest">{section.caption}</figcaption>
                     )}
@@ -386,8 +391,8 @@ const bookHref = affiliateActive && props.slug ? goUrl(props.slug, `/venues/${pr
             {props.relatedArticles.map((article) => (
               <a href={`/articles/${article.slug}`} class="group block bg-white border border-[#e8d5b5] shadow-sm hover:shadow-md transition-shadow overflow-hidden">
                 {article.heroImage && (
-                  <div class="aspect-video overflow-hidden">
-                    <Img src={article.heroImage} alt={article.title} preset="card" class="w-full h-full object-cover grayscale-[0.2] group-hover:grayscale-0 group-hover:scale-105 transition-all duration-500" />
+                  <div class="aspect-[4/3] relative overflow-hidden">
+                    <FitImg src={article.heroImage} alt={article.title} ratio={4 / 3} class="grayscale-[0.2] group-hover:grayscale-0 group-hover:scale-105 transition-all duration-500" />
                   </div>
                 )}
                 <div class="p-5">
