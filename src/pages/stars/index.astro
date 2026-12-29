@@ -14,8 +14,6 @@ const stars = allStars
     slug,
     name: entry.name,
     nickname: entry.nickname,
-    birthYear: entry.birthYear,
-    deathYear: entry.deathYear,
     portraitImage: entry.portraitImage || undefined,
     portraitFocus: entry.portraitFocus || 'top',
     excerpt: entry.excerpt,
@@ -66,11 +64,6 @@ const stars = allStars
                 </div>
               )}
               <div class="p-6 flex flex-col flex-1">
-                {(star.birthYear || star.deathYear) && (
-                  <p class="font-typewriter text-xs text-[#8b5a2b] mb-2 tracking-widest">
-                    {star.birthYear} — {star.deathYear}
-                  </p>
-                )}
                 <h2 class="font-serif text-3xl text-[#1a2b4c] mb-1 leading-tight group-hover:text-[#c13a3a] transition-colors">
                   {star.name}
                 </h2>

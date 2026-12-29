@@ -13,24 +13,44 @@ publishDate: 2026-12-29
 keyFilms:
   - title: High Noon
     year: '1952'
+    image: /images/stars/grace-kelly/keyFilms/0/image.jpg
+    imageAlt: "Original film poster for High Noon"
   - title: Mogambo
     year: '1953'
+    image: /images/stars/grace-kelly/keyFilms/1/image.jpg
+    imageAlt: "Illustrated title card for Mogambo"
   - title: Dial M for Murder
     year: '1954'
+    image: /images/stars/grace-kelly/keyFilms/2/image.jpg
+    imageAlt: "Illustrated title card for Dial M for Murder: a red telephone box on a London street at night"
   - title: Rear Window
     year: '1954'
+    image: /images/stars/grace-kelly/keyFilms/3/image.jpg
+    imageAlt: "Original film poster for Rear Window"
   - title: The Country Girl
     year: '1954'
+    image: /images/stars/grace-kelly/keyFilms/4/image.jpg
+    imageAlt: "Illustrated title card for The Country Girl"
   - title: Green Fire
     year: '1954'
+    image: /images/stars/grace-kelly/keyFilms/5/image.jpg
+    imageAlt: "Illustrated title card for Green Fire"
   - title: The Bridges at Toko-Ri
     year: '1954'
+    image: /images/stars/grace-kelly/keyFilms/6/image.jpg
+    imageAlt: "Illustrated title card for The Bridges at Toko-Ri"
   - title: To Catch a Thief
     year: '1955'
+    image: /images/stars/grace-kelly/keyFilms/7/image.jpg
+    imageAlt: "Original film poster for To Catch a Thief"
   - title: The Swan
     year: '1956'
+    image: /images/stars/grace-kelly/keyFilms/8/image.jpg
+    imageAlt: "Illustrated title card for The Swan"
   - title: High Society
     year: '1956'
+    image: /images/stars/grace-kelly/keyFilms/9/image.jpg
+    imageAlt: "Illustrated title card for High Society"
 keyDestinations:
   - Monaco
   - French Riviera

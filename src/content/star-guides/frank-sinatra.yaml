@@ -14,18 +14,32 @@ excerpt: >-
 keyFilms:
   - title: On the Town
     year: '1949'
+    image: /images/stars/frank-sinatra/keyFilms/0/image.jpg
+    imageAlt: "Original film poster for On the Town"
   - title: From Here to Eternity
     year: '1953'
+    image: /images/stars/frank-sinatra/keyFilms/1/image.jpg
+    imageAlt: "Original film poster for From Here to Eternity"
   - title: The Joker Is Wild
     year: '1957'
+    image: /images/stars/frank-sinatra/keyFilms/2/image.jpg
+    imageAlt: "Illustrated title card for The Joker Is Wild"
   - title: The Pride and the Passion
     year: '1957'
+    image: /images/stars/frank-sinatra/keyFilms/3/image.jpg
+    imageAlt: "Illustrated title card for The Pride and the Passion"
   - title: A Hole in the Head
     year: '1959'
+    image: /images/stars/frank-sinatra/keyFilms/4/image.jpg
+    imageAlt: "Illustrated title card for A Hole in the Head"
   - title: Ocean's Eleven
     year: '1960'
+    image: /images/stars/frank-sinatra/keyFilms/5/image.jpg
+    imageAlt: "Illustrated title card for Ocean's Eleven"
   - title: None but the Brave
     year: '1965'
+    image: /images/stars/frank-sinatra/keyFilms/6/image.jpg
+    imageAlt: "Illustrated title card for None but the Brave: a stranded aircraft on a Pacific island beach"
 keyDestinations:
   - New York
   - Atlantic City

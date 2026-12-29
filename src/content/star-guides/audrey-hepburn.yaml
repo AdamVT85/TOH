@@ -14,20 +14,36 @@ updatedDate: 2026-07-07
 keyFilms:
   - title: Roman Holiday
     year: '1953'
+    image: /images/stars/audrey-hepburn/keyFilms/0/image.jpg
+    imageAlt: "Original film poster for Roman Holiday"
   - title: Sabrina
     year: '1954'
+    image: /images/stars/audrey-hepburn/keyFilms/1/image.jpg
+    imageAlt: "Original film poster for Sabrina"
   - title: Funny Face
     year: '1957'
+    image: /images/stars/audrey-hepburn/keyFilms/2/image.jpg
+    imageAlt: "Original film poster for Funny Face"
   - title: Love in the Afternoon
     year: '1957'
+    image: /images/stars/audrey-hepburn/keyFilms/3/image.jpg
+    imageAlt: "Illustrated title card for Love in the Afternoon: a cello by an open window with a view of Paris"
   - title: Breakfast at Tiffany's
     year: '1961'
+    image: /images/stars/audrey-hepburn/keyFilms/4/image.jpg
+    imageAlt: "Illustrated title card for Breakfast at Tiffany's: a coffee and a croissant overlooking Fifth Avenue at dawn"
   - title: Charade
     year: '1963'
+    image: /images/stars/audrey-hepburn/keyFilms/5/image.jpg
+    imageAlt: "Original film poster for Charade"
   - title: My Fair Lady
     year: '1964'
+    image: /images/stars/audrey-hepburn/keyFilms/6/image.jpg
+    imageAlt: "Illustrated title card for My Fair Lady"
   - title: Two for the Road
     year: '1967'
+    image: /images/stars/audrey-hepburn/keyFilms/7/image.jpg
+    imageAlt: "Illustrated title card for Two for the Road"
 keyDestinations:
   - Brussels
   - Rome
