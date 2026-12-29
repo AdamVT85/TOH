@@ -72,6 +72,11 @@ regions:
     imageFocus: center
     places:
       - name: 48 Rue Keyenveld, Ixelles
+        image: /images/stars/audrey-hepburn/regions/0/places/0/image.jpg
+        imageAlt: "Plaque marking the birthplace of Audrey Hepburn, Rue Keyenveld, Ixelles"
+        imageFocus: center
+        imageCredit: "Goesseln / CC BY-SA 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Audrey_Hepburn_Plaque_Ixelles.jpg
         category: See
         description: >
           Audrey was born in a handsome townhouse in the leafy Ixelles district
@@ -94,6 +99,11 @@ regions:
     imageFocus: center
     places:
       - name: Audrey's Wartime Home, Velp
+        image: /images/stars/audrey-hepburn/regions/1/places/0/image.jpg
+        imageAlt: "A traditional villa on Hoofdstraat in Velp"
+        imageFocus: center
+        imageCredit: "Hoofdstraat, Velp. Pim van Tend / CC BY-SA 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Velp-hoofdstraat-184128.jpg
         category: See
         description: >
           Through the hardest years of the war the family lived in the small
@@ -104,6 +114,11 @@ regions:
         detail: Velp, near Arnhem. Private; view from the street.
         status: Open
       - name: Airborne Museum Hartenstein
+        image: /images/stars/audrey-hepburn/regions/1/places/1/image.jpg
+        imageAlt: "Airborne Museum Hartenstein, Oosterbeek"
+        imageFocus: center
+        imageCredit: "Airborne Museum 'Hartenstein' / CC BY-SA 3.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Airborne_Museum_Hartenstein.jpg
         category: See
         description: >
           To understand the war that engulfed Audrey's childhood, visit this
@@ -114,6 +129,10 @@ regions:
         detail: Oosterbeek, near Arnhem. Admission around €15.
         status: Open
   - region: Switzerland
+    image: /images/stars/audrey-hepburn/regions/2/image.jpg
+    imageAlt: "View over St-Saphorin and the Lavaux vineyards to Lake Geneva"
+    imageFit: whole
+    caption: "View over St-Saphorin and the Lavaux vineyards to Lake Geneva. Photo: JoachimKohler-HB / CC BY-SA 4.0"
     intro: >
       Switzerland was not a location to Audrey; it was home. From the mid-1960s
       she lived a deliberately ordinary life in the Lake Geneva village of
@@ -128,6 +147,11 @@ regions:
     imageFocus: center
     places:
       - name: La Paisible
+        image: /images/stars/audrey-hepburn/regions/3/places/0/image.jpg
+        imageAlt: "Village street in Tolochenaz, Switzerland"
+        imageFocus: center
+        imageCredit: "Tolochenaz village. JBchrch / CC BY-SA 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Tolochenaz,_Vaud,_Switzerland.jpg
         category: See
         description: >
           The rambling eighteenth-century farmhouse above Tolochenaz was
@@ -139,6 +163,11 @@ regions:
         detail: Tolochenaz, Vaud. Private.
         status: Open
       - name: Place Audrey Hepburn, Tolochenaz
+        image: /images/stars/audrey-hepburn/regions/3/places/1/image.jpg
+        imageAlt: "The village of Tolochenaz, Switzerland"
+        imageFocus: center
+        imageCredit: "Tolochenaz village. Koichi Shibata / CC BY-SA 3.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Tolochenaz_-_panoramio.jpg
         category: See
         description: >
           In the centre of her adopted village, a pretty square has been named
@@ -148,6 +177,11 @@ regions:
         detail: Tolochenaz, Vaud. Free to visit.
         status: Open
       - name: Tolochenaz Cemetery
+        image: /images/stars/audrey-hepburn/regions/3/places/2/image.jpg
+        imageAlt: "Audrey Hepburn's grave in Tolochenaz cemetery"
+        imageFocus: center
+        imageCredit: "RomanDeckert / CC BY-SA 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:GraveAudreyHepburn-CimetiereDeTolochenazVD-CH_RomanDecker09062022-02.jpg
         category: See
         description: >
           Audrey was laid to rest here in 1993, in a peaceful and unassuming
@@ -157,6 +191,11 @@ regions:
         detail: Tolochenaz, Vaud. Free to visit.
         status: Open
       - name: Morges Market and the Grand-Rue
+        image: /images/stars/audrey-hepburn/regions/3/places/3/image.jpg
+        imageAlt: "Market day in Morges, Switzerland"
+        imageFocus: center
+        imageCredit: "Raphaël Thiémard / CC BY 2.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Morges,_au_march%C3%A9.jpg
         category: Do
         description: >
           Audrey adored the neighbouring lakeside town of Morges, wandering its
@@ -176,6 +215,11 @@ regions:
         detail: Morges, Vaud. Exterior free to view.
         status: Open
       - name: Fondation Bolle
+        image: /images/stars/audrey-hepburn/regions/3/places/5/image.jpg
+        imageAlt: "Morges Castle and harbour on Lake Geneva"
+        imageFocus: center
+        imageCredit: "Morges Castle. D. Jaquet / CC BY-SA 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Morges_(Nord_Ouest).jpg
         category: See
         description: >
           This small museum in Morges regularly stages temporary summer
@@ -188,6 +232,11 @@ regions:
     imageFocus: center
     places:
       - name: Badrutt's Palace Hotel
+        image: /images/stars/audrey-hepburn/regions/4/places/0/image.jpg
+        imageAlt: "Badrutt's Palace Hotel, St Moritz"
+        imageFocus: center
+        imageCredit: "Roland Zumbühl / CC BY-SA 3.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Badrutt%27s_Palace.jpg
         category: Sleep
         description: >
           Nestled high in the Engadine Alps, this fairy-tale palace was Audrey's
@@ -201,6 +250,11 @@ regions:
     imageFocus: center
     places:
       - name: Bürgenstock Resort
+        image: /images/stars/audrey-hepburn/regions/5/places/0/image.jpg
+        imageAlt: "Hotel building at the Bürgenstock Resort above Lake Lucerne"
+        imageFocus: center
+        imageCredit: "Asurnipal / CC BY-SA 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Buergenstock-Hotel_Palace-01ASD.jpg
         category: Sleep
         description: >
           This historic resort on its own mountain shelf above Lake Lucerne
@@ -211,6 +265,10 @@ regions:
         detail: Bürgenstock, Nidwalden. Rooms from around CHF 600 per night.
         status: Open
   - region: France
+    image: /images/stars/audrey-hepburn/regions/6/image.jpg
+    imageAlt: "The Eiffel Tower seen from Pont Alexandre III, Paris"
+    imageFit: whole
+    caption: "The Eiffel Tower seen from Pont Alexandre III, Paris. Photo: Fred PO / CC BY-SA 2.0"
     intro: >
       France gave Audrey her greatest fashion moments and some of her happiest
       routines. She shot six films here, fell in love with Givenchy, and
@@ -236,6 +294,10 @@ regions:
     imageFocus: center
     places:
       - name: Hôtel Ritz Paris
+        image: /images/stars/audrey-hepburn/regions/7/places/0/image.jpg
+        imageAlt: "The facade of the Ritz Paris on Place Vendôme"
+        imageFocus: center
+        imageCredit: "Gzen92 / CC BY-SA 4.0"
         category: Sleep
         venueSlug: the-ritz-paris
         description: >
@@ -252,6 +314,11 @@ regions:
           the bar open to non-residents.
         status: Open
       - name: Hôtel Raphael
+        image: /images/stars/audrey-hepburn/regions/7/places/1/image.jpg
+        imageAlt: "Entrance to Hôtel Raphael, Paris"
+        imageFocus: center
+        imageCredit: "Peter Potrowl (sitemai.eu) / CC BY 2.5"
+        imageSource: https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Rapha%C3%ABl,_Paris_2.jpg
         category: Sleep
         description: >
           If the Ritz was for premieres, the Raphael was for real life. This
@@ -265,6 +332,11 @@ regions:
         detail: Avenue Kléber, 16th arrondissement. Currently closed.
         status: Closed
       - name: The Louvre
+        image: /images/stars/audrey-hepburn/regions/7/places/2/image.jpg
+        imageAlt: "The Daru staircase and Winged Victory of Samothrace at the Louvre"
+        imageFocus: center
+        imageCredit: "Shonagon / CC0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Escalier_Daru,_dit_de_la_Victoire_de_Samothrace_-_Mus%C3%A9e_du_Louvre.jpg
         category: See
         description: >
           The world's greatest museum gave Audrey her most breathtaking screen
@@ -276,6 +348,11 @@ regions:
         detail: Rue de Rivoli, 1st arrondissement. Admission around €22.
         status: Open
       - name: Opéra Garnier
+        image: /images/stars/audrey-hepburn/regions/7/places/3/image.jpg
+        imageAlt: "The Palais Garnier opera house, Paris"
+        imageFocus: center
+        imageCredit: "Chabe01 / CC BY-SA 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Palais_Garnier_fa%C3%A7ade_nord_Paris_3.jpg
         category: See
         description: >
           The Paris Opera House is celebrated the world over for its interiors,
@@ -287,6 +364,11 @@ regions:
         detail: Place de l'Opéra, 9th arrondissement. Admission around €15.
         status: Open
       - name: The Palais-Royal and the Champs-Élysées Gardens
+        image: /images/stars/audrey-hepburn/regions/7/places/4/image.jpg
+        imageAlt: "The gardens of the Palais-Royal, Paris"
+        imageFocus: center
+        imageCredit: "LPLT / CC BY-SA 3.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Jardins_du_Palais_Royal.JPG
         category: See
         description: >
           Two of the most atmospheric settings in Charade sit within easy reach
@@ -298,6 +380,11 @@ regions:
         detail: 1st and 8th arrondissements. Free to visit.
         status: Open
       - name: Carette
+        image: /images/stars/audrey-hepburn/regions/7/places/5/image.jpg
+        imageAlt: "Place du Trocadéro, Paris"
+        imageFocus: center
+        imageCredit: "Place du Trocadéro. Lionel Allorge / CC BY-SA 3.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Place_du_Trocad%C3%A9ro-et-du-11-Novembre_%C3%A0_Paris_le_23_avril_2015_-_37.jpg
         category: Eat
         description: >
           A long-standing Parisian café dating to the 1920s, Carette was a
@@ -308,6 +395,11 @@ regions:
         detail: Place du Trocadéro, 16th arrondissement. Hot chocolate from around €9.
         status: Open
       - name: Maxim's
+        image: /images/stars/audrey-hepburn/regions/7/places/6/image.jpg
+        imageAlt: "Maxim's restaurant on Rue Royale, Paris"
+        imageFocus: center
+        imageCredit: "Ricardalovesmonuments / CC BY-SA 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Maxim%27s,_7_Rue_Royale,_75008_Paris,_14_September_2019.jpg
         category: Eat
         description: >
           No restaurant conjures Belle Époque Paris like Maxim's, the
@@ -320,6 +412,11 @@ regions:
         detail: Rue Royale, 8th arrondissement. Dinner from around €150 per person.
         status: Open
       - name: Givenchy
+        image: /images/stars/audrey-hepburn/regions/7/places/7/image.jpg
+        imageAlt: "The House of Givenchy, Paris"
+        imageFocus: center
+        imageCredit: "Ylenia / CC BY 2.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Givenchy_house.png
         category: Do
         description: >
           No address mattered more to Audrey than the house of Givenchy. Her
@@ -337,6 +434,11 @@ regions:
     imageFocus: center
     places:
       - name: COMO Le Beauvallon
+        image: /images/stars/audrey-hepburn/regions/8/places/0/image.jpg
+        imageAlt: "Beach on the Gulf of Saint-Tropez"
+        imageFocus: center
+        imageCredit: "Gulf of Saint-Tropez. velomartinez / CC BY-SA 3.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Saint-Tropez_(Francia)_-_panoramio.jpg
         category: Sleep
         description: >
           Audrey retreated to this Belle Époque palace on the Gulf of
@@ -346,6 +448,11 @@ regions:
         detail: Grimaud, Gulf of Saint-Tropez. Rooms from around €400 per night.
         status: Open
       - name: Épi 1959
+        image: /images/stars/audrey-hepburn/regions/8/places/1/image.jpg
+        imageAlt: "Pampelonne beach, Ramatuelle"
+        imageFocus: center
+        imageCredit: "Pampelonne beach. Jean-Pierre Bazard / CC BY-SA 3.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:La_Plage_de_Pampelonne.jpg
         category: Sleep
         description: >
           For something more barefoot and beachy, Audrey spent time at this
@@ -362,6 +469,11 @@ regions:
     imageFocus: center
     places:
       - name: Claridge's
+        image: /images/stars/audrey-hepburn/regions/9/places/0/image.jpg
+        imageAlt: "Claridge's hotel, Mayfair, London"
+        imageFocus: center
+        imageCredit: "Quintin Soloviev / CC BY 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Claridge%E2%80%99s_Hotel_(London).jpg
         category: Sleep
         venueSlug: claridges
         description: >
@@ -375,6 +487,11 @@ regions:
           non-residents.
         status: Open
       - name: 65 South Audley Street, Mayfair
+        image: /images/stars/audrey-hepburn/regions/9/places/1/image.jpg
+        imageAlt: "The Audley on South Audley Street, Mayfair"
+        imageFocus: center
+        imageCredit: "South Audley Street. Anthony O'Neil / CC BY-SA 2.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:The_Audley_Public_House,_43_South_Audley_Street,_Mayfair,_September_2023.jpg
         category: See
         description: >
           In the early 1950s, Audrey lived in a flat here, at the very moment
@@ -388,6 +505,11 @@ regions:
     imageFocus: center
     places:
       - name: Museum of Style Icons, Newbridge Silverware
+        image: /images/stars/audrey-hepburn/regions/10/places/0/image.jpg
+        imageAlt: "The River Liffey at Newbridge, County Kildare"
+        imageFocus: center
+        imageCredit: "River Liffey, Newbridge. William Murphy / CC BY-SA 2.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:River_Liffey_Newbridge_-_County_Kildare_(Ireland)_(8317172873).jpg
         category: See
         description: >
           Audrey's style refuses to age, and exhibitions of her clothes tour the
@@ -414,6 +536,11 @@ regions:
     imageFocus: center
     places:
       - name: Hassler Roma
+        image: /images/stars/audrey-hepburn/regions/12/places/0/image.jpg
+        imageAlt: "Hotel Hassler above the Spanish Steps, Rome"
+        imageFocus: center
+        imageCredit: "Russell Yarwood / CC BY-SA 2.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Rome_(29319735).jpg
         category: Sleep
         description: >
           This legendary hotel at the very top of the Spanish Steps was Audrey's
@@ -426,6 +553,11 @@ regions:
           €800 per night.
         status: Open
       - name: The Spanish Steps
+        image: /images/stars/audrey-hepburn/regions/12/places/1/image.jpg
+        imageAlt: "The Spanish Steps, Rome"
+        imageFocus: center
+        imageCredit: "Figure / CC BY-SA 3.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Piazza_di_Spagna_-_Spanish_Steps_-_panoramio.jpg
         category: See
         description: >
           The most famous staircase in Rome is pure Roman Holiday, the
@@ -435,6 +567,11 @@ regions:
         detail: Piazza di Spagna. Free to visit.
         status: Open
       - name: The Trevi Fountain
+        image: /images/stars/audrey-hepburn/regions/12/places/2/image.jpg
+        imageAlt: "The Trevi Fountain, Rome"
+        imageFocus: center
+        imageCredit: "Diliff / CC BY 3.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Trevi_Fountain,_Rome,_Italy_2_-_May_2007.jpg
         category: See
         description: >
           Rome's grandest fountain plays its part in Roman Holiday too: it is
@@ -445,6 +582,11 @@ regions:
         detail: Piazza di Trevi. Free to visit.
         status: Open
       - name: The Mouth of Truth (Bocca della Verità)
+        image: /images/stars/audrey-hepburn/regions/12/places/3/image.jpg
+        imageAlt: "The Mouth of Truth, Rome"
+        imageFocus: center
+        imageCredit: "Jorge Franganillo / CC BY 2.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Roma-_Bocca_della_Verit%C3%A0_-_52347330118.jpg
         category: See
         description: >
           This is the fountain-that-isn't: a great marble disc carved with the
@@ -456,6 +598,11 @@ regions:
         detail: Piazza della Bocca della Verità. Free; small donation for the portico.
         status: Open
       - name: Castel Sant'Angelo
+        image: /images/stars/audrey-hepburn/regions/12/places/4/image.jpg
+        imageAlt: "Castel Sant'Angelo and its bridge over the Tiber, Rome"
+        imageFocus: center
+        imageCredit: "AngMoKio / CC BY-SA 2.5"
+        imageSource: https://commons.wikimedia.org/wiki/File:StAngelo_Bridge_Rome.jpg
         category: See
         description: >
           Hadrian's cylindrical mausoleum, later a papal fortress, presides over
@@ -467,6 +614,11 @@ regions:
         detail: Lungotevere Castello. Admission around €16.
         status: Open
       - name: Via Margutta
+        image: /images/stars/audrey-hepburn/regions/12/places/5/image.jpg
+        imageAlt: "Via Margutta, Rome"
+        imageFocus: center
+        imageCredit: "Philosofia / CC BY 2.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Roma,_Via_Margutta_(15775384000).jpg
         category: See
         description: >
           Joe Bradley's apartment, where the princess spends her stolen night,
@@ -477,6 +629,11 @@ regions:
         detail: Via Margutta. Free to wander.
         status: Open
       - name: Rent a Vespa
+        image: /images/stars/audrey-hepburn/regions/12/places/6/image.jpg
+        imageAlt: "A vintage green Vespa against an orange wall"
+        imageFocus: center
+        imageCredit: "Anthony Majanlahti / CC BY 2.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Vespa_-_Flickr_-_antmoose.jpg
         category: Do
         description: >
           No scene is more Roman Holiday than Audrey and Gregory Peck weaving
@@ -489,6 +646,11 @@ regions:
         detail: Central Rome. Guided Vespa tours from around €90.
         status: Open
       - name: Palazzo Colonna
+        image: /images/stars/audrey-hepburn/regions/12/places/7/image.jpg
+        imageAlt: "The Great Hall of the Galleria Colonna, Rome"
+        imageFocus: center
+        imageCredit: "Sailko / CC BY 3.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Palazzo_colonna,_galleria_02.jpg
         category: See
         description: >
           The breathtaking gilded gallery of this thirteenth-century palace is
@@ -498,6 +660,11 @@ regions:
         detail: Via della Pilotta. Admission around €15.
         status: Open
       - name: Romolo alla Fornarina
+        image: /images/stars/audrey-hepburn/regions/12/places/8/image.jpg
+        imageAlt: "Porta Settimiana in Trastevere, Rome"
+        imageFocus: center
+        imageCredit: "Porta Settimiana, Trastevere. Francisco Anzola / CC BY 2.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Porta_Settimiana_in_Rome_(2).jpg
         category: Eat
         description: >
           When Audrey lived in Rome, Sunday lunch was often taken at this
@@ -507,6 +674,11 @@ regions:
         detail: Trastevere. Mains from around €18.
         status: Open
       - name: Da Nino
+        image: /images/stars/audrey-hepburn/regions/12/places/9/image.jpg
+        imageAlt: "Street sign for Via Borgognona, Rome"
+        imageFocus: center
+        imageCredit: "Via Borgognona. Arnaud 25 / CC BY-SA 3.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Boutique_luxe_Rome_0002.JPG
         category: Eat
         description: >
           A discreet, old-world Roman institution just off the smart shopping
@@ -515,6 +687,11 @@ regions:
         detail: Via Borgognona. Mains from around €20.
         status: Open
       - name: Antico Caffè Greco
+        image: /images/stars/audrey-hepburn/regions/12/places/10/image.jpg
+        imageAlt: "Antico Caffè Greco, Rome"
+        imageFocus: center
+        imageCredit: "DIMSFIKAS / CC BY-SA 3.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Caffe_Greco.jpg
         category: Drink
         description: >
           Rome's oldest café, open since 1760 on the smart Via dei Condotti a
@@ -536,6 +713,11 @@ regions:
         detail: Via degli Uffici del Vicario. Gelato from around €3.
         status: Open
       - name: Harry's Bar
+        image: /images/stars/audrey-hepburn/regions/12/places/12/image.jpg
+        imageAlt: "Via Veneto, Rome"
+        imageFocus: center
+        imageCredit: "Via Veneto. Krzysztof Golik / CC BY-SA 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Via_Vittorio_Veneto_in_Rome.jpg
         category: Drink
         description: >
           The glossy heart of Rome's dolce vita, this Via Veneto institution has
@@ -545,6 +727,11 @@ regions:
         detail: Via Vittorio Veneto. Cocktails from around €20.
         status: Open
       - name: Villa Borghese and Campo de' Fiori
+        image: /images/stars/audrey-hepburn/regions/12/places/13/image.jpg
+        imageAlt: "The lake temple in the Villa Borghese gardens, Rome"
+        imageFocus: center
+        imageCredit: "Pierre-Selim Huard / CC BY 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Roma_-_2016-05-21_-_Villa_Borghese_-_0697.jpg
         category: Do
         description: >
           To follow Audrey's everyday Rome, walk in the gardens of Villa
@@ -558,6 +745,10 @@ regions:
     imageFocus: center
     places:
       - name: San Domenico Palace, A Four Seasons Hotel
+        image: /images/stars/audrey-hepburn/regions/13/places/0/image.jpg
+        imageAlt: "An old stone doorway at the San Domenico Palace, Taormina"
+        imageFocus: center
+        imageCredit: "gnuckx / CC BY 2.0"
         category: Sleep
         venueSlug: four-seasons-san-domenico-palace
         description: >
@@ -573,6 +764,11 @@ regions:
     imageFocus: center
     places:
       - name: Rosewood Schloss Fuschl
+        image: /images/stars/audrey-hepburn/regions/14/places/0/image.jpg
+        imageAlt: "Schloss Fuschl on Lake Fuschl, near Salzburg"
+        imageFocus: center
+        imageCredit: "waterborough / Public domain"
+        imageSource: https://commons.wikimedia.org/wiki/File:Fuschlschloss01.jpg
         category: Sleep
         description: >
           Audrey stayed at this historic lakeside retreat, a former archbishop's
@@ -593,6 +789,11 @@ regions:
     imageFocus: center
     places:
       - name: Marbella Club
+        image: /images/stars/audrey-hepburn/regions/16/places/0/image.jpg
+        imageAlt: "Marbella Club Hotel"
+        imageFocus: center
+        imageCredit: "Jeff Hitchcock / CC BY 2.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Marbella_Club_Hotel2.jpg
         category: Sleep
         description: >
           Before they built their own villa, Audrey and her first husband Mel
@@ -603,6 +804,11 @@ regions:
         detail: Golden Mile, Marbella. Rooms from around €400 per night.
         status: Open
       - name: Santa Catalina Villa
+        image: /images/stars/audrey-hepburn/regions/16/places/1/image.jpg
+        imageAlt: "Plaza de los Naranjos in Marbella old town"
+        imageFocus: center
+        imageCredit: "Marbella old town. Mark Gilbert / CC BY-SA 3.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Plaza_De_Los_Naranjos,_Marbella.jpg
         category: Sleep
         description: >
           Audrey and Mel Ferrer built their own private hillside villa on the
@@ -618,6 +824,11 @@ regions:
     imageFocus: center
     places:
       - name: Four Seasons Resort Mallorca at Formentor
+        image: /images/stars/audrey-hepburn/regions/17/places/0/image.jpg
+        imageAlt: "Formentor beach, Majorca"
+        imageFocus: center
+        imageCredit: "Formentor beach. Joergsam / CC BY-SA 3.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:HotelFormentorStrand2004.jpg
         category: Sleep
         description: >
           On Majorca's secluded Formentor peninsula, Audrey stayed at the
@@ -632,6 +843,11 @@ regions:
     imageFocus: center
     places:
       - name: Four Seasons Hotel Ritz Lisbon
+        image: /images/stars/audrey-hepburn/regions/18/places/0/image.jpg
+        imageAlt: "Four Seasons Hotel Ritz Lisbon"
+        imageFocus: center
+        imageCredit: "Manuelvbotelho / CC BY-SA 3.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Hotel_Ritz_Lisboa_5529.jpg
         category: Sleep
         description: >
           Audrey stayed at this grand mid-century landmark, historically the
@@ -641,6 +857,11 @@ regions:
         detail: Lisbon. Rooms from around €700 per night.
         status: Open
       - name: Estoril and Cascais
+        image: /images/stars/audrey-hepburn/regions/18/places/1/image.jpg
+        imageAlt: "Cascais bay, Portugal"
+        imageFocus: center
+        imageCredit: "Herbert wie / CC BY-SA 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Ba%C3%ADa_De_Cascais_Pal%C3%A1cio_Seixas_Cascais_Portugal.JPG
         category: Do
         description: >
           While in Portugal, Audrey spent time along the coast in the pretty
@@ -651,6 +872,10 @@ regions:
         detail: Estoril and Cascais. Free to explore.
         status: Open
   - region: Denmark & Sweden
+    image: /images/stars/audrey-hepburn/regions/19/image.jpg
+    imageAlt: "Nyhavn, Copenhagen"
+    imageFit: whole
+    caption: "Nyhavn, Copenhagen. Photo: Jakub Hałun / CC BY-SA 4.0"
     intro: >
       During her 1959 Scandinavian trip, Audrey toured Copenhagen and Stockholm
       for the press and premiere of The Nun's Story.
@@ -661,6 +886,11 @@ regions:
     imageFocus: center
     places:
       - name: Hotel d'Angleterre
+        image: /images/stars/audrey-hepburn/regions/20/places/0/image.jpg
+        imageAlt: "Hotel d'Angleterre, Copenhagen"
+        imageFocus: center
+        imageCredit: "Casper Moller / CC BY 2.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Hotel_dAngleterre_-_the_grand_olde_lady_of_Copenhagen_hotels_(2511026670).jpg
         category: Sleep
         description: >
           Audrey stayed at this historic five-star grande dame on Kongens Nytorv
@@ -670,6 +900,11 @@ regions:
         detail: Kongens Nytorv, Copenhagen. Rooms from around DKK 3,500 per night.
         status: Open
       - name: Palace Hotel
+        image: /images/stars/audrey-hepburn/regions/20/places/1/image.jpg
+        imageAlt: "Palace Hotel, Copenhagen"
+        imageFocus: center
+        imageCredit: "Dirgela / CC BY 2.5"
+        imageSource: https://commons.wikimedia.org/wiki/File:Palace_Hotel_Copenhagen.jpg
         category: Sleep
         description: >
           Audrey also frequented Copenhagen's other great silver-screen hotel,
@@ -683,6 +918,11 @@ regions:
     imageFocus: center
     places:
       - name: A Premiere in Stockholm
+        image: /images/stars/audrey-hepburn/regions/21/places/0/image.jpg
+        imageAlt: "A street corner in Gamla Stan, Stockholm"
+        imageFocus: center
+        imageCredit: "Simo Räsänen / CC BY-SA 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Corner_between_S%C3%B6dra_Benickebrinken_and_%C3%96sterl%C3%A5nggatan_in_Gamla_Stan,_Stockholm,_Sweden,_2022_December.jpg
         category: See
         description: >
           Audrey travelled on to Stockholm for the Swedish premiere of The Nun's
@@ -696,6 +936,11 @@ regions:
     imageFocus: center
     places:
       - name: The Island of Hydra
+        image: /images/stars/audrey-hepburn/regions/22/places/0/image.jpg
+        imageAlt: "Hydra harbour, Greece"
+        imageFocus: center
+        imageCredit: "dronepicr / CC BY 2.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Harbour_of_Hydra_island_Greece_(43058400180).jpg
         category: Do
         description: >
           In July 1970, Audrey holidayed on the car-free island of Hydra with
@@ -711,6 +956,11 @@ regions:
     imageFocus: center
     places:
       - name: La Mamounia
+        image: /images/stars/audrey-hepburn/regions/23/places/0/image.jpg
+        imageAlt: "Courtyard fountain at La Mamounia, Marrakech"
+        imageFocus: center
+        imageCredit: "Pi3.124 / CC BY-SA 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:La_Mamounia_interior_II.jpg
         category: Sleep
         description: >
           Audrey stayed at this fabled palace hotel on her visits to Marrakech,
@@ -736,6 +986,10 @@ regions:
     imageFocus: center
     places:
       - name: Hotel Bel-Air
+        image: /images/stars/audrey-hepburn/regions/25/places/0/image.jpg
+        imageAlt: "The pool and gardens of the Hotel Bel-Air"
+        imageFocus: center
+        imageCredit: "Alan Light / CC BY 2.0"
         category: Sleep
         venueSlug: hotel-bel-air
         description: >
@@ -747,6 +1001,10 @@ regions:
         detail: Stone Canyon Road, Bel-Air. Rooms from around $700 per night.
         status: Open
       - name: The Beverly Hills Hotel
+        image: /images/stars/audrey-hepburn/regions/25/places/1/image.jpg
+        imageAlt: "The palm-lined entrance to The Beverly Hills Hotel"
+        imageFocus: center
+        imageCredit: "Alan Light / CC BY 2.0"
         category: Sleep
         venueSlug: beverly-hills-hotel
         description: >
@@ -757,6 +1015,11 @@ regions:
         detail: Beverly Hills. Rooms from around $1,000 per night.
         status: Open
       - name: The Beverly Wilshire
+        image: /images/stars/audrey-hepburn/regions/25/places/2/image.jpg
+        imageAlt: "Beverly Wilshire Hotel, Beverly Hills"
+        imageFocus: center
+        imageCredit: "Tony Hisgett / CC BY 2.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Beverly_Wilshire_Hotel_(15676919512).jpg
         category: Sleep
         description: >
           Audrey was also photographed enjoying this grand hotel at the foot of
@@ -766,6 +1029,11 @@ regions:
         detail: Wilshire Boulevard, Beverly Hills. Rooms from around $700 per night.
         status: Open
       - name: Hollywood Walk of Fame Star
+        image: /images/stars/audrey-hepburn/regions/25/places/3/image.jpg
+        imageAlt: "Audrey Hepburn's star on the Hollywood Walk of Fame"
+        imageFocus: center
+        imageCredit: "karmakazesal / CC BY-SA 2.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Audrey_Hepburn_Hollywood_Star.jpg
         category: See
         description: >
           Audrey's star is set into the pavement at 1652 Vine Street, a required
@@ -777,6 +1045,11 @@ regions:
     imageFocus: center
     places:
       - name: San Ysidro Ranch
+        image: /images/stars/audrey-hepburn/regions/26/places/0/image.jpg
+        imageAlt: "Bougainvillea around an old ranch building at San Ysidro Ranch"
+        imageFocus: center
+        imageCredit: "Peter D. Tillman / CC BY-SA 2.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:San_Ysidro_Ranch,_old_ranch_building_repurposed_as_resort_lobby.jpg
         category: Sleep
         description: >
           Audrey was among the many legends to hide away at this fabled ranch in
@@ -792,6 +1065,11 @@ regions:
     imageFocus: center
     places:
       - name: The Palace Hotel
+        image: /images/stars/audrey-hepburn/regions/27/places/0/image.jpg
+        imageAlt: "The Garden Court at the Palace Hotel, San Francisco"
+        imageFocus: center
+        imageCredit: "Dllu / CC BY-SA 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Garden_Court_at_the_Palace_Hotel,_San_Francisco_1.jpg
         category: Sleep
         description: >
           Audrey stayed at this landmark San Francisco hotel during her 1953 US
@@ -803,6 +1081,11 @@ regions:
           night.
         status: Open
       - name: Fairmont San Francisco
+        image: /images/stars/audrey-hepburn/regions/27/places/1/image.jpg
+        imageAlt: "Fairmont San Francisco on Nob Hill"
+        imageFocus: center
+        imageCredit: "Supercarwaar / CC BY-SA 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Fairmont_Hotel,_San_Francisco.jpg
         category: Sleep
         description: >
           Audrey visited and stayed at this Nob Hill grande dame during her
@@ -816,6 +1099,11 @@ regions:
     imageFocus: center
     places:
       - name: The Stoneleigh
+        image: /images/stars/audrey-hepburn/regions/28/places/0/image.jpg
+        imageAlt: "The Stoneleigh hotel, Dallas"
+        imageFocus: center
+        imageCredit: "Renelibrary / CC BY-SA 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Stoneleigh_(1_of_1).jpg
         category: Sleep
         description: >
           This 1920s Uptown Dallas landmark was a favourite of Golden Age
@@ -825,6 +1113,11 @@ regions:
         detail: Uptown, Dallas. Rooms from around $250 per night.
         status: Open
       - name: The Statler
+        image: /images/stars/audrey-hepburn/regions/28/places/1/image.jpg
+        imageAlt: "The Statler, Dallas"
+        imageFocus: center
+        imageCredit: "Steve Clicque / Attribution"
+        imageSource: https://commons.wikimedia.org/wiki/File:Statler-Hilton-Block-Panora.jpg
         category: Sleep
         description: >
           This mid-century-modern icon in Downtown Dallas has welcomed a roll
@@ -856,6 +1149,11 @@ regions:
         detail: West 54th Street, Midtown. Rooms from around $300 per night.
         status: Open
       - name: The Carlyle
+        image: /images/stars/audrey-hepburn/regions/29/places/2/image.jpg
+        imageAlt: "The Carlyle hotel, New York"
+        imageFocus: center
+        imageCredit: "Ajay Suresh / CC BY 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:The_Carlyle_Hotel_-_2026_(55512885565).jpg
         category: Sleep
         description: >
           When Audrey came to Manhattan for work or leisure, she favoured this
@@ -876,6 +1174,11 @@ regions:
         detail: East 71st Street, Upper East Side. Private; view from the street.
         status: Open
       - name: The Blue Box Café at Tiffany & Co.
+        image: /images/stars/audrey-hepburn/regions/29/places/4/image.jpg
+        imageAlt: "The Tiffany & Co. flagship store on Fifth Avenue, New York"
+        imageFocus: center
+        imageCredit: "Ajay Suresh / CC BY 2.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Tiffany_%26_Co._flagship_store_(53872772975).jpg
         category: Eat
         description: >
           You can, at last, quite literally have breakfast at Tiffany's. The
@@ -892,6 +1195,11 @@ regions:
     imageFocus: center
     places:
       - name: The Brazilian Court Hotel
+        image: /images/stars/audrey-hepburn/regions/30/places/0/image.jpg
+        imageAlt: "Worth Avenue, Palm Beach"
+        imageFocus: center
+        imageCredit: "Worth Avenue, Palm Beach. Christopher Ziemnowicz / CC BY-SA 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Worth_Avenue_and_Hibiscus_Avenue_Palm_Beach_FL-1.jpg
         category: Sleep
         description: >
           Audrey stayed at this butter-hued 1926 hideaway off Hibiscus Avenue,
@@ -908,6 +1216,11 @@ regions:
     imageFocus: center
     places:
       - name: Rosewood Hotel Georgia
+        image: /images/stars/audrey-hepburn/regions/31/places/0/image.jpg
+        imageAlt: "Rosewood Hotel Georgia, Vancouver"
+        imageFocus: center
+        imageCredit: "Wpcpey / CC BY-SA 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Rosewood_Hotel_Georgia_2018.jpg
         category: Sleep
         description: >
           Audrey stayed at this handsomely restored 1927 landmark during her
@@ -921,6 +1234,11 @@ regions:
     imageFocus: center
     places:
       - name: Geejam
+        image: /images/stars/audrey-hepburn/regions/32/places/0/image.jpg
+        imageAlt: "The Blue Lagoon near Port Antonio, Jamaica"
+        imageFocus: center
+        imageCredit: "Blue Lagoon, Port Antonio. Chaoleonard / CC BY-SA 3.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Blue_lagoon1.JPG
         category: Sleep
         description: >
           Audrey holidayed at the Panorama Villa, a mid-century retreat perched
@@ -930,6 +1248,11 @@ regions:
         detail: Port Antonio, Jamaica. Villa rates on request.
         status: Open
       - name: Jamaica Inn
+        image: /images/stars/audrey-hepburn/regions/32/places/1/image.jpg
+        imageAlt: "The coast at Ocho Rios, Jamaica"
+        imageFocus: center
+        imageCredit: "Ocho Rios. rokker / CC BY 3.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Ocho_Rios_-_panoramio.jpg
         category: Sleep
         description: >
           This timeless, under-the-radar resort at Ocho Rios has quietly hosted
@@ -955,6 +1278,10 @@ regions:
     imageFocus: center
     places:
       - name: Copacabana Palace
+        image: /images/stars/audrey-hepburn/regions/33/places/0/image.jpg
+        imageAlt: "The reception hall of the Copacabana Palace, Rio de Janeiro"
+        imageFocus: center
+        imageCredit: "Wilfredor / CC0"
         category: Sleep
         venueSlug: copacabana-palace
         description: >
@@ -971,6 +1298,11 @@ regions:
     imageFocus: center
     places:
       - name: Nara Hotel
+        image: /images/stars/audrey-hepburn/regions/34/places/0/image.jpg
+        imageAlt: "Nara Hotel, Japan"
+        imageFocus: center
+        imageCredit: "Gryffindor / CC BY-SA 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Nara_Hotel_2014_(3b).jpg
         category: Sleep
         description: >
           Audrey and her two sons spent three nights at this stately hotel in
@@ -986,6 +1318,11 @@ regions:
     imageFocus: center
     places:
       - name: Mandarin Oriental, Bangkok
+        image: /images/stars/audrey-hepburn/regions/35/places/0/image.jpg
+        imageAlt: "The Authors' Wing at the Mandarin Oriental, Bangkok"
+        imageFocus: center
+        imageCredit: "Chainwit / CC BY-SA 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Mandarin_Oriental_Bangkok_Authors_Wing_-_06.jpg
         category: Sleep
         description: >
           One of the most storied hotels in Asia welcomed Audrey during her
@@ -1011,6 +1348,10 @@ regions:
     imageFocus: center
     places:
       - name: Fairmont Mount Kenya Safari Club
+        image: /images/stars/audrey-hepburn/regions/37/places/0/image.jpg
+        imageAlt: "The Fairmont Mount Kenya Safari Club and its gardens"
+        imageFocus: center
+        imageCredit: "John Hickey-Fry / CC BY 2.0"
         category: Sleep
         venueSlug: mount-kenya-safari-club
         description: >

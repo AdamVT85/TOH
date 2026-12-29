@@ -90,6 +90,11 @@ regions:
     imageFocus: center
     places:
       - name: Ava Gardner Museum
+        image: /images/stars/ava-gardner/regions/0/places/0/image.jpg
+        imageAlt: "The Ava Gardner Museum, Smithfield, North Carolina"
+        imageFocus: center
+        imageCredit: "LikeGrantTookRichmond / CC BY-SA 3.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Ava_Gardner_Museum.jpg
         category: Do
         description: >
           Your first stop should be the Ava Gardner Museum in downtown
@@ -114,6 +119,11 @@ regions:
           Gardner Museum.
         status: Open
       - name: The Howell Theatre
+        image: /images/stars/ava-gardner/regions/0/places/2/image.jpg
+        imageAlt: "Third Street and Market Street, Smithfield, North Carolina"
+        imageFocus: center
+        imageCredit: "Third and Market Streets, Smithfield. Ammodramus / CC0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Smithfield_NC_3rd_x_Market_SW_corner_1.JPG
         category: See
         description: >
           A 1935 art deco cinema where Ava watched movies with her mother as a
@@ -157,6 +167,11 @@ regions:
           per person.
         status: Open
       - name: Birdland
+        image: /images/stars/ava-gardner/regions/1/places/1/image.jpg
+        imageAlt: "Birdland Jazz Club, New York"
+        imageFocus: center
+        imageCredit: "Ajay Suresh / CC BY 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Birdland_Jazz_Club_(55283714363).jpg
         category: Drink
         description: >
           Gardner's favourite jazz joint, where she regularly watched the likes
@@ -170,6 +185,11 @@ regions:
           from around $30-40 depending on the act.
         status: Relocated
       - name: The St. Regis
+        image: /images/stars/ava-gardner/regions/1/places/2/image.jpg
+        imageAlt: "The St. Regis New York"
+        imageFocus: center
+        imageCredit: "Onyo / CC BY-SA 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:The_St._Regis_Hotel_New_York.JPG
         category: Sleep
         description: >
           A grand dame hotel founded by John Jacob Astor at the turn of the 20th
@@ -178,6 +198,11 @@ regions:
         detail: East 55th Street, New York. Rooms from around $600 per night.
         status: Open
       - name: Hampshire House
+        image: /images/stars/ava-gardner/regions/1/places/3/image.jpg
+        imageAlt: "Central Park South seen from Central Park, New York"
+        imageFocus: center
+        imageCredit: "Central Park South. Don Ramey Logan / CC BY 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Central_Park_photo_Don_Ramey_Logan.jpg
         category: Sleep
         description: >
           During their marriage, whenever Frank was performing in the city, the
@@ -198,6 +223,11 @@ regions:
     imageFocus: center
     places:
       - name: The Formosa Cafe
+        image: /images/stars/ava-gardner/regions/2/places/0/image.jpg
+        imageAlt: "The Formosa Cafe, West Hollywood"
+        imageFocus: center
+        imageCredit: "Benoît Prieur / CC0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Formosa_Cafe,_West_Hollywood_July_2023.jpg
         category: Eat
         description: >
           Where Ava would often be seen dancing (Frank also visited frequently
@@ -208,6 +238,11 @@ regions:
         detail: Santa Monica Boulevard, West Hollywood.
         status: Open
       - name: The Farmers Market
+        image: /images/stars/ava-gardner/regions/2/places/1/image.jpg
+        imageAlt: "The Farmers Market clock tower, Los Angeles"
+        imageFocus: center
+        imageCredit: "Prayitno / CC BY 2.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Farmers_Market_LA_(4135528886).jpg
         category: Eat
         description: >
           Another of Ava's regular stops, still going strong and a good spot for
@@ -226,6 +261,11 @@ regions:
           set you back around $25-30.
         status: Open
       - name: Chateau Marmont
+        image: /images/stars/ava-gardner/regions/2/places/3/image.jpg
+        imageAlt: "Chateau Marmont, West Hollywood"
+        imageFocus: center
+        imageCredit: "Tony Hisgett / CC BY 2.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Chateau_Marmont_Hollywood_(15061611393).jpg
         category: Drink
         venueSlug: chateau-marmont
         description: >
@@ -235,6 +275,10 @@ regions:
         detail: Sunset Strip, West Hollywood. Rooms from around $500 per night.
         status: Open
       - name: Beverly Hills Hotel
+        image: /images/stars/ava-gardner/regions/2/places/4/image.jpg
+        imageAlt: "The palm-lined entrance to The Beverly Hills Hotel"
+        imageFocus: center
+        imageCredit: "Alan Light / CC BY 2.0"
         category: Sleep
         venueSlug: beverly-hills-hotel
         description: >
@@ -243,6 +287,11 @@ regions:
         detail: Sunset Boulevard, Beverly Hills. Rooms from around $700 per night.
         status: Open
       - name: The Hollywood Museum
+        image: /images/stars/ava-gardner/regions/2/places/5/image.jpg
+        imageAlt: "Max Factor display at the Hollywood Museum"
+        imageFocus: center
+        imageCredit: "Jllm06 / CC BY-SA 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Hollywood_Museum_-_Max_Factor_display.JPG
         category: Do
         description: >
           Housed in the historic Max Factor building, this is a retro movie
@@ -258,6 +307,11 @@ regions:
         detail: Hollywood Boulevard, Los Angeles.
         status: Open
       - name: Ava Gardner's Star, Hollywood Walk of Fame
+        image: /images/stars/ava-gardner/regions/2/places/7/image.jpg
+        imageAlt: "Ava Gardner's star on the Hollywood Walk of Fame"
+        imageFocus: center
+        imageCredit: "Alexis Doine / CC0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Ava_Gardner_star_(Hollywood_Walk_of_Fame_stars).jpg
         category: See
         description: >
           Do the touristy thing and go see Ava's star on the Hollywood Walk of
@@ -265,6 +319,11 @@ regions:
         detail: 1508 Vine Street, Los Angeles.
         status: Open
       - name: Sony Pictures Studios Tour
+        image: /images/stars/ava-gardner/regions/2/places/8/image.jpg
+        imageAlt: "Entrance to Sony Pictures Studios, Culver City"
+        imageFocus: center
+        imageCredit: "Coolcaesar / CC BY-SA 3.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Sony_Pictures_Entertainment_entrance_1.jpg
         category: Do
         description: >
           Covers the legendary lot that used to belong to Ava's old studio, MGM,
@@ -316,6 +375,11 @@ regions:
     imageFocus: center
     places:
       - name: Pebble Beach
+        image: /images/stars/ava-gardner/regions/4/places/0/image.jpg
+        imageAlt: "The Lone Cypress, Pebble Beach"
+        imageFocus: center
+        imageCredit: "Rodrigo Soares rodi01 / CC0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Lone_Cypress_(Unsplash).jpg
         category: Do
         description: >
           It was at the world-famous Pebble Beach resort that Ava spent much of
@@ -324,6 +388,11 @@ regions:
         detail: Pebble Beach, California.
         status: Open
       - name: Pacific Coast Highway
+        image: /images/stars/ava-gardner/regions/4/places/1/image.jpg
+        imageAlt: "Bixby Creek Bridge on the Pacific Coast Highway"
+        imageFocus: center
+        imageCredit: "Diliff / CC BY-SA 3.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Bixby_Creek_Bridge,_California,_USA_-_May_2013.jpg
         category: Do
         description: >
           The drive from Santa Barbara to Carmel remains one of the most
@@ -339,6 +408,11 @@ regions:
     imageFocus: center
     places:
       - name: El Rancho Hotel
+        image: /images/stars/ava-gardner/regions/5/places/0/image.jpg
+        imageAlt: "Vintage postcard of the Hotel El Rancho Vegas"
+        imageFocus: center
+        imageCredit: "Smith & Chandler postcard / Public domain"
+        imageSource: https://commons.wikimedia.org/wiki/File:Hotel_El_Rancho_Vegas,_Las_Vegas,_Nevada._Built_by_the_Hull_Hotel_Co._at_cost_of_$425,000_(74672).jpg
         category: Sleep
         description: >
           Ava stayed here with her sister and Howard Hughes after he flew them
@@ -346,6 +420,11 @@ regions:
         detail: Las Vegas. Demolished.
         status: Demolished
       - name: Desert Inn
+        image: /images/stars/ava-gardner/regions/5/places/1/image.jpg
+        imageAlt: "The Desert Inn, Las Vegas, in the late 1960s"
+        imageFocus: center
+        imageCredit: "Vintage postcard / Public domain"
+        imageSource: https://commons.wikimedia.org/wiki/File:The_Desert_Inn_Vegas_1968.jpg
         category: Sleep
         description: >
           One of the Las Vegas hotels where Ava stayed during her visits to the
@@ -361,6 +440,11 @@ regions:
     imageFocus: center
     places:
       - name: Cal-Neva Resort
+        image: /images/stars/ava-gardner/regions/6/places/0/image.jpg
+        imageAlt: "Vintage view of the Cal-Neva Lodge, Lake Tahoe"
+        imageFocus: center
+        imageCredit: "Sierra News Company postcard / Public domain"
+        imageSource: https://commons.wikimedia.org/wiki/File:Cal_Neva_Lodge.jpg
         category: Sleep
         description: >
           Frank co-owned this resort, which straddled the California-Nevada
@@ -381,6 +465,11 @@ regions:
     imageFocus: center
     places:
       - name: Wailua Bay, Kauai
+        image: /images/stars/ava-gardner/regions/7/places/0/image.jpg
+        imageAlt: "Wailua Beach, Kauai"
+        imageFocus: center
+        imageCredit: "Bob Linsdell / CC BY 3.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Wailua_Beach,_Kapaa_-_panoramio_(2).jpg
         category: See
         description: >
           The setting for a memorable anecdote from Ava's autobiography, in
@@ -404,6 +493,11 @@ regions:
     imageFocus: center
     places:
       - name: Horcher
+        image: /images/stars/ava-gardner/regions/8/places/0/image.jpg
+        imageAlt: "Puerta de Alcalá, Madrid"
+        imageFocus: center
+        imageCredit: "Puerta de Alcalá, nearby. Diego Delso / CC BY-SA 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Puerta_de_Alcal%C3%A1,_Madrid,_Espa%C3%B1a,_2024-06-16,_DD_04.jpg
         category: Eat
         description: >
           Ava's favourite restaurant in Madrid, until the management banned her
@@ -417,6 +511,11 @@ regions:
           around €100 per person.
         status: Open
       - name: Cerveceria Alemana
+        image: /images/stars/ava-gardner/regions/8/places/1/image.jpg
+        imageAlt: "Cervecería Alemana, Madrid"
+        imageFocus: center
+        imageCredit: "Boca Dorada / CC BY-SA 2.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Cerveceria_alemana_403927587_80ee929c86_t.jpg
         category: Eat
         description: >
           Founded in 1904, this was Ava's regular bar for beer and tapas. She
@@ -429,6 +528,11 @@ regions:
         detail: Plaza de Santa Ana, Madrid.
         status: Open
       - name: Museo Chicote
+        image: /images/stars/ava-gardner/regions/8/places/2/image.jpg
+        imageAlt: "Museo Chicote on Gran Vía, Madrid"
+        imageFocus: center
+        imageCredit: "Zarateman / CC0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Madrid_-_Museo_Chicote_(Gran_V%C3%ADa_12).jpg
         category: Drink
         description: >
           One of Ava's favourite drinking haunts. She brought both Sinatra and
@@ -441,6 +545,11 @@ regions:
         detail: Gran Via, Madrid. Cocktails from around €12.
         status: Open
       - name: Corral de la Moreria
+        image: /images/stars/ava-gardner/regions/8/places/3/image.jpg
+        imageAlt: "Tiled street sign for Calle de la Morería, Madrid"
+        imageFocus: center
+        imageCredit: "Calle de la Morería. Basilio / CC BY-SA 3.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Calle_de_la_Moreria_(Madrid).jpg
         category: Drink
         description: >
           Opened in 1956, this is where Ava indulged her passion for flamenco.
@@ -451,6 +560,11 @@ regions:
         detail: Madrid. Shows from around €45 including a drink.
         status: Open
       - name: Tablao Flamenco 1911 (Villa Rosa)
+        image: /images/stars/ava-gardner/regions/8/places/4/image.jpg
+        imageAlt: "The tiled front of Villa Rosa, Madrid"
+        imageFocus: center
+        imageCredit: "rene boulay / CC BY-SA 3.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Madrid_Plaza_Santa_Ana_Villa_Rosa_Tablao_Flamenco_-_panoramio.jpg
         category: Drink
         description: >
           Ava also danced at the Villa Rosa (now the Tablao Flamenco 1911), one
@@ -459,6 +573,11 @@ regions:
         detail: Madrid. Shows from around €35.
         status: Open
       - name: Hotel Wellington
+        image: /images/stars/ava-gardner/regions/8/places/5/image.jpg
+        imageAlt: "Hotel Wellington, Madrid"
+        imageFocus: center
+        imageCredit: "Luis García (Zaqarbal) / CC BY-SA 3.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Hotel_Wellington_(Madrid)_02.jpg
         category: Sleep
         description: >
           Where Ava had her first encounter with Luis Miguel Dominguin, her
@@ -467,6 +586,11 @@ regions:
         detail: Near El Retiro Park, Madrid. Rooms from around €200 per night.
         status: Open
       - name: InterContinental Madrid
+        image: /images/stars/ava-gardner/regions/8/places/6/image.jpg
+        imageAlt: "Hotel InterContinental Madrid"
+        imageFocus: center
+        imageCredit: "Zarateman / CC0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Madrid_-_Hotel_InterContinental_1.jpg
         category: Sleep
         description: >
           Formerly the Castellana Hilton, this was where Ava stayed with Sinatra
@@ -476,6 +600,11 @@ regions:
         detail: Madrid. Rooms from around €180 per night.
         status: Open
       - name: Mandarin Oriental Ritz Madrid
+        image: /images/stars/ava-gardner/regions/8/places/7/image.jpg
+        imageAlt: "Mandarin Oriental Ritz, Madrid"
+        imageFocus: center
+        imageCredit: "Luis García (Zaqarbal) / CC BY-SA 3.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Hotel_Ritz_(Madrid)_03.jpg
         category: Sleep
         description: >
           Formerly the Hotel Ritz, this is where Ava was famously barred after
@@ -486,6 +615,11 @@ regions:
         detail: Madrid. Rooms from around €500 per night.
         status: Open
       - name: El Retiro Park
+        image: /images/stars/ava-gardner/regions/8/places/8/image.jpg
+        imageAlt: "The boating lake in El Retiro Park, Madrid"
+        imageFocus: center
+        imageCredit: "Carlos Delgado / CC BY-SA 3.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Monumento_a_Alfonso_XII_de_Espa%C3%B1a_en_los_Jardines_del_Retiro_-_04.jpg
         category: Do
         description: >
           Opposite Horcher, this is where Ava spent time with gypsy performers
@@ -495,6 +629,11 @@ regions:
         detail: Madrid. Free.
         status: Open
       - name: El Rastro
+        image: /images/stars/ava-gardner/regions/8/places/9/image.jpg
+        imageAlt: "El Rastro flea market, Madrid"
+        imageFocus: center
+        imageCredit: "Nicolas Vigier / CC0"
+        imageSource: https://commons.wikimedia.org/wiki/File:El_Rastro_de_Madrid_52.jpg
         category: Do
         description: >
           Shop like Ava and visit El Rastro, Spain's biggest and oldest flea
@@ -513,6 +652,10 @@ regions:
     imageFocus: center
     places:
       - name: Hotel Diana
+        image: /images/stars/ava-gardner/regions/9/places/0/image.jpg
+        imageAlt: "Hotel Diana on the beachfront at Tossa de Mar"
+        imageFocus: center
+        imageCredit: "Karsten Ratzke / CC0"
         category: Sleep
         venueSlug: hotel-diana-tossa-de-mar
         description: >
@@ -523,6 +666,11 @@ regions:
         detail: Plaza de Espana, Tossa de Mar. Rooms from around €100 per night.
         status: Open
       - name: Ava Gardner Statue
+        image: /images/stars/ava-gardner/regions/9/places/1/image.jpg
+        imageAlt: "The bronze statue of Ava Gardner overlooking Tossa de Mar"
+        imageFocus: center
+        imageCredit: "Alberto-g-rovi / CC BY 3.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Escultura_de_Ava_Gardner-Tossa_de_Mar.JPG
         category: See
         description: >
           Don't miss the Ava Gardner statue in the main square, and remember to
@@ -539,6 +687,11 @@ regions:
     imageFocus: center
     places:
       - name: Hotel Alfonso XIII
+        image: /images/stars/ava-gardner/regions/10/places/0/image.jpg
+        imageAlt: "Hotel Alfonso XIII, Seville"
+        imageFocus: center
+        imageCredit: "MichalPL / CC BY-SA 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Hotel_Alfonso_XIII,_Seville,_Spain,_August_2009.jpg
         category: Sleep
         description: >
           In Seville, Ava would often stay at the magnificent Hotel Alfonso
@@ -548,6 +701,11 @@ regions:
         detail: Seville. Rooms from around €300 per night.
         status: Open
       - name: Plaza de Toros de la Real Maestranza
+        image: /images/stars/ava-gardner/regions/10/places/1/image.jpg
+        imageAlt: "Plaza de Toros de la Maestranza, Seville"
+        imageFocus: center
+        imageCredit: "Diego Delso / CC BY-SA 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Plaza_de_toros_de_la_Maestranza,_Sevilla,_Espa%C3%B1a,_2015-12-06,_DD_68.JPG
         category: See
         description: >
           Ava was photographed fully embracing the gypsy/flamenco look at
@@ -558,6 +716,11 @@ regions:
           October.
         status: Open
       - name: Grand Hotel Miramar
+        image: /images/stars/ava-gardner/regions/10/places/2/image.jpg
+        imageAlt: "Gran Hotel Miramar, Málaga"
+        imageFocus: center
+        imageCredit: "Hoteles Santos / CC BY-SA 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Fachada_Sur_Gran_Hotel_Miramar_(M%C3%A1laga).jpg
         category: Sleep
         description: >
           In Malaga, Ava stayed at this stunning Belle Epoque palace overlooking
@@ -565,6 +728,11 @@ regions:
         detail: Malaga. Rooms from around €250 per night.
         status: Open
       - name: La Casa de Robert Graves
+        image: /images/stars/ava-gardner/regions/10/places/3/image.jpg
+        imageAlt: "Robert Graves's house, Deià, Majorca"
+        imageFocus: center
+        imageCredit: "Retogenes / CC BY-SA 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Graves-01.jpg
         category: Do
         description: >
           In later years Ava befriended the great British poet and novelist
@@ -603,6 +771,11 @@ regions:
           €70. Five minutes' walk from Piazza Navona.
         status: Open
       - name: Doney, Westin Excelsior
+        image: /images/stars/ava-gardner/regions/11/places/1/image.jpg
+        imageAlt: "Via Veneto, Rome"
+        imageFocus: center
+        imageCredit: "Via Veneto. Mauro Codella / CC BY 2.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Via_Veneto.jpg
         category: Drink
         venueSlug: westin-excelsior-rome
         description: >
@@ -613,6 +786,10 @@ regions:
         detail: Via Veneto, Rome.
         status: Open
       - name: Westin Excelsior
+        image: /images/stars/ava-gardner/regions/11/places/2/image.jpg
+        imageAlt: "Carved figures over the entrance to the Westin Excelsior, Rome"
+        imageFocus: center
+        imageCredit: "Fred Romero / CC BY 2.0"
         category: Sleep
         venueSlug: westin-excelsior-rome
         description: >
@@ -623,6 +800,11 @@ regions:
         detail: Via Veneto, Rome. Rooms from around €250 per night.
         status: Open
       - name: Hotel Hassler
+        image: /images/stars/ava-gardner/regions/11/places/3/image.jpg
+        imageAlt: "Hotel Hassler above the Spanish Steps, Rome"
+        imageFocus: center
+        imageCredit: "Russell Yarwood / CC BY-SA 2.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Rome_(29319735).jpg
         category: Sleep
         description: >
           At the top of the Spanish Steps, this is where Ava met up with Sinatra
@@ -631,6 +813,11 @@ regions:
         detail: Top of the Spanish Steps, Rome. Rooms from around €400 per night.
         status: Open
       - name: The Grand Hotel
+        image: /images/stars/ava-gardner/regions/11/places/4/image.jpg
+        imageAlt: "Fountain of the Naiads, Piazza della Repubblica, Rome"
+        imageFocus: center
+        imageCredit: "Piazza della Repubblica, nearby. Mister No / CC BY 3.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Piazza_della_Repubblica_-_Fontana_delle_Naiadi_-_panoramio.jpg
         category: Sleep
         description: >
           Where Ava stayed in a suite while filming The Barefoot Contessa, just
@@ -638,6 +825,11 @@ regions:
         detail: Via Vittorio Emanuele Orlando, Rome. Rooms from around €300 per night.
         status: Open
       - name: Cinecitta Studios
+        image: /images/stars/ava-gardner/regions/11/places/5/image.jpg
+        imageAlt: "Cinecittà Studios, Rome"
+        imageFocus: center
+        imageCredit: "Sonse / CC BY 2.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Cinecitt%C3%A0_Studios_(46760212592).jpg
         category: Do
         description: >
           Where most of The Barefoot Contessa interiors were filmed, this offers
@@ -646,6 +838,11 @@ regions:
         detail: Rome. Tours from around €15.
         status: Open
       - name: Grand Hotel Plaza
+        image: /images/stars/ava-gardner/regions/11/places/6/image.jpg
+        imageAlt: "Via del Corso, Rome"
+        imageFocus: center
+        imageCredit: "Via del Corso. Nick-D / CC BY-SA 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Crowds_on_Via_del_Corso_on_a_weekend_afternoon_November_2024.jpg
         category: Do
         description: >
           Housed the Sorelle Fontana fashion house (the sisters who were
@@ -665,6 +862,10 @@ regions:
     imageFocus: center
     places:
       - name: Hotel Splendido
+        image: /images/stars/ava-gardner/regions/12/places/0/image.jpg
+        imageAlt: "Hotel Splendido on the hillside above Portofino"
+        imageFocus: center
+        imageCredit: "Quintin Soloviev / CC BY 4.0"
         category: Sleep
         venueSlug: hotel-splendido
         description: >
@@ -674,6 +875,11 @@ regions:
         detail: Portofino. Rooms from around $2,000 per night.
         status: Open
       - name: San Remo
+        image: /images/stars/ava-gardner/regions/12/places/1/image.jpg
+        imageAlt: "Sanremo Casino"
+        imageFocus: center
+        imageCredit: "kallerna / CC BY-SA 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Sanremo_Casino_3.jpg
         category: Sleep
         description: >
           Further along the Ligurian coast, San Remo is a faded belle epoque
@@ -689,6 +895,10 @@ regions:
     imageFocus: center
     places:
       - name: George V
+        image: /images/stars/ava-gardner/regions/13/places/0/image.jpg
+        imageAlt: "The Four Seasons Hotel George V, Paris"
+        imageFocus: center
+        imageCredit: "Polymagou / CC BY-SA 4.0"
         category: Sleep
         venueSlug: george-v-paris
         description: >
@@ -698,6 +908,11 @@ regions:
         detail: Paris. Rooms from around €800 per night.
         status: Open
       - name: Tour d'Argent
+        image: /images/stars/ava-gardner/regions/13/places/1/image.jpg
+        imageAlt: "La Tour d'Argent, Paris"
+        imageFocus: center
+        imageCredit: "Tangopaso / Public domain"
+        imageSource: https://commons.wikimedia.org/wiki/File:Tour_d%27Argent_restaurant_seen_from_Seine_River.jpg
         category: Eat
         description: >
           The much-storied restaurant where Frank and Ava dined, serving diners
@@ -709,6 +924,11 @@ regions:
         detail: Paris. Mains from around €80.
         status: Open
       - name: Plaza Athenee
+        image: /images/stars/ava-gardner/regions/13/places/2/image.jpg
+        imageAlt: "Hôtel Plaza Athénée, Paris"
+        imageFocus: center
+        imageCredit: "Joe deSousa / CC0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Facade_of_the_H%C3%B4tel_Plaza_Ath%C3%A9n%C3%A9e,_Paris_17_July_2017.jpg
         category: Sleep
         description: >
           Where Ava stayed when she returned to Paris to discuss starring in The
@@ -730,6 +950,11 @@ regions:
     imageFocus: center
     places:
       - name: Rules
+        image: /images/stars/ava-gardner/regions/14/places/0/image.jpg
+        imageAlt: "Rules restaurant, Covent Garden, London"
+        imageFocus: center
+        imageCredit: "Neil Theasby / CC BY-SA 2.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Rules_Restaurant,_Maiden_Lane,_London_-_geograph.org.uk_-_7233905.jpg
         category: Eat
         description: >
           One of London's oldest restaurants (founded 1798), and one place where
@@ -741,6 +966,11 @@ regions:
         detail: Maiden Lane, Covent Garden, London. Mains from around £25.
         status: Open
       - name: Claridge's
+        image: /images/stars/ava-gardner/regions/14/places/1/image.jpg
+        imageAlt: "Claridge's hotel, Mayfair, London"
+        imageFocus: center
+        imageCredit: "Quintin Soloviev / CC BY 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Claridge%E2%80%99s_Hotel_(London).jpg
         category: Sleep
         venueSlug: claridges
         description: >
@@ -750,6 +980,10 @@ regions:
         detail: Mayfair, London. Rooms from around £500 per night.
         status: Open
       - name: The Savoy
+        image: /images/stars/ava-gardner/regions/14/places/2/image.jpg
+        imageAlt: "The entrance to The Savoy, London"
+        imageFocus: center
+        imageCredit: "Loco Steve / CC BY-SA 2.0"
         category: Sleep
         venueSlug: the-savoy-london
         description: >
@@ -759,6 +993,11 @@ regions:
         detail: The Strand, London. Rooms from around £400 per night.
         status: Open
       - name: 34 Ennismore Gardens
+        image: /images/stars/ava-gardner/regions/14/places/3/image.jpg
+        imageAlt: "The communal garden at Ennismore Gardens, London"
+        imageFocus: center
+        imageCredit: "No Swan So Fine / CC BY-SA 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Communal_garden_of_Ennismore_Gardens,_July_2023.jpg
         category: See
         description: >
           Visit to see the English Heritage Blue Plaque and the quiet, leafy
@@ -768,6 +1007,11 @@ regions:
         detail: 34 Ennismore Gardens, Knightsbridge, London.
         status: Open
       - name: The London Palladium
+        image: /images/stars/ava-gardner/regions/14/places/4/image.jpg
+        imageAlt: "The London Palladium"
+        imageFocus: center
+        imageCredit: "No Swan So Fine / CC BY-SA 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:London_Palladium,_August_2021_1.jpg
         category: Do
         description: >
           While married to Frank, he performed here for the first time in 1951,
@@ -789,6 +1033,10 @@ regions:
     imageFocus: center
     places:
       - name: Hotel Nacional de Cuba
+        image: /images/stars/ava-gardner/regions/15/places/0/image.jpg
+        imageAlt: "The Hotel Nacional de Cuba, Havana, in the 1950s"
+        imageFocus: center
+        imageCredit: "H. S. Crocker Co. / Public domain"
         category: Sleep
         venueSlug: hotel-nacional-de-cuba
         description: >
@@ -805,6 +1053,11 @@ regions:
           tours run Monday to Saturday at 10am.
         status: Open
       - name: Finca Vigia
+        image: /images/stars/ava-gardner/regions/15/places/1/image.jpg
+        imageAlt: "Inside Finca Vigía, Ernest Hemingway's house near Havana"
+        imageFocus: center
+        imageCredit: "InZweiZeiten / CC BY 3.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Finca_La_Vig%C3%ADa.jpg
         category: Do
         description: >
           Ava became good friends with Ernest Hemingway, and the two regularly
@@ -825,6 +1078,11 @@ regions:
     imageFocus: center
     places:
       - name: Hotel del Prado
+        image: /images/stars/ava-gardner/regions/16/places/0/image.jpg
+        imageAlt: "Palacio de Bellas Artes from Alameda Park, Mexico City"
+        imageFocus: center
+        imageCredit: "Alameda Park, Mexico City. Uziel Antonio Díaz Calzadilla / CC BY-SA 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Palacio_de_las_Bellas_Artes,_Ciudad_de_M%C3%A9xico.jpg
         category: Sleep
         description: >
           Where Ava and Frank stayed for a few days in Mexico City in 1951. They
@@ -834,6 +1092,11 @@ regions:
         detail: Mexico City. Demolished.
         status: Demolished
       - name: Casa Kimberley
+        image: /images/stars/ava-gardner/regions/16/places/1/image.jpg
+        imageAlt: "The bridge at Casa Kimberly, Puerto Vallarta"
+        imageFocus: center
+        imageCredit: "Another Believer / CC BY-SA 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Puerto_Vallarta_-_Jalisco_-_March_2023_-_097.jpg
         category: Sleep
         description: >
           Night of the Iguana (1964), co-starring Richard Burton and Deborah
@@ -846,6 +1109,11 @@ regions:
         detail: Puerto Vallarta. Rooms from around $300 per night.
         status: Open
       - name: Morelia
+        image: /images/stars/ava-gardner/regions/16/places/2/image.jpg
+        imageAlt: "Morelia Cathedral, Mexico"
+        imageFocus: center
+        imageCredit: "Adavyd / CC BY-SA 3.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Morelia_Cathedral_DSC_0524_AD.JPG
         category: See
         description: >
           A few years later Ava returned to Mexico to film The Sun Also Rises
@@ -862,6 +1130,10 @@ regions:
     imageFocus: center
     places:
       - name: Belmond Copacabana Palace
+        image: /images/stars/ava-gardner/regions/17/places/0/image.jpg
+        imageAlt: "The reception hall of the Copacabana Palace, Rio de Janeiro"
+        imageFocus: center
+        imageCredit: "Wilfredor / CC0"
         category: Sleep
         venueSlug: copacabana-palace
         description: >
@@ -879,6 +1151,10 @@ regions:
     imageFocus: center
     places:
       - name: Mount Kenya Safari Club
+        image: /images/stars/ava-gardner/regions/18/places/0/image.jpg
+        imageAlt: "The Mount Kenya Safari Club and its gardens"
+        imageFocus: center
+        imageCredit: "John Hickey-Fry / CC BY 2.0"
         category: Sleep
         venueSlug: mount-kenya-safari-club
         description: >
@@ -892,6 +1168,11 @@ regions:
         detail: Nanyuki, Kenya. Rooms from around $250 per night.
         status: Open
       - name: New Stanley Hotel
+        image: /images/stars/ava-gardner/regions/18/places/1/image.jpg
+        imageAlt: "Sarova Stanley hotel, Nairobi"
+        imageFocus: center
+        imageCredit: "Bahnfrend / CC BY-SA 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Sarova_Stanley,_2025_(01).jpg
         category: Sleep
         description: >
           The cast of Mogambo, including Ava, Clark Gable and Grace Kelly,
@@ -921,6 +1202,11 @@ regions:
     imageFocus: center
     places:
       - name: Grand Yarra Hotel
+        image: /images/stars/ava-gardner/regions/20/places/0/image.jpg
+        imageAlt: "Vineyards in the Yarra Valley, Victoria"
+        imageFocus: center
+        imageCredit: "Yarra Valley. tico24 / CC BY 2.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Yarra_Valley,_vineyards_at_Yarra_Yering.jpg
         category: Sleep
         description: >
           Where Ava stayed just outside Melbourne while filming On the Beach in
