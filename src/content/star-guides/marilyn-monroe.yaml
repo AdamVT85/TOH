@@ -92,6 +92,10 @@ sections:
     callout: '"Ever notice how ''what the hell'' is always the right decision?" — Marilyn Monroe'
 regions:
   - region: United States
+    image: /images/stars/marilyn-monroe/regions/0/image.jpg
+    imageAlt: "The Hollywood Sign on Mount Lee, seen from Griffith Observatory"
+    imageFit: whole
+    caption: "The Hollywood Sign on Mount Lee, seen from Griffith Observatory. Photo: The Fun Chronicles / CC0"
     intro: >-
       Marilyn's America was a coast-to-coast circuit of studio lots and grand
       hotels, from the Hollywood bungalows where Norma Jeane became a blonde to
@@ -103,6 +107,10 @@ regions:
   - region: Los Angeles
     places:
       - name: The Hollywood Roosevelt Hotel
+        image: /images/stars/marilyn-monroe/regions/1/places/0/image.jpg
+        imageAlt: "The Hollywood Roosevelt on Hollywood Boulevard"
+        imageFocus: center
+        imageCredit: "Alexander Migl / CC BY-SA 4.0"
         category: Sleep
         venueSlug: hollywood-roosevelt
         description: >-
@@ -118,6 +126,10 @@ regions:
         detail: Hollywood Boulevard. Rooms from around $190 per night.
         status: Open
       - name: The Beverly Hills Hotel
+        image: /images/stars/marilyn-monroe/regions/1/places/1/image.jpg
+        imageAlt: "The palm-lined entrance to The Beverly Hills Hotel"
+        imageFocus: center
+        imageCredit: "Alan Light / CC BY 2.0"
         category: Sleep
         venueSlug: beverly-hills-hotel
         description: >-
@@ -134,6 +146,10 @@ regions:
           considerably more.
         status: Open
       - name: Hotel Bel-Air
+        image: /images/stars/marilyn-monroe/regions/1/places/2/image.jpg
+        imageAlt: "The pool and gardens of the Hotel Bel-Air"
+        imageFocus: center
+        imageCredit: "Alan Light / CC BY 2.0"
         category: Sleep
         venueSlug: hotel-bel-air
         description: >-
@@ -148,6 +164,11 @@ regions:
         detail: Stone Canyon Road, Bel-Air. Rooms from around $700 per night.
         status: Open
       - name: Avalon Hotel Beverly Hills
+        image: /images/stars/marilyn-monroe/regions/1/places/3/image.jpg
+        imageAlt: "Palm trees on Rodeo Drive, Beverly Hills"
+        imageFocus: center
+        imageCredit: "Rodeo Drive, Beverly Hills. Ariel E Barry / CC BY-SA 3.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Palms_on_Rodeo_Drive_in_Hollywood.jpg
         category: Sleep
         description: >-
           Once the Beverly Carlton, this cool slice of mid-century design was
@@ -159,6 +180,11 @@ regions:
         detail: Olympic Boulevard, Beverly Hills. Rooms from around $230 per night.
         status: Open
       - name: Musso & Frank Grill
+        image: /images/stars/marilyn-monroe/regions/1/places/4/image.jpg
+        imageAlt: "Musso & Frank Grill, Hollywood"
+        imageFocus: center
+        imageCredit: "Gary Minnaert / Public domain"
+        imageSource: https://commons.wikimedia.org/wiki/File:Musso%26Franks_03.jpg
         category: Eat
         description: >-
           Hollywood's oldest restaurant has been shaking martinis since 1919,
@@ -170,6 +196,11 @@ regions:
         detail: Hollywood Boulevard. Mains from around $30; martinis around $18.
         status: Open
       - name: The Formosa Cafe
+        image: /images/stars/marilyn-monroe/regions/1/places/5/image.jpg
+        imageAlt: "The Formosa Cafe, West Hollywood"
+        imageFocus: center
+        imageCredit: "Benoît Prieur / CC0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Formosa_Cafe,_West_Hollywood_July_2023.jpg
         category: Eat
         description: >-
           This little red-lacquered landmark stood directly beside the lot
@@ -181,6 +212,11 @@ regions:
         detail: West Hollywood. Small plates and mains from around $18.
         status: Open
       - name: Canter's Deli
+        image: /images/stars/marilyn-monroe/regions/1/places/6/image.jpg
+        imageAlt: "Canter's Deli on Fairfax Avenue, Los Angeles"
+        imageFocus: center
+        imageCredit: "ChildofMidnight / CC BY 3.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Canter%27s_Deli_on_Fairfax.jpg
         category: Eat
         description: >-
           Arthur Miller is said to have brought his new wife to this
@@ -192,6 +228,11 @@ regions:
         detail: Fairfax Avenue. Sandwiches from around $20.
         status: Open
       - name: Barney's Beanery
+        image: /images/stars/marilyn-monroe/regions/1/places/7/image.jpg
+        imageAlt: "Barney's Beanery, West Hollywood"
+        imageFocus: center
+        imageCredit: "Mike Dillon / CC BY-SA 3.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Barneys_Beanery.jpg
         category: Eat
         description: >-
           A rambling old roadhouse that has been dishing out comfort since
@@ -213,6 +254,11 @@ regions:
         detail: Sunset Strip, West Hollywood. Mains from around $20.
         status: Open
       - name: TCL Chinese Theatre (Grauman's)
+        image: /images/stars/marilyn-monroe/regions/1/places/9/image.jpg
+        imageAlt: "The Chinese Theatre on Hollywood Boulevard"
+        imageFocus: center
+        imageCredit: "3scandal0 / Public domain"
+        imageSource: https://commons.wikimedia.org/wiki/File:GraumansChineseTheatre01.JPG
         category: See
         description: >-
           When Gentlemen Prefer Blondes became a sensation, Marilyn and co-star
@@ -223,6 +269,11 @@ regions:
         detail: Hollywood Boulevard. Forecourt free; screenings and tours ticketed.
         status: Open
       - name: The Hollywood Museum
+        image: /images/stars/marilyn-monroe/regions/1/places/10/image.jpg
+        imageAlt: "Max Factor display at the Hollywood Museum"
+        imageFocus: center
+        imageCredit: "Jllm06 / CC BY-SA 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Hollywood_Museum_-_Max_Factor_display.JPG
         category: See
         description: >-
           Housed in the old Max Factor Building, this is the very place Norma
@@ -234,6 +285,11 @@ regions:
         detail: Highland Avenue, Hollywood. General admission around $18.
         status: Open
       - name: Academy Museum of Motion Pictures
+        image: /images/stars/marilyn-monroe/regions/1/places/11/image.jpg
+        imageAlt: "Academy Museum of Motion Pictures, Los Angeles"
+        imageFocus: center
+        imageCredit: "Carol M. Highsmith / Public domain"
+        imageSource: https://commons.wikimedia.org/wiki/File:Highsmithmaycompanywilshire.jpg
         category: See
         description: >-
           The city's most spectacular film museum keeps, among its costume
@@ -244,6 +300,11 @@ regions:
         detail: Wilshire Boulevard, Miracle Mile. General admission around $25.
         status: Open
       - name: The Hollywood Studio Club
+        image: /images/stars/marilyn-monroe/regions/1/places/12/image.jpg
+        imageAlt: "The Hollywood Studio Club building"
+        imageFocus: center
+        imageCredit: "Wikimedia Commons contributor / CC BY-SA 3.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Hollywood_Studio_Club,_Hollywood,_California.JPG
         category: See
         description: >-
           Before there was Marilyn, there was Norma Jeane in Room 334 of this
@@ -257,6 +318,11 @@ regions:
         detail: Lodi Place, Hollywood. Private; admire from the street.
         status: Open
       - name: Paramount Pictures Studio Tour
+        image: /images/stars/marilyn-monroe/regions/1/places/13/image.jpg
+        imageAlt: "The Paramount Pictures gate, Hollywood"
+        imageFocus: center
+        imageCredit: "Carol M. Highsmith / Public domain"
+        imageSource: https://commons.wikimedia.org/wiki/File:Paramount_Pictures_entrance_gate,_Hollywood,_Los_Angeles,_California_LCCN2011630074.tif
         category: Do
         description: >-
           Most of Marilyn's pictures were shot on the Fox lot in Century City,
@@ -269,6 +335,11 @@ regions:
         detail: Melrose Avenue, Hollywood. Tours from around $65.
         status: Open
       - name: Santa Monica Beach
+        image: /images/stars/marilyn-monroe/regions/1/places/14/image.jpg
+        imageAlt: "Santa Monica beach and pier"
+        imageFocus: center
+        imageCredit: "Cayambe / CC BY-SA 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Santa_Monica_Pier_from_Santa_Monica_State_Beach_04.jpg
         category: Do
         description: >-
           In the last summer of her life, the photographer George Barris posed
@@ -280,6 +351,11 @@ regions:
         detail: Santa Monica, California. Beach free.
         status: Open
       - name: 12305 Fifth Helena Drive, Brentwood
+        image: /images/stars/marilyn-monroe/regions/1/places/15/image.jpg
+        imageAlt: "Marilyn Monroe's former home in Brentwood, Los Angeles"
+        imageFocus: center
+        imageCredit: "JGKlein / Public domain (cropped)"
+        imageSource: https://commons.wikimedia.org/wiki/File:Marilyn.Monroe.House.v2.jpg
         category: See
         description: >-
           The little Spanish hacienda Marilyn bought in early 1962 was the
@@ -292,6 +368,11 @@ regions:
         detail: Brentwood, Los Angeles. Private; view from the street.
         status: Open
       - name: Pierce Brothers Westwood Village Memorial Park
+        image: /images/stars/marilyn-monroe/regions/1/places/16/image.jpg
+        imageAlt: "Westwood Village Memorial Park, Los Angeles"
+        imageFocus: center
+        imageCredit: "Oleg Alexandrov / CC BY-SA 3.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Westwood_Village_Memorial_Park_Cemetery_view_to_southeast.jpg
         category: See
         description: >-
           Marilyn rests in a simple pink marble crypt, number 24, in the
@@ -304,6 +385,11 @@ regions:
   - region: Palm Springs
     places:
       - name: Ingleside Estate
+        image: /images/stars/marilyn-monroe/regions/2/places/0/image.jpg
+        imageAlt: "The Ingleside estate, Palm Springs"
+        imageFocus: center
+        imageCredit: "Visitor7 / CC BY-SA 3.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Ingleside_Inn_06.jpg
         category: Sleep
         description: >-
           When Hollywood wanted to disappear into the desert, it came to
@@ -315,6 +401,11 @@ regions:
         detail: Palm Springs. Rooms from around $250 per night.
         status: Open
       - name: Forever Marilyn
+        image: /images/stars/marilyn-monroe/regions/2/places/1/image.jpg
+        imageAlt: "Palm Canyon Drive, downtown Palm Springs"
+        imageFocus: center
+        imageCredit: "Palm Canyon Drive. R. Haupt / CC BY-SA 3.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Palm_Springs_Palm_Canyon_Dr.jpeg
         category: See
         description: >-
           Palm Springs is where Marilyn stands twenty-six feet tall. The
@@ -329,6 +420,11 @@ regions:
   - region: Catalina Island
     places:
       - name: Catalina Island Inn
+        image: /images/stars/marilyn-monroe/regions/3/places/0/image.jpg
+        imageAlt: "Avalon harbour and the Casino, Catalina Island"
+        imageFocus: center
+        imageCredit: "Avalon harbour. Elena.laps / CC BY-SA 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Historic_Catalina_Island_Yacht_Club_and_Casino_from_Avalon_Harbor.jpg
         category: Sleep
         description: >-
           This is a chapter from before Marilyn even existed. In the early
@@ -341,6 +437,11 @@ regions:
         detail: Metropole Avenue, Avalon. Rooms from around $180 per night.
         status: Open
       - name: The Marlin Club
+        image: /images/stars/marilyn-monroe/regions/3/places/1/image.jpg
+        imageAlt: "The waterfront at Avalon, Catalina Island"
+        imageFocus: center
+        imageCredit: "Avalon waterfront. Spatms / CC BY-SA 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Avalon_Harbor,_Avalon,_Santa_Catalina_Island_(California).jpg
         category: Drink
         description: >-
           Avalon's oldest bar occupies a striking blue building from 1905, and
@@ -353,6 +454,11 @@ regions:
   - region: San Diego
     places:
       - name: Hotel del Coronado
+        image: /images/stars/marilyn-monroe/regions/4/places/0/image.jpg
+        imageAlt: "Hotel del Coronado, San Diego"
+        imageFocus: center
+        imageCredit: "Ctorbann / CC BY-SA 3.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Hotel_Del_Coronado_03.JPG
         category: Sleep
         description: >-
           The great white Victorian pile across the bay from San Diego stood in
@@ -365,6 +471,11 @@ regions:
   - region: Sun Valley, Idaho
     places:
       - name: Sun Valley Lodge
+        image: /images/stars/marilyn-monroe/regions/5/places/0/image.jpg
+        imageAlt: "The mountains around Sun Valley and Ketchum, Idaho, in winter"
+        imageFocus: center
+        imageCredit: "Sun Valley in winter. Chloé François / CC BY 2.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Ketchum_Sun_Valley_in_winter.jpg
         category: Sleep
         description: >-
           Marilyn based herself at this grand mountain lodge while filming Bus
@@ -376,6 +487,11 @@ regions:
   - region: Arizona
     places:
       - name: Arizona Biltmore
+        image: /images/stars/marilyn-monroe/regions/6/places/0/image.jpg
+        imageAlt: "Arizona Biltmore, Phoenix"
+        imageFocus: center
+        imageCredit: "w_lemay / CC BY-SA 2.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Arizona_Biltmore_Hotel,_Missouri_Ave,_Biltmore_Area,_Phoenix,_AZ_-_54437764781.jpg
         category: Sleep
         description: >-
           Marilyn loved Arizona as somewhere to be nobody in particular, and
@@ -386,6 +502,11 @@ regions:
         detail: Phoenix, Arizona. Rooms from around $160 per night.
         status: Open
       - name: Hotel San Carlos
+        image: /images/stars/marilyn-monroe/regions/6/places/1/image.jpg
+        imageAlt: "Hotel San Carlos, Phoenix"
+        imageFocus: center
+        imageCredit: "Cygnusloop99 / CC BY-SA 3.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Hotel_San_Carlos_-_South_East_Corner_-_2009-12-08.JPG
         category: Sleep
         description: >-
           A dignified 1928 downtown hotel whose guest register reads like a
@@ -397,6 +518,11 @@ regions:
   - region: Lake Tahoe
     places:
       - name: Cal-Neva Lodge
+        image: /images/stars/marilyn-monroe/regions/7/places/0/image.jpg
+        imageAlt: "Vintage view of the Cal-Neva Lodge, Lake Tahoe"
+        imageFocus: center
+        imageCredit: "Sierra News Company postcard / Public domain"
+        imageSource: https://commons.wikimedia.org/wiki/File:Cal_Neva_Lodge.jpg
         category: Sleep
         description: >-
           Keep an eye on this one. The Cal-Neva sits astride the
@@ -412,6 +538,11 @@ regions:
   - region: San Francisco
     places:
       - name: Fairmont San Francisco
+        image: /images/stars/marilyn-monroe/regions/8/places/0/image.jpg
+        imageAlt: "Fairmont San Francisco on Nob Hill"
+        imageFocus: center
+        imageCredit: "Supercarwaar / CC BY-SA 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Fairmont_Hotel,_San_Francisco.jpg
         category: Sleep
         description: >-
           Marilyn belongs to the legend of the Fairmont's extraordinary
@@ -425,6 +556,11 @@ regions:
           Penthouse considerably more.
         status: Open
       - name: Saints Peter and Paul Church
+        image: /images/stars/marilyn-monroe/regions/8/places/1/image.jpg
+        imageAlt: "Saints Peter and Paul Church, San Francisco"
+        imageFocus: center
+        imageCredit: "Antony-22 / CC BY-SA 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Saints_Peter_and_Paul_Church_San_Francisco_2025a.jpg
         category: See
         description: >-
           Marilyn and Joe DiMaggio married at City Hall in January 1954, but
@@ -438,6 +574,11 @@ regions:
   - region: Chicago
     places:
       - name: Ambassador Chicago
+        image: /images/stars/marilyn-monroe/regions/9/places/0/image.jpg
+        imageAlt: "State Parkway in the Gold Coast, Chicago"
+        imageFocus: center
+        imageCredit: "State Parkway. Warren LeMay / CC BY-SA 2.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:State_Parkway,_Gold_Coast,_Chicago,_IL_(52878190725).jpg
         category: Sleep
         description: >-
           This Gold Coast landmark was where visiting Hollywood — Marilyn,
@@ -448,6 +589,11 @@ regions:
         detail: State Parkway, Gold Coast. Rooms from around $150 per night.
         status: Open
       - name: The Drake Hotel
+        image: /images/stars/marilyn-monroe/regions/9/places/1/image.jpg
+        imageAlt: "The Drake Hotel, Chicago"
+        imageFocus: center
+        imageCredit: "w_lemay / CC BY-SA 2.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Drake_Hotel,_Michigan_Avenue,_Streeterville,_Chicago,_IL_-_54195633856.jpg
         category: Sleep
         description: >-
           A stately 1920s hotel at the top of the Magnificent Mile that Marilyn
@@ -459,6 +605,11 @@ regions:
   - region: New York
     places:
       - name: The Lexington Hotel
+        image: /images/stars/marilyn-monroe/regions/10/places/0/image.jpg
+        imageAlt: "The entrance to the Lexington Hotel, New York"
+        imageFocus: center
+        imageCredit: "Epicgenius / CC BY-SA 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Lexington_Av_Jan_2023_10.jpg
         category: Sleep
         description: >-
           Marilyn and Joe DiMaggio kept Suite 1806 here during their brief
@@ -471,6 +622,11 @@ regions:
           night; the suite considerably more.
         status: Open
       - name: Waldorf Astoria New York
+        image: /images/stars/marilyn-monroe/regions/10/places/1/image.jpg
+        imageAlt: "Waldorf Astoria New York"
+        imageFocus: center
+        imageCredit: "Epicgenius / CC BY-SA 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Waldorf_Astoria_New_York_Nov_2025_08.jpg
         category: Sleep
         description: >-
           When Marilyn came east to remake herself as a serious actress, she
@@ -482,6 +638,11 @@ regions:
         detail: Park Avenue, Midtown. Rooms from around $900 per night.
         status: Open
       - name: The Carlyle
+        image: /images/stars/marilyn-monroe/regions/10/places/2/image.jpg
+        imageAlt: "The Carlyle hotel, New York"
+        imageFocus: center
+        imageCredit: "Ajay Suresh / CC BY 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:The_Carlyle_Hotel_-_2026_(55512885565).jpg
         category: Sleep
         description: >-
           Of all the grand New York hotels, the Carlyle is the most discreet,
@@ -492,6 +653,11 @@ regions:
         detail: Upper East Side. Rooms from around $700 per night.
         status: Open
       - name: P. J. Clarke's
+        image: /images/stars/marilyn-monroe/regions/10/places/3/image.jpg
+        imageAlt: "P. J. Clarke's on Third Avenue, New York"
+        imageFocus: center
+        imageCredit: "Kenneth C. Zirkel / CC BY-SA 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:PJ_Clarke%27s,_915_Third_Avenue,_at_55th_Street_NYC.jpg
         category: Eat
         description: >-
           Marilyn was a familiar face at this cherished old saloon, often
@@ -501,6 +667,11 @@ regions:
         detail: Third Avenue at 55th Street. Burgers from around $21.
         status: Open
       - name: Serendipity 3
+        image: /images/stars/marilyn-monroe/regions/10/places/4/image.jpg
+        imageAlt: "Serendipity 3, New York"
+        imageFocus: center
+        imageCredit: "Ludmila Zellner Rotbauerová / CC BY-SA 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Serendipity_3,_Upper_East_Side,_NYC_-_exteri%C3%A9r.jpg
         category: Eat
         description: >-
           All Tiffany lamps and marble ice-cream tables, this whimsical dessert
@@ -510,6 +681,11 @@ regions:
         detail: East 60th Street, Upper East Side. Desserts from around $16.
         status: Open
       - name: Delmonico's
+        image: /images/stars/marilyn-monroe/regions/10/places/5/image.jpg
+        imageAlt: "Delmonico's, New York"
+        imageFocus: center
+        imageCredit: "Billie Grace Ward / CC BY 2.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Delmonico%27s_(50056567651).jpg
         category: Eat
         description: >-
           For a proper old-fashioned New York evening, Marilyn turned to this
@@ -519,6 +695,11 @@ regions:
         detail: Beaver Street, Financial District. Mains from around $50.
         status: Open
       - name: The Plaza Hotel
+        image: /images/stars/marilyn-monroe/regions/10/places/6/image.jpg
+        imageAlt: "The Plaza Hotel, New York"
+        imageFocus: center
+        imageCredit: "Kidfly182 / CC BY 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Plaza_Hotel_New_York_006.jpg
         category: See
         description: >-
           With the Pulitzer Fountain sparkling out front, the Plaza was a
@@ -530,6 +711,11 @@ regions:
           tea and drinks open to non-residents.
         status: Open
       - name: Grand Central Terminal
+        image: /images/stars/marilyn-monroe/regions/10/places/7/image.jpg
+        imageAlt: "The Main Concourse of Grand Central Terminal, New York"
+        imageFocus: center
+        imageCredit: "Axel Tschentscher / CC BY-SA 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Grand_Central_Terminal_Main_Concourse_2019-10-03_20-02.jpg
         category: Do
         description: >-
           The vast Main Concourse, with its green ceiling of painted
@@ -539,6 +725,11 @@ regions:
         detail: 42nd Street, Midtown. Free to visit.
         status: Open
       - name: The Seven Year Itch Subway Grate
+        image: /images/stars/marilyn-monroe/regions/10/places/8/image.jpg
+        imageAlt: "Street signs at Lexington Avenue and 52nd Street, New York"
+        imageFocus: center
+        imageCredit: "Tdorante10 / CC BY-SA 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:52nd_St_Lex_Av_td_01_-_Israel_Bonds_Way.jpg
         category: Do
         description: >-
           The most famous rush of air in film history was staged at Lexington
@@ -548,6 +739,11 @@ regions:
         detail: Lexington Avenue at 52nd Street. Free to visit.
         status: Open
       - name: The Actors Studio
+        image: /images/stars/marilyn-monroe/regions/10/places/9/image.jpg
+        imageAlt: "The Actors Studio, New York"
+        imageFocus: center
+        imageCredit: "Beyond My Ken / CC BY-SA 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:2018_The_Actors_Studio.jpg
         category: See
         description: >-
           Part of Marilyn's reason for coming to New York was to be taken
@@ -561,6 +757,11 @@ regions:
   - region: Connecticut
     places:
       - name: 232 Tophet Road, Roxbury
+        image: /images/stars/marilyn-monroe/regions/11/places/0/image.jpg
+        imageAlt: "Roxbury Falls, Connecticut"
+        imageFocus: center
+        imageCredit: "Roxbury Falls. Pedro Xing / CC0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Roxbury_Falls_073.JPG
         category: See
         description: >-
           This Revolutionary-era farmhouse was the country retreat Marilyn
@@ -573,6 +774,11 @@ regions:
         detail: Roxbury, Connecticut. Private; view from the road.
         status: Open
       - name: Canfield Corner Pharmacy
+        image: /images/stars/marilyn-monroe/regions/11/places/1/image.jpg
+        imageAlt: "Canfield Corner Pharmacy, Woodbury, Connecticut"
+        imageFocus: center
+        imageCredit: "John Phelan / CC BY 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Canfield_Corner_Pharmacy,_North_Woodbury_CT.jpg
         category: Do
         description: >-
           Over in Woodbury, this delightful old-time pharmacy and soda fountain
@@ -585,6 +791,11 @@ regions:
   - region: Florida
     places:
       - name: B Ocean Resort
+        image: /images/stars/marilyn-monroe/regions/12/places/0/image.jpg
+        imageAlt: "Fort Lauderdale beach, Florida"
+        imageFocus: center
+        imageCredit: "Fort Lauderdale beach. Daniel Dudek / CC BY 2.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Beach_at_Fort_Lauderdale.jpg
         category: Sleep
         description: >-
           Built in 1956 in the shape of an ocean liner, the old Yankee Clipper
@@ -595,6 +806,11 @@ regions:
         detail: Fort Lauderdale, Florida. Rooms from around $180 per night.
         status: Open
       - name: Fontainebleau Miami Beach
+        image: /images/stars/marilyn-monroe/regions/12/places/1/image.jpg
+        imageAlt: "Vintage postcard of the Fontainebleau, Miami Beach"
+        imageFocus: center
+        imageCredit: "Tichnor Brothers, Inc / Public domain"
+        imageSource: https://commons.wikimedia.org/wiki/File:Miami_Beach_-_Hotel_Fontainebleau_01.jpg
         category: Sleep
         description: >-
           Morris Lapidus's great curving white landmark hosted Marilyn during a
@@ -604,6 +820,11 @@ regions:
         detail: Miami Beach, Florida. Rooms from around $190 per night.
         status: Open
       - name: Joe's Stone Crab
+        image: /images/stars/marilyn-monroe/regions/12/places/2/image.jpg
+        imageAlt: "Joe's Stone Crab, Miami Beach"
+        imageFocus: center
+        imageCredit: "Cullen328 / CC BY-SA 3.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Joe%27s_Stone_Crab_2019.jpg
         category: Eat
         description: >-
           This South Beach institution counted Marilyn and Joe DiMaggio among
@@ -613,6 +834,11 @@ regions:
         detail: Miami Beach, Florida. Market price; mains from around $40.
         status: Open
       - name: Columbia Restaurant
+        image: /images/stars/marilyn-monroe/regions/12/places/3/image.jpg
+        imageAlt: "Columbia Restaurant, Ybor City, Tampa"
+        imageFocus: center
+        imageCredit: "Infrogmation of New Orleans / CC BY-SA 3.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:ColumbiaTampaAug20087th21st.jpg
         category: Eat
         description: >-
           Florida's oldest restaurant, deep in the atmospheric Ybor City
@@ -632,6 +858,11 @@ regions:
       London.
     places:
       - name: Englefield Green and Pinewood Studios
+        image: /images/stars/marilyn-monroe/regions/13/places/0/image.jpg
+        imageAlt: "Pinewood Studios, Buckinghamshire"
+        imageFocus: center
+        imageCredit: "Kurt Thomas Hunt / CC BY 2.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Pinewood_Studios_(3368241311).jpg
         category: Do
         description: >-
           Marilyn set up home in a private house in the leafy Surrey village of
@@ -644,6 +875,10 @@ regions:
           to the public.
         status: Open
       - name: The Savoy
+        image: /images/stars/marilyn-monroe/regions/13/places/1/image.jpg
+        imageAlt: "The entrance to The Savoy, London"
+        imageFocus: center
+        imageCredit: "Loco Steve / CC BY-SA 2.0"
         category: Sleep
         venueSlug: the-savoy-london
         description: >-
@@ -654,6 +889,11 @@ regions:
         detail: Strand, London. Rooms from around £500 per night.
         status: Open
       - name: Claridge's
+        image: /images/stars/marilyn-monroe/regions/13/places/2/image.jpg
+        imageAlt: "Claridge's hotel, Mayfair, London"
+        imageFocus: center
+        imageCredit: "Quintin Soloviev / CC BY 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Claridge%E2%80%99s_Hotel_(London).jpg
         category: Eat
         venueSlug: claridges
         description: >-
@@ -666,6 +906,11 @@ regions:
           non-residents.
         status: Open
       - name: Leicester Square and the Empire Cinema
+        image: /images/stars/marilyn-monroe/regions/13/places/3/image.jpg
+        imageAlt: "The Empire cinema, Leicester Square, London"
+        imageFocus: center
+        imageCredit: "Paul Gillett / CC BY-SA 2.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Empire_Cinema,_Leicester_Square_-_geograph.org.uk_-_3102729.jpg
         category: See
         description: >-
           It was at a royal film performance in Leicester Square that Marilyn
@@ -676,6 +921,11 @@ regions:
         detail: Leicester Square, London. Free to visit.
         status: Open
       - name: Floris
+        image: /images/stars/marilyn-monroe/regions/13/places/4/image.jpg
+        imageAlt: "Floris on Jermyn Street, London"
+        imageFocus: center
+        imageCredit: "currybet / CC BY-SA 2.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Floris_of_London.jpg
         category: Do
         description: >-
           This exquisite Jermyn Street perfumer, in business since 1730, made
@@ -685,6 +935,10 @@ regions:
         detail: Jermyn Street, St James's. Fragrances from around £75.
         status: Open
   - region: Canada
+    image: /images/stars/marilyn-monroe/regions/14/image.jpg
+    imageAlt: "Banff Avenue and Cascade Mountain, Alberta"
+    imageFit: whole
+    caption: "Banff Avenue and Cascade Mountain, Alberta. Photo: Wikimedia Commons / CC BY-SA 3.0"
     intro: >-
       Two of Marilyn's most cinematic location shoots took her north of the
       border, to the thundering falls of Ontario and the snow-capped peaks of
@@ -694,6 +948,11 @@ regions:
   - region: Niagara Falls, Ontario
     places:
       - name: Crowne Plaza Niagara Falls-Fallsview
+        image: /images/stars/marilyn-monroe/regions/15/places/0/image.jpg
+        imageAlt: "The Niagara Falls, Ontario skyline"
+        imageFocus: center
+        imageCredit: "Niagara Falls skyline. Sundar1 / CC BY-SA 3.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:SkylineNiagaraFalls.jpg
         category: Sleep
         description: >-
           The old General Brock Hotel was the local base for the 20th Century
@@ -704,6 +963,11 @@ regions:
         detail: Fallsview, Niagara Falls, Ontario. Rooms from around $180 CAD per night.
         status: Open
       - name: The Falls and Their Surroundings
+        image: /images/stars/marilyn-monroe/regions/15/places/1/image.jpg
+        imageAlt: "The Horseshoe Falls, Niagara Falls"
+        imageFocus: center
+        imageCredit: "Helen Filatova / CC BY 2.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Niagara-Falls-Horseshoe-Falls-view.jpg
         category: Do
         description: >-
           Marilyn did plenty of sightseeing between takes, and her outings make
@@ -716,6 +980,10 @@ regions:
   - region: Banff and Jasper, Alberta
     places:
       - name: Fairmont Banff Springs
+        image: /images/stars/marilyn-monroe/regions/16/places/0/image.jpg
+        imageAlt: "The Fairmont Banff Springs hotel in the Canadian Rockies"
+        imageFocus: center
+        imageCredit: "DXR / CC BY-SA 4.0"
         category: Sleep
         venueSlug: fairmont-banff-springs
         description: >-
@@ -729,6 +997,11 @@ regions:
         detail: Banff, Alberta. Rooms from around $400 CAD per night.
         status: Open
       - name: The Canadian Rockies
+        image: /images/stars/marilyn-monroe/regions/16/places/1/image.jpg
+        imageAlt: "Lake Louise in Banff National Park"
+        imageFocus: center
+        imageCredit: "Chensiyuan / CC BY-SA 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:1_lake_louise_pano_2019.jpg
         category: Do
         description: >-
           The film's astonishing backdrop is all still there for the taking:
@@ -739,6 +1012,11 @@ regions:
         detail: Banff and Jasper National Parks, Alberta. Park passes required.
         status: Open
       - name: Whyte Museum of the Canadian Rockies
+        image: /images/stars/marilyn-monroe/regions/16/places/2/image.jpg
+        imageAlt: "Whyte Museum of the Canadian Rockies, Banff"
+        imageFocus: center
+        imageCredit: "Whyte Museum of the Canadian Rockies / CC BY-SA 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Whyte_Museum,_Exterior_(1).jpg
         category: See
         description: >-
           Banff's own museum keeps photographs of the star taken while she was
@@ -754,6 +1032,11 @@ regions:
       fell for the country's warmth and colour.
     places:
       - name: Rosarito Beach Hotel
+        image: /images/stars/marilyn-monroe/regions/17/places/0/image.jpg
+        imageAlt: "Rosarito Beach Hotel, Baja California"
+        imageFocus: center
+        imageCredit: "tj scenes / CC BY 2.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Rosarito_Beach_Hotel.jpg
         category: Sleep
         description: >-
           A grand old Baja beach hotel that has drawn Hollywood since the
@@ -763,6 +1046,11 @@ regions:
         detail: Rosarito, Baja California. Rooms from around $105 per night.
         status: Open
       - name: El Taquito
+        image: /images/stars/marilyn-monroe/regions/17/places/1/image.jpg
+        imageAlt: "The cathedral on the Zócalo, Mexico City"
+        imageFocus: center
+        imageCredit: "The Zócalo, Mexico City. Jeff Kramer / CC BY 2.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Mexico_City_Zocalo_Cathedral.jpg
         category: Eat
         description: >-
           A long-running Mexico City restaurant said to have charmed Marilyn on
@@ -772,6 +1060,11 @@ regions:
         detail: Mexico City. Mains from around $15.
         status: Open
       - name: Teotihuacan, Cuernavaca and Taxco
+        image: /images/stars/marilyn-monroe/regions/17/places/2/image.jpg
+        imageAlt: "The Pyramid of the Sun, Teotihuacan"
+        imageFocus: center
+        imageCredit: "Daniel Case / CC BY-SA 3.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Pyramid_of_the_Sun,_Teotihuacan,_from_path_to_parking_lot.jpg
         category: Do
         description: >-
           On that final trip Marilyn played the tourist in earnest, climbing
@@ -784,6 +1077,11 @@ regions:
   - region: Jamaica
     places:
       - name: Jamaica Inn
+        image: /images/stars/marilyn-monroe/regions/18/places/0/image.jpg
+        imageAlt: "The coast at Ocho Rios, Jamaica"
+        imageFocus: center
+        imageCredit: "Ocho Rios. rokker / CC BY 3.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Ocho_Rios_-_panoramio.jpg
         category: Sleep
         description: >-
           In January 1957, Marilyn spent a fortnight's honeymoon in Jamaica
@@ -797,6 +1095,10 @@ regions:
   - region: Rio de Janeiro
     places:
       - name: Copacabana Palace
+        image: /images/stars/marilyn-monroe/regions/19/places/0/image.jpg
+        imageAlt: "The reception hall of the Copacabana Palace, Rio de Janeiro"
+        imageFocus: center
+        imageCredit: "Wilfredor / CC0"
         category: Sleep
         venueSlug: copacabana-palace
         description: >-
@@ -815,6 +1117,11 @@ regions:
       since several of the hotels survive.
     places:
       - name: Imperial Hotel
+        image: /images/stars/marilyn-monroe/regions/20/places/0/image.jpg
+        imageAlt: "Imperial Hotel, Tokyo"
+        imageFocus: center
+        imageCredit: "Kakidai / CC BY-SA 3.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Imperial_Hotel_Tokyo.JPG
         category: Sleep
         description: >-
           The newlyweds checked in here in February 1954 and were mobbed by
@@ -825,6 +1132,11 @@ regions:
         detail: Hibiya, Tokyo. Rooms from around ¥30,000 per night.
         status: Open
       - name: Kawana Hotel
+        image: /images/stars/marilyn-monroe/regions/20/places/1/image.jpg
+        imageAlt: "The Kawana Hotel, Japan"
+        imageFocus: center
+        imageCredit: "William Cho / CC BY-SA 2.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Kawana_Hotel_%26_Golf,_Japan_1st_Golf_Resort_(4120766716).jpg
         category: Sleep
         description: >-
           Craving a break from the press, Marilyn and Joe slipped off for two
@@ -835,6 +1147,11 @@ regions:
         detail: Ito, Shizuoka. Rooms from around ¥30,000 per night.
         status: Open
       - name: Oriental Hotel
+        image: /images/stars/marilyn-monroe/regions/20/places/2/image.jpg
+        imageAlt: "The waterfront at Meriken Park, Kobe"
+        imageFocus: center
+        imageCredit: "Kobe waterfront. KishujiRapid / CC BY-SA 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Kobe_Meriken_Park_Oriental_Hotel_20201114.jpg
         category: Sleep
         description: >-
           Marilyn also spent part of the Japanese trip at Kobe's historic
@@ -843,6 +1160,11 @@ regions:
         detail: Kobe, Japan. Rooms from around ¥25,000 per night.
         status: Open
       - name: Royal Nakasu Honten
+        image: /images/stars/marilyn-monroe/regions/20/places/3/image.jpg
+        imageAlt: "Nakasu by night, Fukuoka"
+        imageFocus: center
+        imageCredit: "Nakasu, Fukuoka. Yoshikazu TAKADA / CC BY 2.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Nakasu_(20141188736).jpg
         category: Eat
         description: >-
           While Joe ran his baseball clinics, the couple spent several days in
@@ -854,6 +1176,11 @@ regions:
   - region: South Korea
     places:
       - name: A Wartime Detour
+        image: /images/stars/marilyn-monroe/regions/21/places/0/image.jpg
+        imageAlt: "A street of traditional hanok houses in Bukchon, Seoul"
+        imageFocus: center
+        imageCredit: "Bukchon, Seoul. Basile Morin / CC BY-SA 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Bukchon-ro_11-gil_street_with_hanok_houses_in_Bukchon_Hanok_Village_Seoul.jpg
         category: See
         description: >-
           Marilyn famously cut her Japanese honeymoon short to fly to Korea and

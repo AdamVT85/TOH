@@ -84,6 +84,11 @@ regions:
     imageFocus: center
     places:
       - name: Patsy's
+        image: /images/stars/frank-sinatra/regions/0/places/0/image.jpg
+        imageAlt: "Patsy's on West 56th Street, New York"
+        imageFocus: center
+        imageCredit: "Ajay Suresh / CC BY 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Patsy%27s_(55284021170).jpg
         category: Eat
         description: >
           The Italian restaurant on West 56th Street has been in the same family
@@ -104,6 +109,11 @@ regions:
         detail: West 52nd Street, New York. Successor to Sinatra's Jilly's.
         status: Relocated
       - name: P.J. Clarke's
+        image: /images/stars/frank-sinatra/regions/0/places/2/image.jpg
+        imageAlt: "P.J. Clarke's on Third Avenue, New York"
+        imageFocus: center
+        imageCredit: "Kenneth C. Zirkel / CC BY-SA 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:PJ_Clarke%27s,_915_Third_Avenue,_at_55th_Street_NYC.jpg
         category: Drink
         description: >
           Virtually unchanged since it opened in 1884. Sinatra's table was
@@ -113,6 +123,11 @@ regions:
         detail: Third Avenue, New York.
         status: Open
       - name: Birdland
+        image: /images/stars/frank-sinatra/regions/0/places/3/image.jpg
+        imageAlt: "Birdland Jazz Club, New York"
+        imageFocus: center
+        imageCredit: "Ajay Suresh / CC BY 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Birdland_Jazz_Club_(55283714363).jpg
         category: Drink
         description: >
           The Harlem jazz bar on West 44th Street was a favourite of Frank's,
@@ -131,6 +146,11 @@ regions:
         detail: West 52nd Street, New York. Closed 2020.
         status: Closed
       - name: Waldorf Astoria
+        image: /images/stars/frank-sinatra/regions/0/places/5/image.jpg
+        imageAlt: "Waldorf Astoria New York"
+        imageFocus: center
+        imageCredit: "Epicgenius / CC BY-SA 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Waldorf_Astoria_New_York_Nov_2025_08.jpg
         category: Sleep
         description: >
           Sinatra stayed in Cole Porter's favourite suite at the Waldorf
@@ -139,6 +159,11 @@ regions:
         detail: Park Avenue, New York. Rooms from around $300/night.
         status: Open
       - name: Hoboken Walking Tour
+        image: /images/stars/frank-sinatra/regions/0/places/6/image.jpg
+        imageAlt: "Sinatra Park on the Hoboken waterfront"
+        imageFocus: center
+        imageCredit: "Sinatra Park, Hoboken. Nightscream / CC BY 3.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:7.4.10SinatraParkByLuigiNovi18.jpg
         category: Do
         description: >
           The Hoboken Historical Museum has created a self-guided walking tour
@@ -157,6 +182,11 @@ regions:
     imageFocus: center
     places:
       - name: The 500 Club
+        image: /images/stars/frank-sinatra/regions/1/places/0/image.jpg
+        imageAlt: "The Atlantic City beach and boardwalk"
+        imageFocus: center
+        imageCredit: "Atlantic City boardwalk. Wikimedia Commons / CC0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Beaches_and_boardwalk_on_the_New_Jersey_shore_in_Atlantic_City,_New_Jersey.tif
         category: See
         description: >
           Known to regulars as "the Five," this was where Sinatra performed when
@@ -171,6 +201,11 @@ regions:
           1973.
         status: Demolished
       - name: The Claridge
+        image: /images/stars/frank-sinatra/regions/1/places/1/image.jpg
+        imageAlt: "The Claridge, Atlantic City, in the 1980s"
+        imageFocus: center
+        imageCredit: "John Margolies / Public domain"
+        imageSource: https://commons.wikimedia.org/wiki/File:Claridge_%26_Sands_Casinos,_Atlantic_City,_New_Jersey_LCCN2017710970.tif
         category: Sleep
         description: >
           The Rat Pack performed regularly here, and a two-week party Sinatra
@@ -190,6 +225,11 @@ regions:
     imageFocus: center
     places:
       - name: Green Mill
+        image: /images/stars/frank-sinatra/regions/2/places/0/image.jpg
+        imageAlt: "The Green Mill Cocktail Lounge, Chicago"
+        imageFocus: center
+        imageCredit: "Kenneth C. Zirkel / CC BY-SA 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Green_Mill_Cocktail_Lounge_exterior.jpg
         category: Drink
         description: >
           Sinatra's favourite bar, an Art Deco jazz club on North Broadway in
@@ -203,6 +243,11 @@ regions:
           1:11am on weeknights.
         status: Open
       - name: Gene & Georgetti
+        image: /images/stars/frank-sinatra/regions/2/places/1/image.jpg
+        imageAlt: "Franklin Street, Chicago"
+        imageFocus: center
+        imageCredit: "Franklin Street. Ken Lund / CC BY-SA 2.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Franklin_Street,_Chicago_Loop,_Chicago,_Illinois_(9179399337).jpg
         category: Eat
         description: >
           Sinatra's favourite restaurant, an Italian steakhouse founded in 1941
@@ -227,6 +272,11 @@ regions:
     imageFocus: center
     places:
       - name: The Sands
+        image: /images/stars/frank-sinatra/regions/3/places/0/image.jpg
+        imageAlt: "The Sands Hotel and Casino, Las Vegas, in 1959"
+        imageFocus: center
+        imageCredit: "Desert Supply Company, Las Vegas / Public domain"
+        imageSource: https://commons.wikimedia.org/wiki/File:The_Sands_Hotel_and_Casino_in_1959.jpg
         category: See
         description: >
           Sinatra's legendary Vegas career started here, where he and the Rat
@@ -267,6 +317,11 @@ regions:
         detail: Convention Center Drive, Las Vegas.
         status: Open
       - name: Atomic Liquors
+        image: /images/stars/frank-sinatra/regions/3/places/4/image.jpg
+        imageAlt: "The neon sign at Atomic Liquors, Las Vegas"
+        imageFocus: center
+        imageCredit: "Missvain / CC BY 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Atomic_Liquors_-_Dec_2019_-_Sarah_Stierch.jpg
         category: Drink
         description: >
           An off-Strip dive bar on Fremont Street that Sinatra frequented
@@ -276,6 +331,11 @@ regions:
         detail: Fremont Street, Las Vegas. No dress code.
         status: Open
       - name: Caesars Palace
+        image: /images/stars/frank-sinatra/regions/3/places/5/image.jpg
+        imageAlt: "Caesars Palace and its fountains, Las Vegas"
+        imageFocus: center
+        imageCredit: "Christian David / CC BY-SA 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Caesars_Palace_and_fountains,_Las_Vegas_-_April_2026.jpg
         category: Sleep
         description: >
           Where Sinatra headlined at the Circus Maximus throughout the 1970s and
@@ -296,6 +356,11 @@ regions:
     imageFocus: center
     places:
       - name: Musso & Frank
+        image: /images/stars/frank-sinatra/regions/4/places/0/image.jpg
+        imageAlt: "Musso & Frank Grill, Hollywood"
+        imageFocus: center
+        imageCredit: "Gary Minnaert / Public domain"
+        imageSource: https://commons.wikimedia.org/wiki/File:Musso%26Franks_03.jpg
         category: Eat
         description: >
           Everyone who is anyone in Hollywood has eaten at Musso & Frank, and
@@ -309,6 +374,11 @@ regions:
           to Sunday.
         status: Open
       - name: La Dolce Vita
+        image: /images/stars/frank-sinatra/regions/4/places/1/image.jpg
+        imageAlt: "Santa Monica Boulevard, Beverly Hills"
+        imageFocus: center
+        imageCredit: "Santa Monica Boulevard. Alexis Doine / CC0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Santa_Monica_Boulevard_in_Berverly_Hills_(California).JPG
         category: Eat
         description: >
           Sinatra didn't just eat here, he funded the restaurant. You can still
@@ -318,6 +388,11 @@ regions:
         detail: Beverly Hills. Open Tuesday to Sunday for dinner.
         status: Open
       - name: Formosa Cafe
+        image: /images/stars/frank-sinatra/regions/4/places/2/image.jpg
+        imageAlt: "The Formosa Cafe, West Hollywood"
+        imageFocus: center
+        imageCredit: "Benoît Prieur / CC0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Formosa_Cafe,_West_Hollywood_July_2023.jpg
         category: Drink
         description: >
           Frank was a regular here, often seen drinking his troubles away during
@@ -329,6 +404,10 @@ regions:
         detail: Santa Monica Boulevard, Los Angeles. Open daily from noon.
         status: Open
       - name: Beverly Hills Hotel
+        image: /images/stars/frank-sinatra/regions/4/places/3/image.jpg
+        imageAlt: "The palm-lined entrance to The Beverly Hills Hotel"
+        imageFocus: center
+        imageCredit: "Alan Light / CC BY 2.0"
         category: Sleep
         venueSlug: beverly-hills-hotel
         description: >
@@ -339,6 +418,11 @@ regions:
         detail: Beverly Hills. Rooms from around $700/night; the suite costs more.
         status: Open
       - name: Sunset Tower Hotel
+        image: /images/stars/frank-sinatra/regions/4/places/4/image.jpg
+        imageAlt: "Sunset Tower, West Hollywood"
+        imageFocus: center
+        imageCredit: "MikeJiroch / CC BY-SA 3.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Sunset_Tower,_8358_Sunset_Blvd._West_Hollywood_2383.jpg
         category: Sleep
         description: >
           During his early years in LA, Sinatra lived here alongside other
@@ -348,6 +432,11 @@ regions:
         detail: West Hollywood. Rooms from around $400/night.
         status: Open
       - name: Grammy Museum
+        image: /images/stars/frank-sinatra/regions/4/places/5/image.jpg
+        imageAlt: "The Grammy Museum, Los Angeles"
+        imageFocus: center
+        imageCredit: "Benoît Prieur / CC0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Grammy_Museum,_July_2022_(2).JPG
         category: Do
         description: >
           Visit the Sinatra: An American Icon exhibition downtown, which
@@ -368,6 +457,11 @@ regions:
     imageFocus: center
     places:
       - name: Twin Palms
+        image: /images/stars/frank-sinatra/regions/5/places/0/image.jpg
+        imageAlt: "The pool at Frank Sinatra's Twin Palms, Palm Springs"
+        imageFocus: center
+        imageCredit: "Carol M. Highsmith / Public domain"
+        imageSource: https://commons.wikimedia.org/wiki/File:Frank_Sinatra%27s_Twin_Palms_Estate,_a_spectacular_example_of_mid-century_architecture_in_the_heart_of_Palm_Springs,_California_LCCN2013635061.tif
         category: Do
         venueSlug: sinatras-twin-palms
         description: >
@@ -380,6 +474,11 @@ regions:
         detail: Movie Colony, Palm Springs. Rental from around $2,600/night.
         status: Open
       - name: Melvyn's at the Ingleside Inn
+        image: /images/stars/frank-sinatra/regions/5/places/1/image.jpg
+        imageAlt: "The Ingleside Inn, Palm Springs"
+        imageFocus: center
+        imageCredit: "Visitor7 / CC BY-SA 3.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Ingleside_Inn_06.jpg
         category: Eat
         description: >
           One of the top places to dine in Palm Springs. Sinatra held his
@@ -399,6 +498,11 @@ regions:
         detail: Palm Springs.
         status: Open
       - name: The Purple Room at Club Trinidad
+        image: /images/stars/frank-sinatra/regions/5/places/3/image.jpg
+        imageAlt: "A mid-century modern home in Palm Springs"
+        imageFocus: center
+        imageCredit: "Mid-century Palm Springs. Carol M. Highsmith / Public domain"
+        imageSource: https://commons.wikimedia.org/wiki/File:Mid-century_modern_home_built_by_the_Alexander_Construction_Company,_Palm_Springs,_California_LCCN2010630225.tif
         category: See
         description: >
           Built in 1960, this is where Sinatra proposed to his fourth and final
@@ -414,6 +518,11 @@ regions:
     imageFocus: center
     places:
       - name: Cal-Neva Lodge
+        image: /images/stars/frank-sinatra/regions/6/places/0/image.jpg
+        imageAlt: "Vintage view of the Cal-Neva Lodge, Lake Tahoe"
+        imageFocus: center
+        imageCredit: "Sierra News Company postcard / Public domain"
+        imageSource: https://commons.wikimedia.org/wiki/File:Cal_Neva_Lodge.jpg
         category: See
         description: >
           Sinatra's lodge at Crystal Bay straddled the California–Nevada state
@@ -432,6 +541,11 @@ regions:
     imageFocus: center
     places:
       - name: Fontainebleau Hotel
+        image: /images/stars/frank-sinatra/regions/7/places/0/image.jpg
+        imageAlt: "Vintage postcard of the Fontainebleau, Miami Beach"
+        imageFocus: center
+        imageCredit: "Tichnor Brothers, Inc / Public domain"
+        imageSource: https://commons.wikimedia.org/wiki/File:Miami_Beach_-_Hotel_Fontainebleau_01.jpg
         category: Sleep
         description: >
           The Rat Pack performed here regularly, and Sinatra shot three movies
@@ -446,6 +560,11 @@ regions:
           season.
         status: Open
       - name: Cardozo Hotel
+        image: /images/stars/frank-sinatra/regions/7/places/1/image.jpg
+        imageAlt: "The Cardozo Hotel, Miami Beach"
+        imageFocus: center
+        imageCredit: "P. Hughes / CC BY-SA 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Miami_Beach_-_Cardozo.jpg
         category: Sleep
         description: >
           An Art Deco gem on Ocean Drive that featured in A Hole in the Head
@@ -462,6 +581,11 @@ regions:
     imageFocus: center
     places:
       - name: The Royal Hawaiian Hotel
+        image: /images/stars/frank-sinatra/regions/8/places/0/image.jpg
+        imageAlt: "The Royal Hawaiian, Waikiki"
+        imageFocus: center
+        imageCredit: "Frank Schulenburg / CC BY-SA 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:The_Royal_Hawaiian_(2024)-L1004750.jpg
         category: Sleep
         description: >
           A grand dame pink palace on Waikiki Beach that has been attracting
@@ -471,6 +595,11 @@ regions:
         detail: Waikiki Beach, Honolulu. Rooms from around $400/night.
         status: Open
       - name: The Kahala Hotel
+        image: /images/stars/frank-sinatra/regions/8/places/1/image.jpg
+        imageAlt: "The lagoon at the Kahala Hotel, Honolulu"
+        imageFocus: center
+        imageCredit: "Images Alight / CC BY 2.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Kahala_Hotel_Lagoon.jpg
         category: Sleep
         description: >
           Sinatra was also known to stay at this elegant, quieter and more
@@ -487,6 +616,11 @@ regions:
     imageFocus: center
     places:
       - name: Altos de Chavon Amphitheatre
+        image: /images/stars/frank-sinatra/regions/9/places/0/image.jpg
+        imageAlt: "The amphitheatre at Altos de Chavón, Dominican Republic"
+        imageFocus: center
+        imageCredit: "Compro / Public domain"
+        imageSource: https://commons.wikimedia.org/wiki/File:Altos_de_Chavon_Amphitheater.JPG
         category: See
         description: >
           The centrepiece is a 5,000-seat Greek-style open-air amphitheatre,
@@ -506,6 +640,10 @@ regions:
     imageFocus: center
     places:
       - name: Hotel Nacional de Cuba
+        image: /images/stars/frank-sinatra/regions/10/places/0/image.jpg
+        imageAlt: "The Hotel Nacional de Cuba, Havana, in the 1950s"
+        imageFocus: center
+        imageCredit: "H. S. Crocker Co. / Public domain"
         category: Sleep
         venueSlug: hotel-nacional-de-cuba
         description: >
@@ -528,6 +666,11 @@ regions:
     imageFocus: center
     places:
       - name: Tour d'Argent
+        image: /images/stars/frank-sinatra/regions/11/places/0/image.jpg
+        imageAlt: "La Tour d'Argent, Paris"
+        imageFocus: center
+        imageCredit: "Tangopaso / Public domain"
+        imageSource: https://commons.wikimedia.org/wiki/File:Tour_d%27Argent_restaurant_seen_from_Seine_River.jpg
         category: Eat
         description: >
           Sinatra enjoyed several romantic dates with Ava Gardner at this
@@ -540,6 +683,11 @@ regions:
         detail: Quai de la Tournelle, Paris.
         status: Open
       - name: Hôtel de Paris
+        image: /images/stars/frank-sinatra/regions/11/places/1/image.jpg
+        imageAlt: "Hôtel de Paris Monte-Carlo"
+        imageFocus: center
+        imageCredit: "Arnaud 25 / CC BY-SA 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:H%C3%B4tel_de_Paris_Monte-Carlo_001.jpg
         category: Sleep
         venueSlug: hotel-de-paris-monte-carlo
         description: >
@@ -559,6 +707,11 @@ regions:
     imageFocus: center
     places:
       - name: Hotel Pez Espada
+        image: /images/stars/frank-sinatra/regions/12/places/0/image.jpg
+        imageAlt: "Hotel Pez Espada, Torremolinos"
+        imageFocus: center
+        imageCredit: "Tyk / CC BY-SA 3.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Pez_Espada_south_elevation.jpg
         category: Sleep
         description: >
           The hotel that set off the tourism explosion on the Costa del Sol in
@@ -572,6 +725,11 @@ regions:
           Sinatra hotel in this entire guide.
         status: Open
       - name: InterContinental Madrid
+        image: /images/stars/frank-sinatra/regions/12/places/1/image.jpg
+        imageAlt: "Hotel InterContinental Madrid"
+        imageFocus: center
+        imageCredit: "Zarateman / CC0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Madrid_-_Hotel_InterContinental_1.jpg
         category: Sleep
         description: >
           Formerly the Castellana Hilton, where Sinatra took up residence in
@@ -581,6 +739,11 @@ regions:
         detail: Paseo de la Castellana, Madrid. Rooms from around €200/night.
         status: Open
       - name: Chicote Cocktail Bar
+        image: /images/stars/frank-sinatra/regions/12/places/2/image.jpg
+        imageAlt: "Museo Chicote on Gran Vía, Madrid"
+        imageFocus: center
+        imageCredit: "Zarateman / CC0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Madrid_-_Museo_Chicote_(Gran_V%C3%ADa_12).jpg
         category: Drink
         description: >
           One of Ava Gardner's favourite drinking places in Madrid, and she
@@ -590,6 +753,10 @@ regions:
         detail: Gran Via, Madrid. Cocktails from around €12.
         status: Open
       - name: Hotel Diana
+        image: /images/stars/frank-sinatra/regions/12/places/3/image.jpg
+        imageAlt: "Hotel Diana on the beachfront at Tossa de Mar"
+        imageFocus: center
+        imageCredit: "Karsten Ratzke / CC0"
         category: Sleep
         venueSlug: hotel-diana-tossa-de-mar
         description: >
@@ -606,6 +773,10 @@ regions:
     imageFocus: center
     places:
       - name: The Savoy
+        image: /images/stars/frank-sinatra/regions/13/places/0/image.jpg
+        imageAlt: "The entrance to The Savoy, London"
+        imageFocus: center
+        imageCredit: "Loco Steve / CC BY-SA 2.0"
         category: Sleep
         venueSlug: the-savoy-london
         description: >
@@ -620,6 +791,11 @@ regions:
           American Bar is considerably cheaper.
         status: Open
       - name: Annabel's
+        image: /images/stars/frank-sinatra/regions/13/places/1/image.jpg
+        imageAlt: "The entrance to Annabel's, Berkeley Square, London"
+        imageFocus: center
+        imageCredit: "No Swan So Fine / CC BY-SA 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Entrance_to_Annabel%27s.jpg
         category: Drink
         description: >
           Sinatra often lunched with Roger Moore at this exclusive club in
@@ -637,6 +813,11 @@ regions:
     imageFocus: center
     places:
       - name: Villa d'Este
+        image: /images/stars/frank-sinatra/regions/14/places/0/image.jpg
+        imageAlt: "Villa d'Este on Lake Como"
+        imageFocus: center
+        imageCredit: "Ikreis / CC BY 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Villa_d%27Este_Aerial_Photo.jpg
         category: Sleep
         description: >
           A 16th-century cardinal's residence turned luxury hotel on the shores
@@ -650,6 +831,10 @@ regions:
           Verandah.
         status: Open
       - name: Hotel Splendido
+        image: /images/stars/frank-sinatra/regions/14/places/1/image.jpg
+        imageAlt: "Hotel Splendido on the hillside above Portofino"
+        imageFocus: center
+        imageCredit: "Quintin Soloviev / CC BY 4.0"
         category: Sleep
         venueSlug: hotel-splendido
         description: >
@@ -669,6 +854,11 @@ regions:
     imageFocus: center
     places:
       - name: Mena House Hotel
+        image: /images/stars/frank-sinatra/regions/15/places/0/image.jpg
+        imageAlt: "The Mena House hotel and the Pyramids, Egypt"
+        imageFocus: center
+        imageCredit: "Paul Mannix / CC BY 2.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:The_Oberoi_-_Mena_House,_Egypt.jpg
         category: Sleep
         description: >
           Now a Marriott property, it retains its historic grandeur, with many
@@ -687,6 +877,10 @@ regions:
     imageFocus: center
     places:
       - name: Mount Kenya Safari Club
+        image: /images/stars/frank-sinatra/regions/16/places/0/image.jpg
+        imageAlt: "The Mount Kenya Safari Club and its gardens"
+        imageFocus: center
+        imageCredit: "John Hickey-Fry / CC BY 2.0"
         category: Sleep
         venueSlug: mount-kenya-safari-club
         description: >
@@ -707,6 +901,11 @@ regions:
     imageFocus: center
     places:
       - name: Festival Hall
+        image: /images/stars/frank-sinatra/regions/17/places/0/image.jpg
+        imageAlt: "The Yarra River and Melbourne skyline"
+        imageFocus: center
+        imageCredit: "Melbourne. Donaldytong / CC BY-SA 3.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Melbourne_Yarra_River.jpg
         category: See
         description: >
           Sinatra arrived in Melbourne in July 1974 and, irritated by reporters,
