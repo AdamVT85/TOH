@@ -213,9 +213,10 @@ const sections = props.sections || [];
         <div class="bg-[#1a2b4c] py-16 px-6 md:px-12 border-t-[8px] border-double border-[#d4b872]">
           <div class="max-w-5xl mx-auto">
             <h2 class="font-anton text-3xl md:text-4xl text-[#d4b872] uppercase tracking-widest text-center mb-12">Live Like {props.name.split(' ')[0]}</h2>
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-x-10 gap-y-8">
+            {/* Long lists flow down two columns, so a short entry never leaves a gap beside a tall one */}
+            <div class={props.lifestyle.length > 6 ? 'md:columns-2 gap-x-10 -mb-8' : 'grid grid-cols-1 md:grid-cols-2 gap-x-10 gap-y-8'}>
               {props.lifestyle.map((item) => (
-                <div class="border-l-4 border-[#c13a3a] pl-5">
+                <div class:list={['border-l-4 border-[#c13a3a] pl-5', props.lifestyle!.length > 6 && 'break-inside-avoid mb-8']}>
                   {item.label && <h3 class="font-oswald text-xl text-[#fceeb5] uppercase tracking-wider mb-2">{item.label}</h3>}
                   <RichText content={item.text} class="font-sans text-sm text-[#d8c5a5] leading-relaxed [&_p]:mb-3" />
                 </div>
