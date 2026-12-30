@@ -137,6 +137,13 @@ export default config({
               label: 'Amazon Button Text (optional)',
               description: 'e.g. "Find To Catch a Thief on Amazon"',
             }),
+            moreAmazonLinks: fields.array(
+              fields.object({
+                url: fields.url({ label: 'Amazon Link', description: 'Including tag=traveloldholl-21' }),
+                label: fields.text({ label: 'Button Text' }),
+              }),
+              { label: 'More Amazon Links (optional)', itemLabel: (props) => props.fields.label.value || 'Link' }
+            ),
           }),
           {
             label: 'Article Sections',

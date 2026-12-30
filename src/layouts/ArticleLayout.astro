@@ -21,6 +21,7 @@ interface Section {
   callout?: RichValue;
   amazonUrl?: string | null;
   amazonLabel?: string;
+  moreAmazonLinks?: readonly { url?: string | null; label?: string }[];
 }
 
 interface Props {
@@ -169,13 +170,15 @@ const frames = await Promise.all((sections || []).map((section) => frameStyle(se
               )}
 
               {section.amazonUrl && (
-                <p class="mt-6">
+                <div class="mt-6 flex flex-wrap gap-4">
                   {/* Links straight to Amazon, never through /go: Amazon does not pay on redirected clicks. */}
-                  <a href={section.amazonUrl} target="_blank" rel="sponsored nofollow noopener" class="inline-flex items-center gap-3 bg-[#1a2b4c] text-[#fceeb5] font-oswald text-sm uppercase tracking-widest px-5 py-3 border-2 border-[#d4b872] shadow-[4px_4px_0px_#8b5a2b] hover:bg-[#c13a3a] transition-colors no-underline">
-                    <span class="text-[10px] leading-none border border-[#d4b872] px-1.5 py-0.5">Ad</span>
-                    <span>{section.amazonLabel || 'Find it on Amazon'} <span aria-hidden="true">&rarr;</span></span>
-                  </a>
-                </p>
+                  {[{ url: section.amazonUrl, label: section.amazonLabel }, ...(section.moreAmazonLinks || [])].filter((link) => link.url).map((link) => (
+                    <a href={link.url} target="_blank" rel="sponsored nofollow noopener" class="inline-flex items-center gap-3 bg-[#1a2b4c] text-[#fceeb5] font-oswald text-sm uppercase tracking-widest px-5 py-3 border-2 border-[#d4b872] shadow-[4px_4px_0px_#8b5a2b] hover:bg-[#c13a3a] transition-colors no-underline">
+                      <span class="text-[10px] leading-none border border-[#d4b872] px-1.5 py-0.5">Ad</span>
+                      <span>{link.label || 'Find it on Amazon'} <span aria-hidden="true">&rarr;</span></span>
+                    </a>
+                  ))}
+                </div>
               )}
             </div>
           ))}
