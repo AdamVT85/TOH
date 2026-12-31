@@ -37,8 +37,7 @@ sections:
       Here are 26 hotels with genuine old Hollywood pedigree, still taking reservations, still serving martinis, and still trading on the kind of glamour that no amount of boutique minimalism can replicate.
     callout: >-
       On a budget? Not every old Hollywood hotel costs a month's salary. The
-      Hotel Diana in Tossa de Mar, where Sinatra visited Ava Gardner on the set
-      of Pandora, starts from around €100 per night. The Millennium Biltmore in
+      Millennium Biltmore in
       downtown LA, where the early Oscars were held, is around $180. The Culver
       Hotel, where the Wizard of Oz Munchkins ran amok, is around $200. And the
       Hollywood Roosevelt, site of the first Academy Awards, starts from around
@@ -128,18 +127,17 @@ sections:
       Old Hollywood heritage: Taylor and Burton's favourite London hotel. Dietrich's wartime residence.
 
       Plan your getaway: Open year-round. Rooms from around £700 per night. 53 Park Lane, Mayfair, London W1.
-  - heading: 8. Hotel Diana, Tossa de Mar
-    venueSlug: hotel-diana-tossa-de-mar
+  - heading: 8. Hostal de La Gavina, S'Agaró
     copy: |-
-      This family-run modernist boutique on the Costa Brava is as different from the Dorchester as a hotel can be, and that is entirely the point. Built by a disciple of Gaudi over a century ago, the Diana sits directly on the beach in the medieval town where Ava Gardner filmed Pandora and the Flying Dutchman in 1950. Frank Sinatra flew in to visit her on set, and the two stayed here together during one of the more tempestuous chapters of their relationship. The beachfront restaurant, La Terraza del Diana, has sea views that haven't changed since Gardner and James Mason were filming on the beach below.
+      The grande dame of the Costa Brava opened in 1932, and in 1950 it found itself with a front row seat for one of the great Hollywood love triangles. Ava Gardner and the cast of Pandora and the Flying Dutchman stayed here while filming down the coast in Tossa de Mar, and Ava began a fling with her co-star, the bullfighter Mario Cabré. Frank Sinatra got wind of it and flew in from America, reportedly with an emerald necklace, and their row in the hotel bar made headlines around the world.
 
-      Ranked number one in Tossa de Mar on Tripadvisor, with sea-view rooms, balconies, and direct beach access. It is the kind of place where you half expect Ava to walk through the door in a white sundress and ruin everyone's afternoon.
+      Tempers have cooled since, and it remains one of the grandest hotels on this stretch of coast. It is the kind of place where you half expect Ava to walk through the door in a white sundress and ruin everyone's afternoon.
     callout: |-
-      Who stayed here: Gardner, Sinatra, James Mason.
+      Who stayed here: Gardner, and the cast of Pandora and the Flying Dutchman.
 
-      Old Hollywood heritage: The hotel where Sinatra came to visit Gardner during the Pandora shoot.
+      Old Hollywood heritage: The hotel bar where Sinatra and Gardner had their headline-making row in 1950.
 
-      Plan your getaway: Seasonal (typically April to October). Rooms from around €100 per night. Plaza de Espana 6, Tossa de Mar, Costa Brava.
+      Plan your getaway: Seasonal (April to October). Rooms from around €350 per night. Plaça del Roserar, S'Agaró, Costa Brava.
   - heading: 9. Copacabana Palace, Rio de Janeiro
     venueSlug: copacabana-palace
     copy: |-
@@ -377,7 +375,6 @@ relatedVenues:
   - hollywood-roosevelt
   - carlton-cannes
   - the-dorchester
-  - hotel-diana-tossa-de-mar
   - copacabana-palace
   - westin-excelsior-rome
   - ashford-castle
