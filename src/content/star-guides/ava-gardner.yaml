@@ -665,7 +665,7 @@ regions:
           flea markets.
         detail: Madrid. Held every Sunday morning.
         status: Open
-  - region: Tossa de Mar
+  - region: Tossa de Mar & S'Agaró
     intro: >
       Tossa de Mar on the Costa Brava is where Ava fell in love with Spain. She
       stayed here in 1950 while filming the hauntingly romantic Pandora and the
@@ -674,34 +674,54 @@ regions:
       do that's Ava-related in this delightful little town.
     imageFocus: center
     places:
-      - name: Hotel Diana
+      - name: Hostal de La Gavina
         image: /images/stars/ava-gardner/regions/9/places/0/image.jpg
+        imageAlt: "Hostal de La Gavina in S'Agaró, with a vintage sports car parked outside"
+        imageFocus: center
+        imageCredit: "Beatriz Vidal / CC BY-SA 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Hostal_de_la_Gavina_en_S%27Agar%C3%B3.JPG
+        category: Sleep
+        description: >
+          The grand hotel up the coast in S'Agaró where the cast of Pandora
+          stayed, and where Ava's fling with her co-star, the bullfighter Mario
+          Cabré, caught up with her. Frank Sinatra flew in from America in May
+          1950, reportedly with an emerald necklace, and their row in the hotel
+          bar made headlines around the world. Open since 1932, and still one of
+          the grandest hotels on the Costa Brava.
+        detail: >-
+          Plaça del Roserar, S'Agaró. Rooms from around €350 per night.
+          Seasonal, open April to October.
+        status: Open
+      - name: Hotel Diana
+        image: /images/stars/ava-gardner/regions/9/places/1/image.jpg
         imageAlt: "Hotel Diana on the beachfront at Tossa de Mar"
         imageFocus: center
         imageCredit: "Karsten Ratzke / CC0"
         category: Sleep
         venueSlug: hotel-diana-tossa-de-mar
         description: >
-          Where Sinatra came to visit Ava on set and the two stayed together. It
-          is still a delightfully romantic boutique hotel right on the beach.
-          Built by a disciple of Gaudi, with sea-view rooms, a beachfront
-          restaurant and direct beach access.
+          The best place to stay in Tossa itself. This modernist mansion on the
+          beach was still a private house when Ava was filming here, and only
+          became a hotel in 1958. It's now a delightfully romantic boutique
+          hotel with sea-view rooms, a beachfront restaurant, and direct beach
+          access.
         detail: Plaza de Espana, Tossa de Mar. Rooms from around €100 per night.
         status: Open
       - name: Ava Gardner Statue
-        image: /images/stars/ava-gardner/regions/9/places/1/image.jpg
+        image: /images/stars/ava-gardner/regions/9/places/2/image.jpg
         imageAlt: "The bronze statue of Ava Gardner overlooking Tossa de Mar"
         imageFocus: center
         imageCredit: "Alberto-g-rovi / CC BY 3.0"
         imageSource: https://commons.wikimedia.org/wiki/File:Escultura_de_Ava_Gardner-Tossa_de_Mar.JPG
         category: See
         description: >
-          Don't miss the Ava Gardner statue in the main square, and remember to
+          Don't miss the statue of Ava as Pandora, looking out over the rooftops
+          from the hill above town, and remember to
           ask the local baker for a "besos de Ava Gardner" (Ava Gardner's
           kisses) to nibble on. The medieval walled town (Vila Vella) that
           crowns the headland above the beach is still there, still gorgeous,
           and still recognisable from the film.
-        detail: Main square, Tossa de Mar.
+        detail: Vila Vella (old town), Tossa de Mar.
         status: Open
   - region: Seville, Malaga & Mallorca
     intro: >

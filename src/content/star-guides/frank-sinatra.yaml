@@ -766,18 +766,40 @@ regions:
           cocktail bars in the city, barely changed since the 1930s.
         detail: Gran Via, Madrid. Cocktails from around €12.
         status: Open
-      - name: Hotel Diana
+      - name: Hostal de La Gavina
         image: /images/stars/frank-sinatra/regions/12/places/3/image.jpg
+        imageAlt: "Hostal de La Gavina in S'Agaró, with a vintage sports car parked outside"
+        imageFocus: center
+        imageCredit: "Beatriz Vidal / CC BY-SA 4.0"
+        imageSource: https://commons.wikimedia.org/wiki/File:Hostal_de_la_Gavina_en_S%27Agar%C3%B3.JPG
+        category: Sleep
+        description: >
+          In May 1950, Sinatra heard that Ava had fallen for Mario Cabré, the
+          bullfighter turned actor starring with her in Pandora and the Flying
+          Dutchman, which was filming down the coast in Tossa de Mar. He flew
+          to Spain, reportedly with an emerald necklace and a case of
+          Coca-Cola, and met her here. Their row in the hotel bar made
+          headlines around the world. La Gavina opened in 1932 and is still
+          one of the grandest hotels on the Costa Brava.
+        detail: >-
+          Plaça del Roserar, S'Agaró. Rooms from around €350/night. Seasonal,
+          open April to October.
+        status: Open
+      - name: Hotel Diana
+        image: /images/stars/frank-sinatra/regions/12/places/4/image.jpg
         imageAlt: "Hotel Diana on the beachfront at Tossa de Mar"
         imageFocus: center
         imageCredit: "Karsten Ratzke / CC0"
         category: Sleep
         venueSlug: hotel-diana-tossa-de-mar
         description: >
-          Sinatra came to visit Ava on the set of Pandora and the Flying
-          Dutchman (1951) in Tossa del Mar, and they stayed together at Hotel
-          Diana, still a delightfully romantic boutique hotel by the beach.
-        detail: Tossa del Mar. Rooms from around €100/night in season.
+          After La Gavina, Sinatra followed Ava to Tossa de Mar, where he stayed
+          on a private estate called La Bastida and dined with her and James
+          Mason. You can't book that, but you can book the Diana, a romantic
+          modernist mansion right on the town beach. It didn't become a hotel
+          until 1958, so Frank never slept here, but it's the loveliest base for
+          following the story.
+        detail: Tossa de Mar. Rooms from around €100/night in season.
         status: Open
   - region: United Kingdom
     intro: >
