@@ -1,0 +1,265 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import Img from '../components/Img.astro';
+import FitImg from '../components/FitImg.astro';
+import { imageDimensions } from '../lib/images.js';
+
+// Claire's photo: add a file at public/images/about/claire.jpg and it appears
+// at the top of the page. Until then the page simply runs without it.
+const portrait = '/images/about/claire.jpg';
+const hasPortrait = !!(await imageDimensions(portrait));
+
+const filmImages = '/images/articles/classic-movies-that-will-inspire-you-to-travel/sections';
+const films = [
+  {
+    title: 'Now, Voyager',
+    year: '1942',
+    place: 'Rio de Janeiro',
+    image: `${filmImages}/19/image.jpg`,
+    alt: 'Poster for Now, Voyager, starring Bette Davis and Paul Henreid',
+    text: 'All the glamour of Rio, Bette in a magnificent hat, and two cigarettes lit at once. Where do I sign?',
+    href: '/venues/copacabana-palace',
+    cta: 'See the Copacabana Palace',
+  },
+  {
+    title: 'Funny Face',
+    year: '1957',
+    place: 'Paris',
+    image: `${filmImages}/7/image.jpg`,
+    alt: 'Poster for Funny Face, starring Audrey Hepburn and Fred Astaire',
+    text: 'Audrey, Fred, and Paris looking its absolute best. ’S wonderful, as the song goes.',
+    href: '/destinations/paris',
+    cta: 'Go to Paris',
+  },
+  {
+    title: 'Pandora and the Flying Dutchman',
+    year: '1951',
+    place: 'Tossa de Mar',
+    image: `${filmImages}/2/image.jpg`,
+    alt: 'Poster for Pandora and the Flying Dutchman, starring Ava Gardner and James Mason',
+    text: 'Ava Gardner, a ghostly sea captain, and a dreamy cove on the Costa Brava. I’d have got on the boat too.',
+    href: '/stars/ava-gardner',
+    cta: 'Follow Ava to Spain',
+  },
+];
+
+const stops = [
+  {
+    name: 'Me at Hearst Castle',
+    image: '/images/about/claire-hearst-castle.jpg',
+    alt: 'Claire on the terrace in front of the ornate main doors of Hearst Castle',
+    href: '/venues/hearst-castle',
+    tilt: '-rotate-1',
+  },
+  {
+    name: 'And by the Roman Pool',
+    image: '/images/about/claire-roman-pool.jpg',
+    alt: 'Claire beside the indoor Roman Pool at Hearst Castle, with its blue and gold mosaics and marble lamps',
+    href: '/articles/the-classic-hollywood-history-of-hearst-castle',
+    tilt: 'rotate-1',
+  },
+];
+
+const comingAttractions = [
+  { title: 'Trips, planned for you', text: 'You pick the star, I’ll bring the itinerary.' },
+  { title: 'The newsletter', text: 'Juicy travel advice, straight to your inbox.' },
+];
+---
+
+<BaseLayout
+  title="About Claire, Classic Hollywood Traveller"
+  description="Meet Claire, the Brit behind Travel Old Hollywood: classic film superfan, Bette Davis devotee, and your guide to travelling in the footsteps of the stars."
+  image={hasPortrait ? portrait : '/images/venues/hearst-castle/heroImage.jpg'}
+>
+  <div class="min-h-screen bg-[#fdfbf2] text-[#1a2b4c] p-4 md:p-12 font-sans" style="background-image: url('https://www.transparenttextures.com/patterns/aged-paper.png')">
+    <div class="max-w-4xl mx-auto border-[12px] border-double border-[#1a2b4c] p-6 md:p-16 bg-[#fdfbf2] shadow-2xl relative">
+
+      <Header backLink="/" backLabel="Return to Lobby" variant="light" />
+
+      <div class="text-center mb-10 mt-8">
+        <p class="font-oswald uppercase tracking-[0.3em] text-sm mb-4 text-[#8b5a2b]">Meet your leading lady</p>
+        <h1 class="font-anton text-5xl md:text-7xl tracking-wide uppercase mb-4 text-[#1a2b4c]">All about Claire</h1>
+        <div class="flex items-center justify-center gap-4">
+          <div class="h-px w-12 bg-[#1a2b4c]"></div>
+          <span class="font-typewriter text-sm whitespace-nowrap text-[#8b5a2b]">Fasten your seat belts</span>
+          <div class="h-px w-12 bg-[#1a2b4c]"></div>
+        </div>
+      </div>
+
+      <!-- Opening scene -->
+      <div class:list={['mb-12', hasPortrait && 'md:flex md:items-center md:gap-10']}>
+        {hasPortrait && (
+          <figure class="w-56 md:w-64 shrink-0 mx-auto mb-8 md:mb-0 bg-white p-3 pb-4 border border-[#d8c5a5] shadow-[8px_8px_15px_rgba(0,0,0,0.25)] -rotate-2">
+            <Img src={portrait} alt="Claire in a red leather booth at Musso &amp; Frank Grill in Hollywood" preset="card" priority class="w-full h-64 md:h-72 object-cover" />
+            <figcaption class="font-handwriting text-2xl text-center mt-3 leading-tight">Ready for my close-up at Musso &amp; Frank, Hollywood</figcaption>
+          </figure>
+        )}
+        <div class="bg-[#f4e4bc] border-2 border-[#d4b872] p-6 md:p-8 shadow-[6px_6px_0px_rgba(26,43,76,0.15)]">
+          <p class="font-serif text-2xl md:text-3xl text-[#1a2b4c] leading-snug">
+            Hello, I’m Claire. I’m a Brit with a huge passion for the golden age of cinema, and a mission to see as
+            much of the world as I can. This website is what happened when my two great passions came together.
+          </p>
+        </div>
+      </div>
+
+      <div class="space-y-14 text-base md:text-lg leading-relaxed text-[#2b3a55] [&_h2]:font-serif [&_h2]:text-3xl [&_h2]:md:text-4xl [&_h2]:text-[#1a2b4c] [&_h2]:mb-4 [&_.prose_p+p]:mt-4 [&_.prose_a]:text-[#c13a3a] [&_.prose_a]:underline [&_.prose_a]:underline-offset-2 hover:[&_.prose_a]:text-[#1a2b4c]">
+
+        <section class="prose max-w-2xl mx-auto">
+          <h2>Old movie heaven</h2>
+          <p>
+            I’ve been a huge old movie fan for as long as I can remember, and I am a fully fledged superfan of the
+            “women’s picture”. Give me a Bette or <a href="/stars/joan-crawford">Joan</a> melodrama, or a shouty,
+            bitchy <a href="/stars/elizabeth-taylor">Liz Taylor</a>, and I’m in old movie heaven. Suffering in mink?
+            Yes please. A slap, a staircase, and a swelling orchestra? Cancel my plans, I’m staying in with a glass of sherry.
+          </p>
+          <p>
+            When I’m not watching the stars, I’m reading about them. I’ve got through hundreds of
+            <a href="/articles/best-old-hollywood-biographies">Hollywood biographies and memoirs</a> over the years,
+            which is where the best travel tips tend to be hiding, usually somewhere between the second and third divorce.
+          </p>
+        </section>
+
+        <section class="prose max-w-2xl mx-auto">
+          <h2>What ever happened to making a decision?</h2>
+          <p>
+            I’ve worked on and off in the travel industry for the past ten years, so you’d think I’d be good at
+            choosing a holiday. Reader, I get decision fatigue. Where to go, what to do, so many options.
+          </p>
+          <p>
+            Then I handed the casting over to my other great passion. I started picking places my favourite stars used
+            to go: the hotels they checked in to, the restaurants they loved, and the bars they had to be helped out
+            of. I threw in the locations and places that feature in my favourite movies too, and suddenly, choosing was easy. <a href="/stars/ava-gardner">Ava Gardner</a>, it turns out, makes an
+            excellent travel agent.
+          </p>
+        </section>
+
+        <section>
+          <div class="prose max-w-2xl mx-auto mb-8">
+            <h2>Now, voyagers</h2>
+            <p>
+              The films are just as much to blame. Some of my favourite Hollywood movies are really travelogues in
+              disguise, and they have been sending me off to look at flights for years.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-6">
+            {films.map((film) => (
+              <a href={film.href} class="group flex flex-col bg-[#1a2b4c] border-[3px] border-[#1a2b4c] shadow-[6px_6px_0px_#d4b872] no-underline transition-transform duration-300 hover:-translate-y-1">
+                <div class="relative overflow-hidden h-56 md:h-48">
+                  <FitImg src={film.image} alt={film.alt} ratio={4 / 3} />
+                </div>
+                <div class="flex flex-col flex-1 p-5">
+                  <p class="font-oswald text-xs uppercase tracking-[0.22em] text-[#d4b872] mb-2">{film.place}</p>
+                  <h3 class="font-serif text-2xl leading-tight text-[#fceeb5] mb-2">{film.title} <span class="text-lg text-[#fceeb5]/80">({film.year})</span></h3>
+                  <p class="text-base leading-relaxed text-[#fdfbf2] mb-4">{film.text}</p>
+                  <span class="mt-auto font-oswald text-sm uppercase tracking-[0.14em] text-[#d4b872] group-hover:text-white transition-colors">{film.cta}</span>
+                </div>
+              </a>
+            ))}
+          </div>
+
+          <p class="prose max-w-2xl mx-auto mt-8">
+            There are plenty more where those came from in my list of
+            <a href="/articles/classic-movies-that-will-inspire-you-to-travel">classic movies that will inspire you to travel</a>.
+          </p>
+        </section>
+
+        <section>
+          <div class="prose max-w-2xl mx-auto mb-8">
+            <h2>California, here I came</h2>
+            <p>
+              In 2018, I went on a road trip along the California coast, calling in on such Hollywood
+              stalwarts as <a href="/venues/beverly-hills-hotel">the Beverly Hills Hotel</a>, Musso &amp; Frank, and
+              <a href="/venues/hearst-castle">Hearst Castle</a>. After a lifetime of seeing that world from the sofa,
+              there I was, standing in the middle of it.
+            </p>
+            <p>
+              That trip inspired me to start Travel Old Hollywood. So if you ever lose a whole afternoon to this
+              website, blame California.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-8 max-w-2xl mx-auto">
+            {stops.map((stop) => (
+              <figure class={`bg-white p-3 pb-4 border border-[#d8c5a5] shadow-[6px_6px_12px_rgba(0,0,0,0.2)] ${stop.tilt}`}>
+                <a href={stop.href} class="block no-underline text-[#1a2b4c] hover:text-[#c13a3a] transition-colors">
+                  <Img src={stop.image} alt={stop.alt} preset="card" class="w-full aspect-[4/3] object-cover" />
+                  <span class="block font-handwriting text-2xl text-center mt-3 leading-none">{stop.name}</span>
+                </a>
+              </figure>
+            ))}
+          </div>
+        </section>
+
+        <section class="max-w-2xl mx-auto">
+          <div class="prose">
+            <h2>Your turn</h2>
+            <p>
+              I want to share all of my research with you, and inspire you to travel in the footsteps of your own
+              favourite stars. Pick a leading man or lady, pick a city, and off you go.
+            </p>
+          </div>
+          <div class="mt-6 flex flex-wrap gap-3">
+            <a href="/stars" class="bg-[#c13a3a] text-[#fdfbf2] border-2 border-[#c13a3a] px-5 py-2.5 font-oswald text-sm uppercase tracking-[0.16em] no-underline hover:bg-[#1a2b4c] hover:border-[#1a2b4c] transition-colors">Star guides</a>
+            <a href="/destinations" class="border-2 border-[#1a2b4c] text-[#1a2b4c] px-5 py-2.5 font-oswald text-sm uppercase tracking-[0.16em] no-underline hover:bg-[#1a2b4c] hover:text-[#fceeb5] transition-colors">Destinations</a>
+            <a href="/articles" class="border-2 border-[#1a2b4c] text-[#1a2b4c] px-5 py-2.5 font-oswald text-sm uppercase tracking-[0.16em] no-underline hover:bg-[#1a2b4c] hover:text-[#fceeb5] transition-colors">Dispatches</a>
+          </div>
+        </section>
+
+        <!-- Coming attractions -->
+        <section class="bg-[#151515] border-[3px] border-[#d4b872] p-6 md:p-10 text-[#fdfbf2] [&_h2]:!text-[#fceeb5]">
+          <h2>Coming attractions</h2>
+          <p class="max-w-2xl">
+            There is so much juicy travel advice to share, and I’m only on the first reel. Here’s what I’d love to do next.
+          </p>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-10 mt-8">
+            {comingAttractions.map((item) => (
+              <div class="border-t-2 border-[#d4b872] pt-4">
+                <h3 class="font-serif text-2xl leading-tight text-[#fceeb5] mb-2">{item.title}</h3>
+                <p class="text-base leading-relaxed">{item.text}</p>
+              </div>
+            ))}
+          </div>
+          <p class="max-w-2xl mt-8">
+            Want a front row seat? <a href="/#boarding-pass-form" class="text-[#d4b872] underline underline-offset-2 hover:text-white">Pop your name on the list</a>
+            and you’ll be the first to hear, or come and say hello on
+            <a href="https://instagram.com/oldhollywoodtravelguide/" target="_blank" rel="noopener" class="text-[#d4b872] underline underline-offset-2 hover:text-white">Instagram</a>.
+          </p>
+        </section>
+
+        <!-- Sign-off, with a nod to Now, Voyager -->
+        <section class="text-center max-w-2xl mx-auto">
+          <svg viewBox="0 0 240 150" class="w-52 md:w-60 h-auto mx-auto mb-6" aria-hidden="true">
+            <g fill="none" stroke="#8b5a2b" stroke-width="2.5" stroke-linecap="round" opacity="0.55">
+              <path d="M57 78 C44 66 70 56 58 42 C48 30 66 22 60 8" />
+              <path d="M183 78 C196 66 170 56 182 42 C192 30 174 22 180 8" />
+            </g>
+            <g transform="rotate(24 58 88)">
+              <rect x="58" y="82" width="88" height="12" fill="#fffdf6" stroke="#1a2b4c" stroke-width="2" />
+              <rect x="116" y="82" width="30" height="12" fill="#d99a4e" stroke="#1a2b4c" stroke-width="2" />
+              <rect x="112" y="82" width="4" height="12" fill="#d4b872" />
+              <rect x="51" y="82" width="8" height="12" rx="3" fill="#c13a3a" stroke="#1a2b4c" stroke-width="2" />
+            </g>
+            <g transform="translate(240 0) scale(-1 1)">
+              <g transform="rotate(24 58 88)">
+                <rect x="58" y="82" width="88" height="12" fill="#fffdf6" stroke="#1a2b4c" stroke-width="2" />
+                <rect x="116" y="82" width="30" height="12" fill="#d99a4e" stroke="#1a2b4c" stroke-width="2" />
+                <rect x="112" y="82" width="4" height="12" fill="#d4b872" />
+                <rect x="51" y="82" width="8" height="12" rx="3" fill="#c13a3a" stroke="#1a2b4c" stroke-width="2" />
+              </g>
+            </g>
+          </svg>
+          <p class="font-serif text-2xl md:text-3xl text-balance text-[#1a2b4c] leading-snug">
+            After all, why ask for the moon when we have the <a href="/stars" class="text-[#c13a3a] underline underline-offset-4 decoration-1 hover:text-[#1a2b4c]">star guides</a>?
+          </p>
+          <p class="font-cursive text-6xl text-[#c13a3a] mt-6 -rotate-3">Claire</p>
+        </section>
+
+      </div>
+
+    </div>
+  </div>
+  <Footer />
+</BaseLayout>

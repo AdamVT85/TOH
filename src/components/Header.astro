@@ -18,6 +18,7 @@ const navItems = [
   { label: 'Stars', href: '/stars' },
   { label: 'Dispatches', href: '/articles' },
   { label: 'Index', href: '/directory' },
+  { label: 'About', href: '/about' },
 ];
 
 function isActive(href: string): boolean {
@@ -78,7 +79,11 @@ const isDark = variant === 'dark';
     </a>
 
     <!-- Desktop nav -->
-    <nav aria-label="Primary" class="hidden md:flex items-center gap-6 lg:gap-8">
+    <!-- (the light header sits inside a narrow frame, so it runs tighter and collapses sooner) -->
+    <nav
+      aria-label="Primary"
+      class:list={['hidden items-center', isDark ? 'md:flex gap-6 lg:gap-8' : 'lg:flex gap-4']}
+    >
       {navItems.map((item) => {
         const active = isActive(item.href);
         return (
@@ -86,7 +91,8 @@ const isDark = variant === 'dark';
             href={item.href}
             aria-current={active ? 'page' : undefined}
             class:list={[
-              'font-oswald text-xs lg:text-sm uppercase tracking-[0.22em] transition-colors no-underline pb-0.5 border-b-2',
+              'font-oswald text-xs uppercase transition-colors no-underline pb-0.5 border-b-2',
+              isDark ? 'lg:text-sm tracking-[0.22em]' : 'tracking-[0.12em]',
               active
                 ? isDark
                   ? 'text-[#fceeb5] border-[#c13a3a]'
@@ -109,7 +115,8 @@ const isDark = variant === 'dark';
       aria-expanded="false"
       aria-label="Toggle navigation menu"
       class:list={[
-        'md:hidden inline-flex items-center gap-2 font-oswald text-xs uppercase tracking-[0.22em] px-2.5 py-1.5 border cursor-pointer transition-colors',
+        isDark ? 'md:hidden' : 'lg:hidden',
+        'inline-flex items-center gap-2 font-oswald text-xs uppercase tracking-[0.22em] px-2.5 py-1.5 border cursor-pointer transition-colors',
         isDark
           ? 'border-[#d4b872]/70 text-[#fceeb5] hover:bg-[#d4b872] hover:text-[#151515]'
           : 'border-[#1a2b4c]/60 text-[#1a2b4c] hover:bg-[#1a2b4c] hover:text-[#fceeb5]',
@@ -129,7 +136,8 @@ const isDark = variant === 'dark';
     data-nav-menu
     aria-label="Mobile navigation"
     class:list={[
-      'hidden md:hidden flex-col gap-1',
+      'hidden flex-col gap-1',
+      isDark ? 'md:hidden' : 'lg:hidden',
       isDark
         ? 'border-t border-[#d4b872]/30 bg-[#151515] px-4 py-3'
         : 'border-t border-[#d4b872]/50 mt-3 pt-3',
