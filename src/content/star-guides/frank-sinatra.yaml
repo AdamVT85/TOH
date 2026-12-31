@@ -58,7 +58,6 @@ relatedVenues:
   - sinatras-twin-palms
   - hotel-nacional-de-cuba
   - hotel-de-paris-monte-carlo
-  - hotel-diana-tossa-de-mar
   - the-savoy-london
   - hotel-splendido
   - mount-kenya-safari-club
@@ -784,22 +783,6 @@ regions:
         detail: >-
           Plaça del Roserar, S'Agaró. Rooms from around €350/night. Seasonal,
           open April to October.
-        status: Open
-      - name: Hotel Diana
-        image: /images/stars/frank-sinatra/regions/12/places/4/image.jpg
-        imageAlt: "Hotel Diana on the beachfront at Tossa de Mar"
-        imageFocus: center
-        imageCredit: "Karsten Ratzke / CC0"
-        category: Sleep
-        venueSlug: hotel-diana-tossa-de-mar
-        description: >
-          After La Gavina, Sinatra followed Ava to Tossa de Mar, where he stayed
-          on a private estate called La Bastida and dined with her and James
-          Mason. You can't book that, but you can book the Diana, a romantic
-          modernist mansion right on the town beach. It didn't become a hotel
-          until 1958, so Frank never slept here, but it's the loveliest base for
-          following the story.
-        detail: Tossa de Mar. Rooms from around €100/night in season.
         status: Open
   - region: United Kingdom
     intro: >

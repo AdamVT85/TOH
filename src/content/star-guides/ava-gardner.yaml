@@ -63,7 +63,6 @@ relatedVenues:
   - beverly-hills-hotel
   - chateau-marmont
   - sinatras-twin-palms
-  - hotel-diana-tossa-de-mar
   - westin-excelsior-rome
   - hotel-splendido
   - george-v-paris
@@ -692,23 +691,8 @@ regions:
           Plaça del Roserar, S'Agaró. Rooms from around €350 per night.
           Seasonal, open April to October.
         status: Open
-      - name: Hotel Diana
-        image: /images/stars/ava-gardner/regions/9/places/1/image.jpg
-        imageAlt: "Hotel Diana on the beachfront at Tossa de Mar"
-        imageFocus: center
-        imageCredit: "Karsten Ratzke / CC0"
-        category: Sleep
-        venueSlug: hotel-diana-tossa-de-mar
-        description: >
-          The best place to stay in Tossa itself. This modernist mansion on the
-          beach was still a private house when Ava was filming here, and only
-          became a hotel in 1958. It's now a delightfully romantic boutique
-          hotel with sea-view rooms, a beachfront restaurant, and direct beach
-          access.
-        detail: Plaza de Espana, Tossa de Mar. Rooms from around €100 per night.
-        status: Open
       - name: Ava Gardner Statue
-        image: /images/stars/ava-gardner/regions/9/places/2/image.jpg
+        image: /images/stars/ava-gardner/regions/9/places/1/image.jpg
         imageAlt: "The bronze statue of Ava Gardner overlooking Tossa de Mar"
         imageFocus: center
         imageCredit: "Alberto-g-rovi / CC BY 3.0"
