@@ -262,7 +262,7 @@ const frames = await Promise.all((props.sections || []).map((section) => frameSt
       <!-- Sidebar Column -->
       <div class="lg:col-span-4 space-y-8">
         <!-- Famous Connections -->
-        {(props.whoCameHere?.length || props.asSeenIn?.length) && (
+        {!!(props.whoCameHere?.length || props.asSeenIn?.length) && (
           <div class="bg-[#f4e4bc] border-2 border-[#d4b872] p-6 md:p-8 shadow-[8px_8px_0px_#1a2b4c]">
             <h3 class="font-anton text-2xl uppercase tracking-widest text-[#1a2b4c] mb-6 text-center">Famous Connections</h3>
 
